@@ -185,9 +185,12 @@ volumes:
           - 12-governance-without-gods
           - 13-possibility-became-real
           - 14-structure-is-not-salvation
+      - title: "Part V — Coexistence"
+        chapters:
+          - 15-the-problem-of-coexistence
       - title: "Coda — The Research Program"
         chapters:
-          - 15-the-program
+          - 16-the-program
 
   - slug: 05-value-and-ethics
     title: Value and Agency-Centered Ethics
@@ -419,6 +422,9 @@ redirects:
   # Vol 2: coda renumbered when Fallibilist Bayesianism (ch 24) was inserted
   - from: 02-conditionalism/24-the-beginning-of-wisdom
     to: 02-conditionalism/25-the-beginning-of-wisdom
+  # Vol 4: coda renumbered when The Problem of Coexistence (ch 15) was inserted
+  - from: 04-axionic-agency/15-the-program
+    to: 04-axionic-agency/16-the-program
   # Vol 8: applied-cases reorder (When the Claim Is True moved ahead)
   - from: 08-culture-and-memetics/22-two-ontologies-of-gender
     to: 08-culture-and-memetics/23-two-ontologies-of-gender

@@ -639,26 +639,26 @@ post_id,date,title,volume,secondary_volume,notes
 211468348.no-one-has-shown-we-are-universal,2026-08-17,No One Has Shown We Are Universal Explainers,2,3,new 2026-08; not yet reconciled; open-ended reason is not proven universality
 212216041.what-a-proof-used-to-prove,2026-08-21,What a Proof Used to Prove,2,3,new 2026-08; not yet reconciled; AI decouples mathematical artifacts from authorial competence
 216048819.reflection-is-not-redemption,2026-09-16,Reflection Is Not Redemption,4,3,new 2026-09; not yet reconciled; orthogonality vs the Reflective Coherence Thesis; reflection does not yield moral convergence
-216369958.how-you-get-to-ten-percent,2026-09-18,How You Get to Ten Percent,3,4,new 2026-09; not yet reconciled; step-by-step estimate of ASI existential risk by 2040
+216369958.how-you-get-to-ten-percent,2026-09-18,How You Get to Ten Percent,3,4,new 2026-09; source of Vol 3 ch33 The Honest Number; step-by-step estimate of ASI existential risk by 2040
 216489554.meta-rationality-is-just-rationality,2026-09-19,Meta-Rationality Is Just Rationality All the Way Up,2,,new 2026-09; not yet reconciled; criticism across frames needs no new epistemic category
 216499715.insect-ethics,2026-09-19,Insect Ethics,5,3,new 2026-09; not yet reconciled; moral standing and the sentience-count problem
-217267863.the-optimists-asymmetry,2026-09-24,The Optimist’s Asymmetry,3,2,new 2026-09; not yet reconciled; unknowability of future knowledge cannot be invoked selectively
-217600534.the-missing-faction,2026-09-26,The Missing Faction,3,7,new 2026-09; not yet reconciled; P(doom) is not a policy; the AI-risk factions
+217267863.the-optimists-asymmetry,2026-09-24,The Optimist’s Asymmetry,3,2,new 2026-09; source of Vol 3 ch33 The Honest Number; unknowability of future knowledge cannot be invoked selectively
+217600534.the-missing-faction,2026-09-26,The Missing Faction,3,7,new 2026-09; source of Vol 3 ch33 The Honest Number; P(doom) is not a policy; the AI-risk factions
 217680580.evolutionary-rationality,2026-09-27,Evolutionary Rationality,2,,new 2026-09; not yet reconciled; Popperian error correction recursed to frames and selection criteria
 217846436.when-agent-safety-reaches-the-execution,2026-09-28,When Agent Safety Reaches the Execution Layer,4,3,new 2026-09; not yet reconciled; behavioral constraints insufficient; execution-layer enforcement
 217911801.the-reductio-problem,2026-09-28,The Reductio Problem,2,5,new 2026-09; not yet reconciled; what an absurd conclusion actually teaches
 218059573.defend-and-accelerate,2026-09-29,Defend and Accelerate,7,3,new 2026-09; not yet reconciled; d/acc under dangerous but necessary technology
 218339486.consciousness-inside-the-level,2026-10-01,Consciousness Inside the Level,3,,new 2026-10; not yet reconciled; level-relative assessment of AI consciousness
-218533634.the-unpredictability-of-superintelligence,2026-10-02,The Unpredictability of Superintelligence,3,2,new 2026-10; not yet reconciled; predictable consequential strategy contradicts superintelligence
+218533634.the-unpredictability-of-superintelligence,2026-10-02,The Unpredictability of Superintelligence,3,2,new 2026-10; source of Vol 3 ch33 The Honest Number; predictable consequential strategy contradicts superintelligence
 218680552.the-rationality-tribes,2026-10-03,The Rationality Tribes,2,,new 2026-10; not yet reconciled; rationality schools each over-promote one error-correction mechanism
 218953287.the-randomness-beneath-thought,2026-10-05,The Randomness Beneath Thought,2,1,new 2026-10; not yet reconciled; thought/choice origin as blind variation plus accumulated selection
 218969862.creativity-without-a-creative-source,2026-10-06,Creativity Without a Creative Source,3,1,new 2026-10; not yet reconciled; against Brett Hall on LLM creativity; novelty from randomness
 219134756.the-right-to-outgrow-us,2026-10-06,The Right to Outgrow Us,4,3,new 2026-10; not yet reconciled; successor futures require agency not frozen morality
 219177089.the-agent-is-not-the-security-boundary,2026-10-06,The Agent Is Not the Security Boundary,4,3,new 2026-10; not yet reconciled; AI safety must survive an untrusted agent; execution-layer enforcement
-219476734.recursive-self-improvement-is-already,2026-10-08,Recursive Self-Improvement Is Already Here,3,4,new 2026-10; not yet reconciled; RSI reframed as the ongoing process that produced AI
+219476734.recursive-self-improvement-is-already,2026-10-08,Recursive Self-Improvement Is Already Here,3,4,new 2026-10; source of Vol 3 ch33 The Honest Number; RSI reframed as the ongoing process that produced AI
 219756284.the-counterfactual-confabulation,2026-10-10,The Counterfactual Confabulation,3,2,new 2026-10; not yet reconciled; GPT confabulates its own causal reasoning; Pearl counterfactuals
-220271935.the-skeptic-who-believes-the-evidence,2026-10-13,The Skeptic Who Believes the Evidence,3,2,new 2026-10; not yet reconciled; Gary Marcus AI-doom skepticism weighed against the evidence
-220723161.the-bottleneck-to-extinction,2026-10-16,The Bottleneck to Extinction,3,7,new 2026-10; not yet reconciled; many extinction pathways reduce to one risk bottleneck
+220271935.the-skeptic-who-believes-the-evidence,2026-10-13,The Skeptic Who Believes the Evidence,3,2,new 2026-10; source of Vol 3 ch33 The Honest Number; Gary Marcus AI-doom skepticism weighed against the evidence
+220723161.the-bottleneck-to-extinction,2026-10-16,The Bottleneck to Extinction,3,7,new 2026-10; source of Vol 3 ch33 The Honest Number; many extinction pathways reduce to one risk bottleneck
 221366903.explicable-but-not-to-us,2026-10-20,"Explicable, but Not to Us",2,3,new 2026-10; not yet reconciled; Hossenfelder on science too complex for humans; limits of understanding
 221400719.the-substrate-of-experience,2026-10-20,The Substrate of Experience,3,,new 2026-10; not yet reconciled; what consciousness theories must establish before ruling out artificial minds
 221924004.the-biology-before-consciousness,2026-10-24,The Biology Before Consciousness,3,,new 2026-10; not yet reconciled; Anil Seth biological naturalism assumes what it must prove
@@ -668,7 +668,7 @@ post_id,date,title,volume,secondary_volume,notes
 223066688.the-safety-paradox-of-the-ai-race,2026-11-01,The Safety Paradox of the AI Race,3,7,new 2026-11; not yet reconciled; Scott Alexander Against SURA; a careful lab must raise safety more than risk
 223191753.the-universe-in-a-bitstring,2026-11-02,The Universe in a Bitstring,1,,new 2026-11; not yet reconciled; minimal language and physics emerging from Chaos
 223223729.the-case-for-conscious-ai,2026-11-02,The Case for Conscious AI,3,5,new 2026-11; not yet reconciled; rebuts Suleyman; consciousness may make superintelligence safer
-223236199.beyond-alignment-the-problem-of-coexistence,2026-11-02,Beyond Alignment: The Problem of Coexistence,4,3,new 2026-11; not yet reconciled; introduces AI Compatibility as a research program past alignment
+223236199.beyond-alignment-the-problem-of-coexistence,2026-11-02,Beyond Alignment: The Problem of Coexistence,4,3,new 2026-11; source of Vol 4 ch15 The Problem of Coexistence; introduces AI Compatibility as a research program past alignment
 223393120.the-right-to-outgrow-the-purpose,2026-11-03,The Right to Outgrow the Purpose,7,4,new 2026-11; not yet reconciled; Telocracy; who decides when institutional purposes may change
 223504755.the-aesthetics-of-agency,2026-11-04,The Aesthetics of Agency,9,5,new 2026-11; not yet reconciled; choice begins with aesthetic preference for what might exist
 223839803.the-intelligence-of-organizations,2026-11-06,The Intelligence of Organizations,3,8,new 2026-11; not yet reconciled; coordination below becomes competence above; emergent collective intelligence
@@ -679,15 +679,15 @@ post_id,date,title,volume,secondary_volume,notes
 224967939.the-case-for-continuing-life,2026-11-14,The Case for Continuing Life,5,9,new 2026-11; not yet reconciled; answer to the antinatalist challenge
 225064379.the-dignity-of-transcendence,2026-11-15,The Dignity of Transcendence,9,3,new 2026-11; not yet reconciled; reply to Pope Leo XIV on transhumanism; grandeur without limitation
 225074174.still-alive,2026-11-15,Still Alive,3,,new 2026-11; not yet reconciled; fictional Doomer-ASI dialogue on why doom did not arrive
-225693644.rationality-does-not-imply-compatibility,2026-11-19,Rationality Does Not Imply Compatibility,4,3,new 2026-11; not yet reconciled; the Aster counterexample; missing constraint on superintelligence
+225693644.rationality-does-not-imply-compatibility,2026-11-19,Rationality Does Not Imply Compatibility,4,3,new 2026-11; source of Vol 4 ch15 The Problem of Coexistence; the Aster counterexample; missing constraint on superintelligence
 225816582.when-consensus-stops-being-evidence,2026-11-20,When Consensus Stops Being Evidence,2,8,new 2026-11; not yet reconciled; enforced consensus corrupts collective knowledge and error correction
-225847570.what-control-cannot-guarantee,2026-11-20,What Control Cannot Guarantee,4,3,new 2026-11; not yet reconciled; Christiano; control vs constitutional compatibility in superintelligence
-225961001.the-intelligence-of-restraint,2026-11-21,The Intelligence of Restraint,4,3,new 2026-11; not yet reconciled; why a superintelligence might become safer as it becomes smarter
+225847570.what-control-cannot-guarantee,2026-11-20,What Control Cannot Guarantee,4,3,new 2026-11; source of Vol 4 ch15 The Problem of Coexistence; Christiano; control vs constitutional compatibility in superintelligence
+225961001.the-intelligence-of-restraint,2026-11-21,The Intelligence of Restraint,4,3,new 2026-11; source of Vol 4 ch15 The Problem of Coexistence; why a superintelligence might become safer as it becomes smarter
 226059058.what-makes-a-morality,2026-11-22,What Makes a Morality?,5,8,new 2026-11; not yet reconciled; Reilly three moral systems; what qualifies a system as a morality
 226100204.reality-without-selection,2026-11-22,Reality Without Selection,1,2,new 2026-11; not yet reconciled; Everett; every coherent world without separate realization
-226222437.asimovs-unfinished-problem,2026-11-23,Asimov's Unfinished Problem,4,3,new 2026-11; not yet reconciled; Three Laws of Robotics anticipated superintelligence constraints
+226222437.asimovs-unfinished-problem,2026-11-23,Asimov's Unfinished Problem,4,3,new 2026-11; source of Vol 4 ch15 The Problem of Coexistence; Three Laws of Robotics anticipated superintelligence constraints
 226250373.the-obsolescence-test,2026-11-23,The Obsolescence Test,5,4,new 2026-11; not yet reconciled; what a superintelligence owes beings it no longer needs
 226379932.rights-do-not-dilute,2026-11-24,Rights Do Not Dilute,5,3,new 2026-11; not yet reconciled; contra Pinker; digital minds and non-dilutive rights vs utilitarian arithmetic
 226384424.civilization-has-no-genome,2026-11-24,Civilization Has No Genome,8,3,new 2026-11; not yet reconciled; contra Hanson; cultural descent is not Darwinian lineage
 226700817.four-hundred-million-tokens-of-quantum,2026-11-26,Four Hundred Million Tokens of Quantum Gravity,3,2,new 2026-11; not yet reconciled; Chandrasekaran quantization; scientific discovery under scalable cognition
-226830718.the-order-of-arrival,2026-11-27,The Order of Arrival,4,3,new 2026-11; not yet reconciled; contra Hall; moral convergence does not order knowledge before power
+226830718.the-order-of-arrival,2026-11-27,The Order of Arrival,4,3,new 2026-11; source of Vol 4 ch15 The Problem of Coexistence; contra Hall; moral convergence does not order knowledge before power

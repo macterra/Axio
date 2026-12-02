@@ -128,7 +128,7 @@ REVIEW_OVERRIDES = {
         "Can admissible-transition restrictions remain effective under self-modification without an external interpreter or frozen semantics?",
     "04-axionic-agency/13-possibility-became-real":
         "What exactly did the implementation demonstrate beyond consistency of a toy architecture, and which existence claim follows?",
-    "04-axionic-agency/15-the-program":
+    "04-axionic-agency/16-the-program":
         "Does the retrospective distinguish proofs, simulations, failed approaches, and philosophical interpretation with equal prominence?",
     "05-value-and-ethics/02-agent-binding":
         "Does binding values to agents make moral claims criticizable across agents without smuggling in shared values or authority?",
