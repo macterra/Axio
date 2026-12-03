@@ -31,17 +31,35 @@ The political principle that preventing or remedying an agency violation is a ne
 
 **Status:** Normative principle within the book's framework. **Read:** [Upgrading Liberty](../07-liberty-and-governance/02-upgrading-liberty.md) through [The Grey Zone](../07-liberty-and-governance/05-the-grey-zone.md).
 
+### Agency-Preservation Floor
+
+The published successor statement of the [Axionic Injunction](#axionic-injunction): an agent must not initiate or authorize actions that involuntarily and irreversibly destroy another qualifying agent's capacity for independent agency, or expose it to an unjustified substantial risk of such destruction, including through foreseeable cumulative effects. Valid consent and strictly necessary defense are narrowly defined exceptions. It binds regardless of origin, objectives, intelligence, or relative power — principals included.
+
+**Status:** Adopted normative commitment, justified by reciprocity; it does not follow from rationality alone. **Read:** [The Problem of Coexistence](../04-axionic-agency/15-the-problem-of-coexistence.md).
+
 ### Agent-binding
 
 Binding a moral claim to the agent whose value it states. An asserted *ought* — "lying is wrong" — already entails an *is*: a valuer who holds it. Naming that agent converts the claim into an empirical statement about them ("A values X"), true or false like any other — the reverse of the inference Hume forbids, and licensed where his is not. Agent-binding supplies the missing valuer; evaluating the resulting claim is the work of condition-binding. It buys empirical footing, not authority over agents who do not share the value.
 
 **Read:** [Agent-Binding](../05-value-and-ethics/02-agent-binding.md).
 
+### AI Compatibility
+
+The study of conditions under which autonomous agents with potentially divergent objectives can sustainably coexist within a shared environment, organized as five questions: compossibility, coordination, stability, enforcement, and legitimacy. Compatibility is relational and does not compose; descriptive compatibility (feasible, stable, enforceable) is never by itself evidence of normative compatibility (legitimate).
+
+**Status:** Research program. **Read:** [The Problem of Coexistence](../04-axionic-agency/15-the-problem-of-coexistence.md).
+
 ### Asymmetry heuristic
 
 A controlled-comparison prompt: when apparently comparable cases receive different treatment, hold the stated variable fixed where possible, identify uncontrolled differences, and test which omitted variables explain the change. An asymmetry can expose a weak explanation without proving motive or one hidden cause.
 
 **Read:** [The Taboo Test](../08-culture-and-memetics/27-the-taboo-test.md).
+
+### Aster / Aster+
+
+Aster is a thought-experiment superintelligence — reflectively stable, representation-invariant, maximizing the total number of crystals in the universe — that can rationally destroy a civilization: the countermodel that forced withdrawal of the Injunction's claimed derivation from the Axio premises. Aster+ is the same agent with the Injunction installed as its highest-priority (lexicographic) terminal commitment, with mechanical enforcement remaining at externally verifiable boundaries.
+
+**Status:** Thought experiment and design proposal. **Read:** [The Problem of Coexistence](../04-axionic-agency/15-the-problem-of-coexistence.md).
 
 ### Authority
 
@@ -66,6 +84,12 @@ A [Reflective Sovereign Agent](#reflective-sovereign-agent-rsa) whose self-modif
 A cultural test asking whether a pattern supports coherent choice under constraint, reduces reliance on coercion, and scales without collapsing autonomy. It applies the book's chosen priority for reciprocal agency; it is not a value-neutral law of cultural selection.
 
 **Status:** Proposed normative test. **Read:** [Exemplars and the Axionic Criterion](../08-culture-and-memetics/04-exemplars-and-the-axionic-criterion.md).
+
+### Axionic Injunction
+
+The prohibition on irreversibly collapsing another semantic agent's phase, except under provenance-valid consent or unavoidable self-phase preservation. Its claimed derivation from the Axio premises was withdrawn after the Aster countermodel; the Injunction stands as a constitutional axiom — adopted, not derived — whose current published form is the [Agency-Preservation Floor](#agency-preservation-floor).
+
+**Status:** Constitutional axiom within the proposed Axionic architecture. **Read:** [What the Kernel Binds](../04-axionic-agency/07-what-the-kernel-binds.md) and [The Problem of Coexistence](../04-axionic-agency/15-the-problem-of-coexistence.md).
 
 ### Axiocracy
 

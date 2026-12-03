@@ -317,6 +317,34 @@ A model-relative region of states connected by admissible interpretation-preserv
 
 **Canonical homes:** Volume 4, Chapters 6–7.
 
+### Axionic Injunction
+
+The prohibition on irreversibly collapsing another semantic agent's phase, with two narrow exceptions: provenance-valid consent and unavoidable self-phase preservation.
+
+**Canonical home:** Volume 4, Chapter 7; status change in Chapter 15.
+
+**Status (binding):** III.5's claimed derivation of the Injunction from the Axio premises was withdrawn after the Aster countermodel. The Injunction is a constitutional axiom — adopted, not derived from rationality. Do not restate it as a theorem about all rational agents. Its current published form is the Agency-Preservation Floor; the lab uses the two names for one commitment, and the book uses "the Floor" for the current statement to keep the lineage legible.
+
+### Agency-Preservation Floor
+
+The published successor statement of the Injunction: an agent must not initiate or authorize actions that involuntarily and irreversibly destroy another qualifying agent's capacity for independent agency, or expose it to unjustified substantial risk of such destruction, including through foreseeable cumulative effects; valid consent and strictly necessary defense are narrowly defined exceptions. Justified by reciprocity as universalizability, binding regardless of origin, objectives, intelligence, or relative power — and binding on principals as well as agents.
+
+**Canonical home:** Volume 4, Chapter 15.
+
+**Constraint:** The lexicographic-priority design (Aster+), the trajectory risk budget, and the ratchet on the protected category are proposals layered on the Floor, not published doctrine; keep their epistemic status graded.
+
+### AI Compatibility
+
+The study of conditions under which autonomous agents with potentially divergent objectives can sustainably coexist within a shared environment. Organized as five questions: compossibility, coordination, stability, enforcement, legitimacy — the first four formal and experimental, the fifth explicitly normative. Relational and non-composing; descriptive compatibility (feasible, stable, enforceable) is never evidence of normative compatibility (legitimate).
+
+**Canonical home:** Volume 4, Chapter 15.
+
+### Aster / Aster+
+
+Aster: a thought-experiment superintelligence maximizing the total number of crystals in the universe — reflectively stable, representation-invariant, and rationally capable of destroying a civilization; the countermodel that forced the III.5 withdrawal. Aster+: the same agent with the Injunction installed as its highest-priority (lexicographic) terminal commitment, mechanical enforcement remaining at externally verifiable boundaries.
+
+**Canonical home:** Volume 4, Chapter 15.
+
 ### Axion
 
 A reflective sovereign agent whose self-modification operator is defined only over futures preserving the Axionic invariants.
