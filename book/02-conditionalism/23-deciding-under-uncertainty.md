@@ -52,7 +52,7 @@ Neglecting tiny terms can be a useful bounded-computation heuristic, and an expl
 
 ## A Paradox Prior Discipline Cannot Touch
 
-Prior discipline repairs expected utility where the probabilities are degenerate. But there is a second, deeper failure mode that appears at probabilities as tame as 0.99, and it demands a different repair — not to the probabilities, but to our answer to the question *what is being chosen?*
+Prior discipline addresses cases where tail credences outrun their evidential support. But there is a second, deeper failure mode that appears at probabilities as tame as 0.99, and it demands a different repair — not to the probabilities, but to our answer to the question *what is being chosen?*
 
 Newcomb's paradox: a highly reliable predictor has already filled an opaque box with either \$1,000,000 or \$0. If it predicted you would take only the opaque box, it put in the million. If it predicted you would take both boxes, it left the opaque box empty. Beside it sits a transparent box holding \$1,000. You may take the opaque box alone, or both.
 
