@@ -34,7 +34,7 @@ Kernel destruction does not denote a negative outcome. It denotes the **eliminat
 Accordingly:
 
 $$
-K(s)=1 \land K(m(s))=0 ;\Rightarrow; E(s,m)\ \text{undefined}.
+K(s)=1 \land K(m(s))=0 \;\Rightarrow\; E(s,m)\ \text{undefined}.
 $$
 
 This is a rule of **non-denotation**, not prohibition. Evaluation is partial by construction, and its domain excludes kernel-destroying transitions. At this layer, agency semantics constrain *what can be reasoned about*, not *what is preferred*.
