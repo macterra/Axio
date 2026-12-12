@@ -1,8 +1,3 @@
-Here is **your text with math delimiters and LaTeX syntax fixed only**.
-I corrected display math, subscripts, expectation notation, indicator functions, inequalities, and logical forms. No conceptual or prose changes.
-
----
-
 # Axionic Agency IV.4 — Responsibility Attribution Theorem (RAT)
 
 *Why negligence is structurally incoherent*
