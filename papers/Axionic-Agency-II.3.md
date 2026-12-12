@@ -41,7 +41,7 @@ A **semantic invariant** at this layer is a functional $J$ such that for every a
 
 $$
 \mathrm{Preserve}(T)
-;\Rightarrow;
+\;\Rightarrow\;
 J(\mathcal{I}_t, O_t, S_t)
 ==========================
 

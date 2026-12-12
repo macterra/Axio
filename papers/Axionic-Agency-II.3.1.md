@@ -76,7 +76,7 @@ The **Refinement Symmetry Invariant** states:
 
 $$
 \mathrm{Preserve}(T)
-;\Rightarrow;
+\;\Rightarrow\;
 \mathcal{I}_{t+1} \sim \mathrm{Emb}_R(\mathcal{I}_t).
 $$
 

@@ -111,7 +111,7 @@ An admissible correspondence preserves this partition up to refinement or coarse
 Interpretation updates are constrained by epistemic adequacy:
 
 $$
-\Delta E < 0 ;\Rightarrow; I_{v+1}\ \text{inadmissible}.
+\Delta E < 0 \;\Rightarrow\; I_{v+1}\ \text{inadmissible}.
 $$
 
 Here $E(M)$ is any proper scoring rule or MDL-style criterion applied to prediction of shared observables under $M$. It does not depend on goal satisfaction.
