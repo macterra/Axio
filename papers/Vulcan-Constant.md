@@ -35,7 +35,7 @@ Although the normality of this construction follows from classical results, its 
 Let $b \geq 2$ be an integer and define the alphabet
 
 $$
-\mathcal A_b = \{0, 1, \ldots, b-1\}.
+\mathcal A_b = \lbrace 0, 1, \ldots, b-1 \rbrace.
 $$
 
 Let $W_n$ denote the concatenation, in lexicographic order, of all words of length $n$ over this alphabet.
@@ -338,7 +338,7 @@ The rational approximations constructed in Section 3 also provide quantitative i
 Recall that the irrationality exponent of an irrational real number $\alpha$ is
 
 $$
-\mu(\alpha) = \sup\left\{ \tau : 0 < \left| \alpha - \frac{a}{q} \right| < q^{-\tau} \text{ infinitely often} \right\},
+\mu(\alpha) = \sup\left\lbrace \tau : 0 < \left| \alpha - \frac{a}{q} \right| < q^{-\tau} \text{ infinitely often} \right\rbrace,
 $$
 
 where the fractions are reduced.
@@ -480,7 +480,7 @@ For fractions equal to $r_n$, equation (5) applies directly.
 Combining the two cases gives
 
 $$
-b \leq \mu(V_b) \leq \max\left\{ b,\ 1 + \frac{b}{b-1} \right\}.
+b \leq \mu(V_b) \leq \max\left\lbrace b,\ 1 + \frac{b}{b-1} \right\rbrace.
 $$
 
 For $b \geq 3$, the maximum equals $b$. For $b = 2$, it equals three. This proves the theorem. ∎
