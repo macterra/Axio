@@ -1,0 +1,512 @@
+# On the Transcendence and Normality of the Vulcan Constant
+
+David McFadzean<br>
+*Axionic Agency Lab*<br>
+2026.12.12
+
+## Abstract
+
+The Vulcan constant, catalogued as OEIS A308705, is obtained by concatenating all finite nonempty binary words in order of increasing length and lexicographic order within each length. We generalize this construction to arbitrary integer bases and prove that every resulting constant is transcendental by constructing rational approximations satisfying Ridout's extension of Roth's theorem. We also provide an elementary proof of the previously established normality of these constants in their respective bases and derive bounds on their irrationality exponents. For bases greater than two, the irrationality exponent is determined exactly.
+
+## 1. Introduction
+
+Champernowne's constant, introduced in 1933, was the first explicitly constructed normal number. Its transcendence was subsequently established by Mahler in 1937.
+
+A related construction concatenates all finite digit strings, including those containing leading zeros, ordered first by length and then lexicographically. The decimal expansion of the resulting binary constant was submitted by the author to the On-Line Encyclopedia of Integer Sequences in 2019 as [A308705](https://oeis.org/A308705).
+
+We refer to this number as the Vulcan constant:
+
+$$
+V = 0.01000110110000010100111001\ldots_2
+$$
+
+Its decimal expansion begins
+
+$$
+V = 0.2763871172794865237341986762\ldots
+$$
+
+The underlying binary sequence is catalogued as OEIS [A076478](https://oeis.org/A076478), the binary Champernowne sequence; the ordering it embodies — by length, then lexicographically within each length — is the shortlex order.
+
+Although the normality of this construction follows from classical results, its transcendence admits a particularly direct proof using rational approximations with denominators containing large powers of the base.
+
+## 2. Definition and preliminary results
+
+Let $b \geq 2$ be an integer and define the alphabet
+
+$$
+\mathcal A_b = \lbrace 0, 1, \ldots, b-1 \rbrace.
+$$
+
+Let $W_n$ denote the concatenation, in lexicographic order, of all words of length $n$ over this alphabet.
+
+Define the generalized Vulcan constant by
+
+$$
+V_b = 0.W_1 W_2 W_3 \cdots_b.
+$$
+
+In particular, the original Vulcan constant is $V_2$.
+
+The length of $W_n$ is
+
+$$
+L_n = n b^n.
+$$
+
+Define the cumulative length
+
+$$
+S_n = \sum_{k=1}^{n} k b^k, \qquad S_0 = 0.
+$$
+
+Elementary summation gives
+
+$$
+S_n = \frac{b - (n+1)b^{n+1} + n b^{n+2}}{(b-1)^2}.
+$$
+
+Consequently,
+
+$$
+\lim_{n\to\infty} \frac{S_n}{S_{n-1}} = b.
+$$
+
+**Lemma 1.** Every $V_b$ is irrational.
+
+*Proof.* The expansion contains arbitrarily long runs of zeros and arbitrarily long runs of the digit $b-1$. An eventually periodic expansion containing two distinct digits cannot have arbitrarily long runs of either digit. The expansion is therefore not eventually periodic. Since every rational number has an eventually periodic expansion in an integer base, $V_b$ is irrational. ∎
+
+## 3. Transcendence
+
+**Theorem 1.** For every integer $b \geq 2$, the generalized Vulcan constant $V_b$ is transcendental.
+
+### Proof
+
+Fix $b$ and write
+
+$$
+B = b^n, \qquad m = S_{n-1}.
+$$
+
+Let $A_n$ be the integer represented in base $b$ by the prefix consisting of the first $m$ digits of $V_b$.
+
+The next $nB$ digits consist of the successive integers
+
+$$
+0, 1, 2, \ldots, B-1
+$$
+
+each represented by exactly $n$ digits, including leading zeros.
+
+There consequently exists a real number $T_n$, with $0 \leq T_n < 1$, such that
+
+$$
+V_b = b^{-m} \left( A_n + \sum_{j=0}^{B-1} \frac{j}{B^{j+1}} + B^{-B} T_n \right).
+$$
+
+The geometric series identity
+
+$$
+\sum_{j=0}^{\infty} \frac{j}{B^{j+1}} = \frac{1}{(B-1)^2}
+$$
+
+suggests the rational approximation
+
+$$
+r_n = b^{-m} \left( A_n + \frac{1}{(B-1)^2} \right).
+$$
+
+Write this approximation as
+
+$$
+r_n = \frac{P_n}{Q_n},
+$$
+
+where
+
+$$
+P_n = A_n (B-1)^2 + 1
+$$
+
+and
+
+$$
+Q_n = b^m (B-1)^2.
+$$
+
+The discarded tail of the infinite series is
+
+$$
+\sum_{j=B}^{\infty} \frac{j}{B^{j+1}} = B^{-B} \left( \frac{B}{B-1} + \frac{1}{(B-1)^2} \right).
+$$
+
+It follows that
+
+$$
+r_n - V_b = b^{-S_n} \left( \frac{B}{B-1} + \frac{1}{(B-1)^2} - T_n \right).
+$$
+
+For $n \geq 2$, the expression in parentheses is strictly positive and less than two. Hence
+
+$$
+0 < r_n - V_b < 2 b^{-S_n}. \tag{1}
+$$
+
+We now apply Ridout's theorem.
+
+Let $\mathcal P$ be the finite set of prime divisors of $b$. Ridout's extension of Roth's theorem states that for any irrational algebraic real number $\alpha$ and any $\varepsilon > 0$, the inequality
+
+$$
+\left( \prod_{p \in \mathcal P} |q|_p \right) \left| \alpha - \frac{a}{q} \right| < q^{-2-\varepsilon} \tag{2}
+$$
+
+has only finitely many solutions in reduced rational numbers $a/q$, with $q > 0$.
+
+Here the $p$-adic absolute value is defined by
+
+$$
+|q|_p = p^{-v_p(q)}.
+$$
+
+Since $B - 1$ is coprime to $b$,
+
+$$
+\prod_{p \in \mathcal P} |Q_n|_p = b^{-m}.
+$$
+
+Also,
+
+$$
+Q_n < b^{m+2n}.
+$$
+
+Combining these observations with (1) gives
+
+$$
+Q_n^{2+\varepsilon} \left( \prod_{p \in \mathcal P} |Q_n|_p \right) |V_b - r_n| < 2 b^{(1+\varepsilon)m + (4+2\varepsilon)n - S_n}.
+$$
+
+Choose any positive $\varepsilon$ satisfying
+
+$$
+0 < \varepsilon < b - 1.
+$$
+
+Because
+
+$$
+\frac{S_n}{m} \longrightarrow b
+\qquad\text{and}\qquad
+\frac{n}{m} \longrightarrow 0,
+$$
+
+we obtain
+
+$$
+\lim_{n\to\infty} Q_n^{2+\varepsilon} \left( \prod_{p \in \mathcal P} |Q_n|_p \right) |V_b - r_n| = 0. \tag{3}
+$$
+
+It remains to account for reduction to lowest terms. Let
+
+$$
+d_n = \gcd(P_n, Q_n), \qquad q_n = \frac{Q_n}{d_n}.
+$$
+
+Then, using $\prod_{p \in \mathcal P} p^{v_p(d_n)} \leq d_n \leq d_n^{2+\varepsilon}$,
+
+$$
+q_n^{2+\varepsilon} \prod_{p \in \mathcal P} |q_n|_p
+= Q_n^{2+\varepsilon} \prod_{p \in \mathcal P} |Q_n|_p
+\cdot d_n^{-2-\varepsilon} \prod_{p \in \mathcal P} p^{v_p(d_n)}
+\leq Q_n^{2+\varepsilon} \prod_{p \in \mathcal P} |Q_n|_p.
+$$
+
+Thus reduction cannot invalidate (3).
+
+By Lemma 1, $V_b$ is irrational. Since the rational approximations converge to $V_b$ and none equals it, they contain infinitely many distinct reduced fractions. Equation (3) therefore supplies infinitely many solutions to Ridout's inequality.
+
+This contradicts the assumption that $V_b$ is algebraic.
+
+$$
+\boxed{V_b \text{ is transcendental for every } b \geq 2.}
+$$
+
+∎
+
+**Corollary 1.** The Vulcan constant, OEIS A308705, is transcendental.
+
+## 4. Normality
+
+**Theorem 2 (classical).** For every integer $b \geq 2$, the generalized Vulcan constant $V_b$ is normal in base $b$.
+
+### Proof
+
+Fix a word $u$ of length $k$ over $\mathcal A_b$. Let $C_u(N)$ denote the number of occurrences of $u$ wholly contained within the first $N$ digits of $V_b$.
+
+We must establish
+
+$$
+\lim_{N\to\infty} \frac{C_u(N)}{N} = b^{-k}.
+$$
+
+Consider first a complete block $W_n$, where $n \geq k$.
+
+At any fixed position within its constituent words, exactly $b^{n-k}$ of the $b^n$ words contain $u$ at that position.
+
+Summing over all possible internal positions gives
+
+$$
+(n-k+1) b^{n-k}
+$$
+
+occurrences of $u$ contained wholly within individual words.
+
+There are at most
+
+$$
+(k-1)(b^n - 1)
+$$
+
+additional occurrences crossing boundaries between words. Thus, writing $C_u(W_n)$ for the occurrence count within $W_n$,
+
+$$
+C_u(W_n) = n b^{n-k} + O_k(b^n).
+$$
+
+Since $W_n$ has length $n b^n$, its relative frequency is
+
+$$
+\frac{C_u(W_n)}{|W_n|} = b^{-k} + O_k\!\left(\frac{1}{n}\right).
+$$
+
+To establish normality, however, we must also consider prefixes ending partway through a block.
+
+Suppose a prefix of $W_n$ contains its first $M$ complete words. At internal position $i$, indexed from zero, the occurrence indicator for $u$ is periodic as a function of the integer represented by the word, with period
+
+$$
+b^{n-i}.
+$$
+
+Within each complete period, the frequency is exactly $b^{-k}$. Consequently, the discrepancy over the first $M$ words is bounded by one period.
+
+Summing these discrepancies over all internal positions gives
+
+$$
+\sum_{i=0}^{n-k} b^{n-i} = O(b^n).
+$$
+
+Accounting for occurrences crossing word boundaries and for the final incomplete word, the discrepancy in any prefix of $W_n$ is therefore $O_k(b^n)$.
+
+Now choose $n$ so that
+
+$$
+S_{n-1} \leq N < S_n.
+$$
+
+Summing the discrepancies of the completed blocks and the final partial block yields
+
+$$
+C_u(N) = N b^{-k} + O_k(b^n).
+$$
+
+Since
+
+$$
+N \geq S_{n-1} \geq (n-1) b^{n-1},
+$$
+
+we conclude that
+
+$$
+\frac{C_u(N)}{N} = b^{-k} + O_{b,k}\!\left(\frac{1}{n}\right).
+$$
+
+Taking the limit establishes normality.
+
+$$
+\boxed{V_b \text{ is normal in base } b.}
+$$
+
+∎
+
+**Corollary 2.** The Vulcan constant is normal in base 2.
+
+## 5. Irrationality exponents
+
+The rational approximations constructed in Section 3 also provide quantitative information about the Diophantine properties of the generalized Vulcan constants.
+
+Recall that the irrationality exponent of an irrational real number $\alpha$ is
+
+$$
+\mu(\alpha) = \sup\left\lbrace \tau : 0 < \left| \alpha - \frac{a}{q} \right| < q^{-\tau} \text{ infinitely often} \right\rbrace,
+$$
+
+where the fractions are reduced.
+
+**Theorem 3.** The generalized Vulcan constants satisfy
+
+$$
+\boxed{
+2 \leq \mu(V_2) \leq 3,
+\qquad
+\mu(V_b) = b \quad\text{for } b \geq 3.
+}
+$$
+
+For $b = 2$ the lower bound is the trivial one valid for every irrational number; the method yields no improvement over it.
+
+### Proof
+
+We first determine the reduced denominator of $r_n$. Assume $n \geq 2$.
+
+Put
+
+$$
+D_n = (b^n - 1)^2.
+$$
+
+The numerator is $A_n D_n + 1$, which is coprime to $D_n$.
+
+Moreover, the prefix represented by $A_n$ ends with the final two words of $W_{n-1}$, which in lexicographic order are $(b-1)^{n-2}(b-2)$ and $(b-1)^{n-1}$. The prefix therefore ends with exactly $n-1$ consecutive digits equal to $b-1$, preceded by the digit $b-2$. Hence
+
+$$
+A_n + 1 = b^{n-1} U_n, \qquad \gcd(U_n, b) = 1.
+$$
+
+Since
+
+$$
+D_n \equiv 1 \pmod{b^n},
+$$
+
+the exact common divisor of the numerator and denominator is
+
+$$
+\gcd(P_n, Q_n) = b^{n-1}.
+$$
+
+The reduced denominator is consequently
+
+$$
+q_n = b^{S_{n-1} - n + 1} (b^n - 1)^2. \tag{4}
+$$
+
+Writing
+
+$$
+E_n = |V_b - r_n|,
+$$
+
+the exact error expression from Section 3 gives
+
+$$
+E_n = b^{-S_n} (1 + o(1)),
+$$
+
+because the expansion of $T_n$ begins with $n+1$ zeros, so that $T_n \to 0$, while $B/(B-1) + 1/(B-1)^2 \to 1$.
+
+By (4),
+
+$$
+\log_b q_n = S_{n-1} + n + 1 + o(1).
+$$
+
+We obtain
+
+$$
+\lim_{n\to\infty} \frac{-\log E_n}{\log q_n} = b. \tag{5}
+$$
+
+This immediately establishes
+
+$$
+\mu(V_b) \geq b.
+$$
+
+For the upper bound, define
+
+$$
+H_n = \frac{1}{2 q_n E_n}.
+$$
+
+By (5) and the asymptotics of $S_n$,
+
+$$
+\frac{\log H_n}{\log q_n} \longrightarrow b - 1,
+\qquad
+\frac{\log q_n}{\log q_{n-1}} \longrightarrow b.
+$$
+
+The sequence $H_n$ is therefore eventually strictly increasing and unbounded.
+
+For an arbitrary reduced fraction $a/q$ with sufficiently large denominator, choose $n$ so that
+
+$$
+H_{n-1} < q \leq H_n.
+$$
+
+If $a/q \neq r_n$, separation of distinct rational numbers gives
+
+$$
+\left| \frac{a}{q} - r_n \right| \geq \frac{1}{q q_n}.
+$$
+
+By the definition of $H_n$,
+
+$$
+E_n \leq \frac{1}{2 q q_n}.
+$$
+
+The triangle inequality now gives
+
+$$
+\left| V_b - \frac{a}{q} \right| \geq \frac{1}{2 q q_n}.
+$$
+
+The asymptotic relations above imply
+
+$$
+q_n \leq q^{b/(b-1) + o(1)}.
+$$
+
+Thus, for these fractions,
+
+$$
+\left| V_b - \frac{a}{q} \right| \geq q^{-1 - b/(b-1) - o(1)}.
+$$
+
+For fractions equal to $r_n$, equation (5) applies directly.
+
+Combining the two cases gives
+
+$$
+b \leq \mu(V_b) \leq \max\left\lbrace b,\ 1 + \frac{b}{b-1} \right\rbrace.
+$$
+
+For $b \geq 3$, the maximum equals $b$. For $b = 2$, it equals three. This proves the theorem. ∎
+
+**Corollary 3.** No generalized Vulcan constant is a Liouville number.
+
+## 6. Conclusion
+
+The generalized Vulcan constants constitute an explicitly computable family of transcendental normal numbers. Their construction admits rational approximations whose denominators contain sufficiently large powers of the underlying base to invoke Ridout's theorem.
+
+For bases greater than two, the ordinary irrationality exponent alone suffices to establish transcendence through Roth's theorem. The binary case illustrates the additional power of $p$-adic Diophantine approximation, which establishes transcendence even when the irrationality exponent may equal two.
+
+The exact irrationality exponent of the binary Vulcan constant remains undetermined by the present argument. Its normality in multiplicatively independent bases and its algebraic independence from other mathematical constants are also natural subjects for further investigation.
+
+## References
+
+1. Champernowne, D. G. (1933). The Construction of Decimals Normal in the Scale of Ten. *Journal of the London Mathematical Society*, 8, 254–260. [DOI](https://doi.org/10.1112/jlms/s1-8.4.254).
+2. Mahler, K. (1937). Über die Dezimalbruchentwicklung gewisser Irrationalzahlen. *Mathematica B*, 6, 22–36. [Reprint](https://ems.press/books/dms/252/4981).
+3. Roth, K. F. (1955). Rational Approximations to Algebraic Numbers. *Mathematika*, 2, 1–20. [DOI](https://doi.org/10.1112/S0025579300000644).
+4. Ridout, D. (1958). The p-adic Generalization of the Thue–Siegel–Roth Theorem. *Mathematika*, 5, 40–48. [DOI](https://doi.org/10.1112/S0025579300001339).
+5. Rivoal, T. (2009). On the Binary Expansion of Irrational Algebraic Numbers. *Actes des rencontres du CIRM*, 1(1), 55–60. [DOI](https://doi.org/10.5802/acirm.10).
+6. Becher, V., and Carton, O. (2018). [Normal Numbers and Computer Science](https://www.irif.fr/~carton/Enseignement/MPRI/Dynam-symbol/Documents/chapter.pdf). In *Sequences, Groups, and Number Theory*, Trends in Mathematics, Birkhäuser.
+7. McFadzean, D. (2019). [OEIS A308705](https://oeis.org/A308705). The On-Line Encyclopedia of Integer Sequences.
+
+**Acknowledgment.** The transcendence proof and its extensions were developed in collaboration with OpenAI GPT-6.2. An adversarial review of the arguments, including independent numerical verification of the digit expansions, the error identity, the exact common-divisor computation, and the exponent asymptotics, was performed by Anthropic Claude Fable 5.
+
+## Status
+
+**Research draft, version 1.0.** The derivations have not been independently refereed. The literature search supporting the priority discussion is not conclusive.
