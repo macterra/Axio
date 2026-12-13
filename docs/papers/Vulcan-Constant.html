@@ -540,10 +540,20 @@ B^{B-1} \sum_{j=0}^{\infty} j B^{-j}\)</span>, hence</p>
 <p>using <span class="math inline">\(\sum_{j \geq N} j x^j = x^N (
 N(1-x) + x ) / (1-x)^2\)</span> with <span class="math inline">\(x =
 1/B\)</span> and <span class="math inline">\(N = B\)</span>. This proves
-the identity. For the bounds, <span class="math inline">\(c_n = 1 +
-B/(B-1)^2 - (bB-1)^{-2}\)</span>; the middle term lies in <span
-class="math inline">\((0, 2]\)</span> and dominates the last, so <span
-class="math inline">\(1 &lt; c_n \leq 3 - 1/9 &lt; 3\)</span>. ∎</p>
+the identity. For the bounds, write <span class="math inline">\(c_n = 1
++ B/(B-1)^2 - (bB-1)^{-2}\)</span>. Since <span
+class="math inline">\((bB-1)^2 &gt; (B-1)^2\)</span> and <span
+class="math inline">\(B \geq 2\)</span>, the last term satisfies <span
+class="math inline">\((bB-1)^{-2} &lt; (B-1)^{-2} \leq
+B/(B-1)^2\)</span>, so <span class="math inline">\(c_n &gt; 1\)</span>.
+The middle term <span class="math inline">\(B/(B-1)^2\)</span> is
+decreasing in <span class="math inline">\(B\)</span> and attains its
+maximum value <span class="math inline">\(2\)</span> at <span
+class="math inline">\(B = 2\)</span>, where <span
+class="math inline">\(c_1 = 3 - \tfrac{1}{9} = \tfrac{26}{9}\)</span>;
+hence <span class="math inline">\(c_n \leq \tfrac{26}{9} &lt; 3\)</span>
+for all <span class="math inline">\(b\)</span> and <span
+class="math inline">\(n\)</span>. ∎</p>
 <p>Since <span class="math inline">\(0 &lt; r_n - V_b &lt; 2 b^{-S_n}
 \to 0\)</span> by inequality (1), the differences telescope and, writing
 <span class="math inline">\(X_n = b^{S_n} / c_n\)</span>,</p>
@@ -570,10 +580,10 @@ of their paper): if <span class="math inline">\(\lbrace x_n
 sufficiently large <span class="math inline">\(n\)</span>, if <span
 class="math inline">\(\varepsilon_n \in \lbrace -1, 1 \rbrace\)</span>,
 and if the denominators <span class="math inline">\(\delta_1 =
-\operatorname{den} x_1\)</span>, <span
-class="math inline">\(\delta_{n+1} = \delta_n^2 \operatorname{den} (
-x_{n+1} / x_n^2 )\)</span> satisfy <span class="math inline">\(\log
-\delta_{n+1} = o( \log x_n )\)</span>, then</p>
+\mathrm{den} x_1\)</span>, <span class="math inline">\(\delta_{n+1} =
+\delta_n^2 \mathrm{den} ( x_{n+1} / x_n^2 )\)</span> satisfy <span
+class="math inline">\(\log \delta_{n+1} = o( \log x_n )\)</span>,
+then</p>
 <p><span class="math display">\[
 \mu\!\left( \sum_{n=1}^{\infty} \frac{\varepsilon_n}{x_n} \right)
 = \limsup_{n\to\infty} \frac{\log x_{n+1}}{\log x_n}.
@@ -608,14 +618,14 @@ still diverges.</p>
 <p><em>Denominators.</em> Since <span class="math inline">\(E_n &gt;
 0\)</span>, the power of <span class="math inline">\(b\)</span> in <span
 class="math inline">\(X_{n+1}/X_n^2\)</span> is a positive integer, so
-<span class="math inline">\(\operatorname{den}( X_{n+1} / X_n^2
-)\)</span> divides <span class="math inline">\(\operatorname{den}( c_n^2
-/ c_{n+1} )\)</span>. Writing <span class="math inline">\(c_n\)</span>
-over the denominator <span class="math inline">\((B-1)^2
-(bB-1)^2\)</span>, both numerator and denominator of <span
-class="math inline">\(c_n\)</span> are positive integers smaller than
-<span class="math inline">\(b^{8(n+1)}\)</span>, so <span
-class="math inline">\(\log \operatorname{den}( c_n^2 / c_{n+1} ) =
+<span class="math inline">\(\mathrm{den}( X_{n+1} / X_n^2 )\)</span>
+divides <span class="math inline">\(\mathrm{den}( c_n^2 / c_{n+1}
+)\)</span>. Writing <span class="math inline">\(c_n\)</span> over the
+denominator <span class="math inline">\((B-1)^2 (bB-1)^2\)</span>, both
+numerator and denominator of <span class="math inline">\(c_n\)</span>
+are positive integers smaller than <span
+class="math inline">\(b^{8(n+1)}\)</span>, so <span
+class="math inline">\(\log \mathrm{den}( c_n^2 / c_{n+1} ) =
 O(n)\)</span>. The recurrence then gives <span
 class="math inline">\(\log \delta_n = O(2^n)\)</span>, while</p>
 <p><span class="math display">\[
@@ -656,6 +666,18 @@ class="math inline">\(\mu(V_2) = 2\)</span> is compatible with
 algebraicity; the transcendence of the binary Vulcan constant genuinely
 requires the <span class="math inline">\(p\)</span>-adic information in
 Ridout’s theorem.</p>
+<p><strong>Remark 3.</strong> For the classical Champernowne constants
+<span class="math inline">\(C_b\)</span>, obtained by concatenating the
+positive integers without padding, the exact value <span
+class="math inline">\(\mu(C_b) = b\)</span> for every <span
+class="math inline">\(b \geq 2\)</span> — including the boundary case
+<span class="math inline">\(\mu(C_2) = 2\)</span> — was established by
+Amou in 1991 by a different method. Theorem 4 shows that the padded
+shortlex family exhibits the same phenomenon. The two families share the
+block-exponent asymptotics <span class="math inline">\(S_n / S_{n-1} \to
+b\)</span> but differ in their block contents and denominators, and the
+authors have not located an exponent computation for any padded
+all-words concatenation constant in the literature.</p>
 <h2 id="conclusion">7. Conclusion</h2>
 <p>The generalized Vulcan constants constitute an explicitly computable
 family of transcendental normal numbers whose irrationality exponents
@@ -676,10 +698,16 @@ class="math inline">\(p\)</span>-adic refinement.</p>
 class="math inline">\(V_2\)</span>, approachable through folding-lemma
 constructions on the convergents of Section 5, is a natural subject for
 further work, as are normality in multiplicatively independent bases and
-algebraic independence from other mathematical constants. Whether the
-exponent criterion had previously been applied to any padded
-concatenation constant of this type is, to the authors’ knowledge, open;
-neither source paper does so.</p>
+algebraic independence from other mathematical constants.</p>
+<p>On priority: the analogous result for the classical unpadded
+Champernowne constants is due to Amou (1991), so the phenomenon <span
+class="math inline">\(\mu = b\)</span> at every base is not new in
+itself; what the present paper contributes is the result for the padded
+shortlex family, together with a short self-contained route through the
+telescoping series and the Duverney–Kurosawa–Shiokawa criterion. Neither
+source paper applies the criterion to a concatenation constant, and a
+search of the surrounding literature has not located an exponent
+computation for the padded variant.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>Champernowne, D. G. (1933). The Construction of Decimals Normal in
@@ -713,6 +741,9 @@ Euclid</a>.</li>
 Approximation and Expansions in Integer Bases. <em>Journal of the London
 Mathematical Society</em>, 81(2), 297–316. <a
 href="https://irma.math.unistra.fr/~bugeaud/travaux/ExpBase1.pdf">Preprint</a>.</li>
+<li>Amou, M. (1991). Approximation to Certain Transcendental Decimal
+Fractions by Algebraic Numbers. <em>Journal of Number Theory</em>,
+37(2), 231–241.</li>
 </ol>
 <p><strong>Acknowledgment.</strong> The transcendence proof and its
 extensions were developed in collaboration with OpenAI GPT-6.2. An
@@ -732,8 +763,12 @@ by Anthropic Claude Fable 5.</p>
 adds Section 6, determining <span class="math inline">\(\mu(V_b) =
 b\)</span> for every base and in particular <span
 class="math inline">\(\mu(V_2) = 2\)</span>. The derivations have not
-been independently refereed. The literature search supporting the
-priority discussion is not conclusive.</p>
+been independently refereed. A literature search found no prior exponent
+computation for padded all-words concatenation constants; the
+attribution of <span class="math inline">\(\mu(C_b) = b\)</span> for the
+unpadded Champernowne constants to Amou (1991) rests on consistent
+secondary sources, and verification against the primary text remains
+outstanding.</p>
 
     </article>
     <footer>
