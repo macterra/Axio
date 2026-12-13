@@ -6,7 +6,7 @@ David McFadzean<br>
 
 ## Abstract
 
-The Vulcan constant, catalogued as OEIS A308705, is obtained by concatenating all finite nonempty binary words in order of increasing length and lexicographic order within each length. We generalize this construction to arbitrary integer bases and prove that every resulting constant is transcendental by constructing rational approximations satisfying Ridout's extension of Roth's theorem. We also provide an elementary proof of the previously established normality of these constants in their respective bases and derive bounds on their irrationality exponents. For bases greater than two, the irrationality exponent is determined exactly.
+The Vulcan constant, catalogued as OEIS A308705, is obtained by concatenating all finite nonempty binary words in order of increasing length and lexicographic order within each length. We generalize this construction to arbitrary integer bases and prove that every resulting constant is transcendental by constructing rational approximations satisfying Ridout's extension of Roth's theorem. We also provide an elementary proof of the previously established normality of these constants in their respective bases and determine their irrationality exponents exactly: $\mu(V_b) = b$ for every base $b \geq 2$. In particular the binary Vulcan constant has irrationality exponent two, the value taken by almost all real numbers. The exponent is obtained by expressing the approximation error as a telescoping series of rational terms and applying a criterion of Duverney, Kurosawa, and Shiokawa for fast converging series.
 
 ## 1. Introduction
 
@@ -353,7 +353,7 @@ $$
 }
 $$
 
-For $b = 2$ the lower bound is the trivial one valid for every irrational number; the method yields no improvement over it.
+For $b = 2$ the lower bound is the trivial one valid for every irrational number; the elementary method of this section yields no improvement over it. Section 6 closes the gap by a different method, which determines the exponent exactly in every base; the present proof is retained because it exhibits the explicit convergents and their reduced denominators.
 
 ### Proof
 
@@ -487,13 +487,118 @@ For $b \geq 3$, the maximum equals $b$. For $b = 2$, it equals three. This prove
 
 **Corollary 3.** No generalized Vulcan constant is a Liouville number.
 
-## 6. Conclusion
+## 6. The exact irrationality exponent in every base
 
-The generalized Vulcan constants constitute an explicitly computable family of transcendental normal numbers. Their construction admits rational approximations whose denominators contain sufficiently large powers of the underlying base to invoke Ridout's theorem.
+The obstruction at $b = 2$ in Theorem 3 is structural: the quality of the approximations $r_n$ is governed by the ratio $S_n / S_{n-1} \to b$, and at $b = 2$ this ratio tends to exactly $2$, the boundary below which the convergent-based argument says nothing beyond the trivial bounds. The difficulty disappears when the error $r_1 - V_b$ is written as a series whose consecutive terms are compared by their *difference* of exponents rather than their ratio.
 
-For bases greater than two, the ordinary irrationality exponent alone suffices to establish transcendence through Roth's theorem. The binary case illustrates the additional power of $p$-adic Diophantine approximation, which establishes transcendence even when the irrationality exponent may equal two.
+**Lemma 2.** For every $n \geq 1$, with $B = b^n$,
 
-The exact irrationality exponent of the binary Vulcan constant remains undetermined by the present argument. Its normality in multiplicatively independent bases and its algebraic independence from other mathematical constants are also natural subjects for further investigation.
+$$
+r_n - r_{n+1} = \frac{c_n}{b^{S_n}},
+\qquad
+c_n = \frac{B^2 - B + 1}{(B-1)^2} - \frac{1}{(bB-1)^2},
+$$
+
+and $1 < c_n < 3$.
+
+*Proof.* Write $m = S_{n-1}$, so that $S_n = m + nB$. The block $W_n$ represents the integer
+
+$$
+C_n = \sum_{j=0}^{B-1} j \, B^{B-1-j},
+$$
+
+and therefore $A_{n+1} = A_n b^{nB} + C_n$, where $b^{nB} = B^B$. Since $r_n = b^{-m} ( A_n + (B-1)^{-2} )$ and $r_{n+1} = b^{-S_n} ( A_{n+1} + (bB-1)^{-2} )$, the prefix terms cancel and
+
+$$
+r_n - r_{n+1}
+= b^{-S_n} \left( \frac{B^B}{(B-1)^2} - C_n - \frac{1}{(bB-1)^2} \right).
+$$
+
+From $\sum_{j=0}^{\infty} j B^{-j} = B/(B-1)^2$ we get $B^B/(B-1)^2 = B^{B-1} \sum_{j=0}^{\infty} j B^{-j}$, hence
+
+$$
+\frac{B^B}{(B-1)^2} - C_n = B^{B-1} \sum_{j=B}^{\infty} j B^{-j}
+= \frac{B^2 - B + 1}{(B-1)^2},
+$$
+
+using $\sum_{j \geq N} j x^j = x^N ( N(1-x) + x ) / (1-x)^2$ with $x = 1/B$ and $N = B$. This proves the identity. For the bounds, $c_n = 1 + B/(B-1)^2 - (bB-1)^{-2}$; the middle term lies in $(0, 2]$ and dominates the last, so $1 < c_n \leq 3 - 1/9 < 3$. ∎
+
+Since $0 < r_n - V_b < 2 b^{-S_n} \to 0$ by inequality (1), the differences telescope and, writing $X_n = b^{S_n} / c_n$,
+
+$$
+r_1 - V_b = \sum_{n=1}^{\infty} \frac{c_n}{b^{S_n}} = \sum_{n=1}^{\infty} \frac{1}{X_n},
+$$
+
+with $r_1 = (b-1)^{-2}$. Equivalently,
+
+$$
+V_b = \frac{1}{(b-1)^2} - \sum_{n=1}^{\infty} \frac{c_n}{b^{S_n}}.
+$$
+
+**Theorem 4.** For every integer $b \geq 2$,
+
+$$
+\boxed{\mu(V_b) = b.}
+$$
+
+In particular $\mu(V_2) = 2$.
+
+### Proof
+
+We apply the criterion of Duverney, Kurosawa, and Shiokawa (Theorem 1 of their paper): if $\lbrace x_n \rbrace$ is a sequence of rational numbers greater than one with $x_{n+1} \geq x_n^2$ for all sufficiently large $n$, if $\varepsilon_n \in \lbrace -1, 1 \rbrace$, and if the denominators $\delta_1 = \operatorname{den} x_1$, $\delta_{n+1} = \delta_n^2 \operatorname{den} ( x_{n+1} / x_n^2 )$ satisfy $\log \delta_{n+1} = o( \log x_n )$, then
+
+$$
+\mu\!\left( \sum_{n=1}^{\infty} \frac{\varepsilon_n}{x_n} \right)
+= \limsup_{n\to\infty} \frac{\log x_{n+1}}{\log x_n}.
+$$
+
+We verify the hypotheses for $x_n = X_n$ with $\varepsilon_n = 1$.
+
+*The terms are rational and exceed one.* Immediate from $X_n = b^{S_n} / c_n$ with $1 < c_n < 3 < b^{S_n}$.
+
+*Growth.* Using $S_{n+1} - b S_n = \sum_{k=1}^{n+1} b^k$, which follows by comparing coefficients in the defining sums,
+
+$$
+\frac{X_{n+1}}{X_n^2}
+= b^{\,S_{n+1} - 2 S_n} \cdot \frac{c_n^2}{c_{n+1}}
+> \frac{1}{3} \, b^{\,E_n},
+\qquad
+E_n = \sum_{k=1}^{n+1} b^k + (b-2) S_n.
+$$
+
+For every $b \geq 2$ the exponent $E_n$ is positive and tends to infinity; at $b = 2$ it equals $2^{n+2} - 2$. Hence $X_{n+1} \geq X_n^2$ for all sufficiently large $n$, in every base — including the boundary base $b = 2$, where the *ratio* $S_{n+1}/S_n$ tends to exactly $2$ but the *difference* $S_{n+1} - 2S_n$ still diverges.
+
+*Denominators.* Since $E_n > 0$, the power of $b$ in $X_{n+1}/X_n^2$ is a positive integer, so $\operatorname{den}( X_{n+1} / X_n^2 )$ divides $\operatorname{den}( c_n^2 / c_{n+1} )$. Writing $c_n$ over the denominator $(B-1)^2 (bB-1)^2$, both numerator and denominator of $c_n$ are positive integers smaller than $b^{8(n+1)}$, so $\log \operatorname{den}( c_n^2 / c_{n+1} ) = O(n)$. The recurrence then gives $\log \delta_n = O(2^n)$, while
+
+$$
+\log x_n = S_n \log b - \log c_n \geq ( n b^n - 2 ) \log b.
+$$
+
+Therefore $\log \delta_{n+1} / \log x_n = O( 2^n / ( n b^n ) ) \to 0$ for every $b \geq 2$, which is the required condition. At $b = 2$ the quotient decays only like $1/n$: binary is exactly the base at which this hypothesis is tight, though still satisfied.
+
+*The exponent.* Since $c_n$ is bounded,
+
+$$
+\limsup_{n\to\infty} \frac{\log X_{n+1}}{\log X_n}
+= \lim_{n\to\infty} \frac{S_{n+1}}{S_n}
+= b.
+$$
+
+The criterion yields $\mu( r_1 - V_b ) = b$. The irrationality exponent is invariant under the map $x \mapsto r_1 - x$ with $r_1$ rational, so $\mu(V_b) = b$. ∎
+
+**Corollary 4.** The Vulcan constant, OEIS A308705, has irrationality exponent $2$: it is approximable by rationals no better than almost every real number, despite its explicit digit structure.
+
+**Remark 1.** Theorem 4 recovers Theorem 3 for $b \geq 3$ in one stroke, but Theorem 3 is not thereby made redundant: its convergents and reduced denominators (4) are explicit, which the series criterion does not provide.
+
+**Remark 2.** Theorem 4 does not supersede Theorem 1 either. For $b \geq 3$ the value $\mu(V_b) = b > 2$ already implies transcendence by Roth's theorem, but $\mu(V_2) = 2$ is compatible with algebraicity; the transcendence of the binary Vulcan constant genuinely requires the $p$-adic information in Ridout's theorem.
+
+## 7. Conclusion
+
+The generalized Vulcan constants constitute an explicitly computable family of transcendental normal numbers whose irrationality exponents are known exactly in every base. Their construction admits rational approximations whose denominators contain sufficiently large powers of the underlying base to invoke Ridout's theorem, and whose errors form a telescoping series fast-converging enough for the exponent criterion of Duverney, Kurosawa, and Shiokawa.
+
+For bases greater than two, the ordinary irrationality exponent alone suffices to establish transcendence through Roth's theorem. The binary case illustrates the additional power of $p$-adic Diophantine approximation: with $\mu(V_2) = 2$, the binary Vulcan constant is approximable no better than a generic real number, and its transcendence rests entirely on the $p$-adic refinement.
+
+The explicit continued fraction expansion of $V_2$, approachable through folding-lemma constructions on the convergents of Section 5, is a natural subject for further work, as are normality in multiplicatively independent bases and algebraic independence from other mathematical constants. Whether the exponent criterion had previously been applied to any padded concatenation constant of this type is, to the authors' knowledge, open; neither source paper does so.
 
 ## References
 
@@ -504,9 +609,11 @@ The exact irrationality exponent of the binary Vulcan constant remains undetermi
 5. Rivoal, T. (2009). On the Binary Expansion of Irrational Algebraic Numbers. *Actes des rencontres du CIRM*, 1(1), 55–60. [DOI](https://doi.org/10.5802/acirm.10).
 6. Becher, V., and Carton, O. (2018). [Normal Numbers and Computer Science](https://www.irif.fr/~carton/Enseignement/MPRI/Dynam-symbol/Documents/chapter.pdf). In *Sequences, Groups, and Number Theory*, Trends in Mathematics, Birkhäuser.
 7. McFadzean, D. (2019). [OEIS A308705](https://oeis.org/A308705). The On-Line Encyclopedia of Integer Sequences.
+8. Duverney, D., Kurosawa, T., and Shiokawa, I. (2020). Irrationality Exponents of Certain Fast Converging Series of Rational Numbers. *Tsukuba Journal of Mathematics*, 44(2), 235–250. [Project Euclid](https://projecteuclid.org/journals/tsukuba-journal-of-mathematics/volume-44/issue-2/Irrationality-exponents-of-certain-fast-converging-series-of/10.21099/tkbjm/20204402235.full).
+9. Amou, M., and Bugeaud, Y. (2010). Exponents of Diophantine Approximation and Expansions in Integer Bases. *Journal of the London Mathematical Society*, 81(2), 297–316. [Preprint](https://irma.math.unistra.fr/~bugeaud/travaux/ExpBase1.pdf).
 
-**Acknowledgment.** The transcendence proof and its extensions were developed in collaboration with OpenAI GPT-6.2. An adversarial review of the arguments, including independent numerical verification of the digit expansions, the error identity, the exact common-divisor computation, and the exponent asymptotics, was performed by Anthropic Claude Fable 5.
+**Acknowledgment.** The transcendence proof and its extensions were developed in collaboration with OpenAI GPT-6.2. An adversarial review of the arguments, including independent numerical verification of the digit expansions, the error identity, the exact common-divisor computation, and the exponent asymptotics, was performed by Anthropic Claude Fable 5. The route to the exact exponent in every base (Section 6) was proposed by OpenAI GPT-6.2 by way of the Duverney–Kurosawa–Shiokawa criterion; the telescoping identity, the hypotheses of the criterion, and the statements of the cited theorems were verified against the sources, in exact arithmetic where applicable, by Anthropic Claude Fable 5.
 
 ## Status
 
-**Research draft, version 1.0.** The derivations have not been independently refereed. The literature search supporting the priority discussion is not conclusive.
+**Research draft, version 1.1.** Version 1.0 (2026-12-12) established transcendence, normality, and the exponent for $b \geq 3$. Version 1.1 (2026-12-13) adds Section 6, determining $\mu(V_b) = b$ for every base and in particular $\mu(V_2) = 2$. The derivations have not been independently refereed. The literature search supporting the priority discussion is not conclusive.
