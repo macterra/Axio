@@ -54,9 +54,14 @@ construction to arbitrary integer bases and prove that every resulting
 constant is transcendental by constructing rational approximations
 satisfying Ridout’s extension of Roth’s theorem. We also provide an
 elementary proof of the previously established normality of these
-constants in their respective bases and derive bounds on their
-irrationality exponents. For bases greater than two, the irrationality
-exponent is determined exactly.</p>
+constants in their respective bases and determine their irrationality
+exponents exactly: <span class="math inline">\(\mu(V_b) = b\)</span> for
+every base <span class="math inline">\(b \geq 2\)</span>. In particular
+the binary Vulcan constant has irrationality exponent two, the value
+taken by almost all real numbers. The exponent is obtained by expressing
+the approximation error as a telescoping series of rational terms and
+applying a criterion of Duverney, Kurosawa, and Shiokawa for fast
+converging series.</p>
 <h2 id="introduction">1. Introduction</h2>
 <p>Champernowne’s constant, introduced in 1933, was the first explicitly
 constructed normal number. Its transcendence was subsequently
@@ -373,8 +378,11 @@ satisfy</p>
 }
 \]</span></p>
 <p>For <span class="math inline">\(b = 2\)</span> the lower bound is the
-trivial one valid for every irrational number; the method yields no
-improvement over it.</p>
+trivial one valid for every irrational number; the elementary method of
+this section yields no improvement over it. Section 6 closes the gap by
+a different method, which determines the exponent exactly in every base;
+the present proof is retained because it exhibits the explicit
+convergents and their reduced denominators.</p>
 <h3 id="proof-2">Proof</h3>
 <p>We first determine the reduced denominator of <span
 class="math inline">\(r_n\)</span>. Assume <span class="math inline">\(n
@@ -485,22 +493,221 @@ class="math inline">\(b = 2\)</span>, it equals three. This proves the
 theorem. ∎</p>
 <p><strong>Corollary 3.</strong> No generalized Vulcan constant is a
 Liouville number.</p>
-<h2 id="conclusion">6. Conclusion</h2>
+<h2 id="the-exact-irrationality-exponent-in-every-base">6. The exact
+irrationality exponent in every base</h2>
+<p>The obstruction at <span class="math inline">\(b = 2\)</span> in
+Theorem 3 is structural: the quality of the approximations <span
+class="math inline">\(r_n\)</span> is governed by the ratio <span
+class="math inline">\(S_n / S_{n-1} \to b\)</span>, and at <span
+class="math inline">\(b = 2\)</span> this ratio tends to exactly <span
+class="math inline">\(2\)</span>, the boundary below which the
+convergent-based argument says nothing beyond the trivial bounds. The
+difficulty disappears when the error <span class="math inline">\(r_1 -
+V_b\)</span> is written as a series whose consecutive terms are compared
+by their <em>difference</em> of exponents rather than their ratio.</p>
+<p><strong>Lemma 2.</strong> For every <span class="math inline">\(n
+\geq 1\)</span>, with <span class="math inline">\(B = b^n\)</span>,</p>
+<p><span class="math display">\[
+r_n - r_{n+1} = \frac{c_n}{b^{S_n}},
+\qquad
+c_n = \frac{B^2 - B + 1}{(B-1)^2} - \frac{1}{(bB-1)^2},
+\]</span></p>
+<p>and <span class="math inline">\(1 &lt; c_n &lt; 3\)</span>.</p>
+<p><em>Proof.</em> Write <span class="math inline">\(m =
+S_{n-1}\)</span>, so that <span class="math inline">\(S_n = m +
+nB\)</span>. The block <span class="math inline">\(W_n\)</span>
+represents the integer</p>
+<p><span class="math display">\[
+C_n = \sum_{j=0}^{B-1} j \, B^{B-1-j},
+\]</span></p>
+<p>and therefore <span class="math inline">\(A_{n+1} = A_n b^{nB} +
+C_n\)</span>, where <span class="math inline">\(b^{nB} = B^B\)</span>.
+Since <span class="math inline">\(r_n = b^{-m} ( A_n + (B-1)^{-2}
+)\)</span> and <span class="math inline">\(r_{n+1} = b^{-S_n} ( A_{n+1}
++ (bB-1)^{-2} )\)</span>, the prefix terms cancel and</p>
+<p><span class="math display">\[
+r_n - r_{n+1}
+= b^{-S_n} \left( \frac{B^B}{(B-1)^2} - C_n - \frac{1}{(bB-1)^2}
+\right).
+\]</span></p>
+<p>From <span class="math inline">\(\sum_{j=0}^{\infty} j B^{-j} =
+B/(B-1)^2\)</span> we get <span class="math inline">\(B^B/(B-1)^2 =
+B^{B-1} \sum_{j=0}^{\infty} j B^{-j}\)</span>, hence</p>
+<p><span class="math display">\[
+\frac{B^B}{(B-1)^2} - C_n = B^{B-1} \sum_{j=B}^{\infty} j B^{-j}
+= \frac{B^2 - B + 1}{(B-1)^2},
+\]</span></p>
+<p>using <span class="math inline">\(\sum_{j \geq N} j x^j = x^N (
+N(1-x) + x ) / (1-x)^2\)</span> with <span class="math inline">\(x =
+1/B\)</span> and <span class="math inline">\(N = B\)</span>. This proves
+the identity. For the bounds, write <span class="math inline">\(c_n = 1
++ B/(B-1)^2 - (bB-1)^{-2}\)</span>. Since <span
+class="math inline">\((bB-1)^2 &gt; (B-1)^2\)</span> and <span
+class="math inline">\(B \geq 2\)</span>, the last term satisfies <span
+class="math inline">\((bB-1)^{-2} &lt; (B-1)^{-2} \leq
+B/(B-1)^2\)</span>, so <span class="math inline">\(c_n &gt; 1\)</span>.
+The middle term <span class="math inline">\(B/(B-1)^2\)</span> is
+decreasing in <span class="math inline">\(B\)</span> and attains its
+maximum value <span class="math inline">\(2\)</span> at <span
+class="math inline">\(B = 2\)</span>, where <span
+class="math inline">\(c_1 = 3 - \tfrac{1}{9} = \tfrac{26}{9}\)</span>;
+hence <span class="math inline">\(c_n \leq \tfrac{26}{9} &lt; 3\)</span>
+for all <span class="math inline">\(b\)</span> and <span
+class="math inline">\(n\)</span>. ∎</p>
+<p>Since <span class="math inline">\(0 &lt; r_n - V_b &lt; 2 b^{-S_n}
+\to 0\)</span> by inequality (1), the differences telescope and, writing
+<span class="math inline">\(X_n = b^{S_n} / c_n\)</span>,</p>
+<p><span class="math display">\[
+r_1 - V_b = \sum_{n=1}^{\infty} \frac{c_n}{b^{S_n}} =
+\sum_{n=1}^{\infty} \frac{1}{X_n},
+\]</span></p>
+<p>with <span class="math inline">\(r_1 = (b-1)^{-2}\)</span>.
+Equivalently,</p>
+<p><span class="math display">\[
+V_b = \frac{1}{(b-1)^2} - \sum_{n=1}^{\infty} \frac{c_n}{b^{S_n}}.
+\]</span></p>
+<p><strong>Theorem 4.</strong> For every integer <span
+class="math inline">\(b \geq 2\)</span>,</p>
+<p><span class="math display">\[
+\boxed{\mu(V_b) = b.}
+\]</span></p>
+<p>In particular <span class="math inline">\(\mu(V_2) = 2\)</span>.</p>
+<h3 id="proof-3">Proof</h3>
+<p>We apply the criterion of Duverney, Kurosawa, and Shiokawa (Theorem 1
+of their paper): if <span class="math inline">\(\lbrace x_n
+\rbrace\)</span> is a sequence of rational numbers greater than one with
+<span class="math inline">\(x_{n+1} \geq x_n^2\)</span> for all
+sufficiently large <span class="math inline">\(n\)</span>, if <span
+class="math inline">\(\varepsilon_n \in \lbrace -1, 1 \rbrace\)</span>,
+and if the denominators <span class="math inline">\(\delta_1 =
+\mathrm{den} x_1\)</span>, <span class="math inline">\(\delta_{n+1} =
+\delta_n^2 \mathrm{den} ( x_{n+1} / x_n^2 )\)</span> satisfy <span
+class="math inline">\(\log \delta_{n+1} = o( \log x_n )\)</span>,
+then</p>
+<p><span class="math display">\[
+\mu\!\left( \sum_{n=1}^{\infty} \frac{\varepsilon_n}{x_n} \right)
+= \limsup_{n\to\infty} \frac{\log x_{n+1}}{\log x_n}.
+\]</span></p>
+<p>We verify the hypotheses for <span class="math inline">\(x_n =
+X_n\)</span> with <span class="math inline">\(\varepsilon_n =
+1\)</span>.</p>
+<p><em>The terms are rational and exceed one.</em> Immediate from <span
+class="math inline">\(X_n = b^{S_n} / c_n\)</span> with <span
+class="math inline">\(1 &lt; c_n &lt; 3 &lt; b^{S_n}\)</span>.</p>
+<p><em>Growth.</em> Using <span class="math inline">\(S_{n+1} - b S_n =
+\sum_{k=1}^{n+1} b^k\)</span>, which follows by comparing coefficients
+in the defining sums,</p>
+<p><span class="math display">\[
+\frac{X_{n+1}}{X_n^2}
+= b^{\,S_{n+1} - 2 S_n} \cdot \frac{c_n^2}{c_{n+1}}
+&gt; \frac{1}{3} \, b^{\,E_n},
+\qquad
+E_n = \sum_{k=1}^{n+1} b^k + (b-2) S_n.
+\]</span></p>
+<p>For every <span class="math inline">\(b \geq 2\)</span> the exponent
+<span class="math inline">\(E_n\)</span> is positive and tends to
+infinity; at <span class="math inline">\(b = 2\)</span> it equals <span
+class="math inline">\(2^{n+2} - 2\)</span>. Hence <span
+class="math inline">\(X_{n+1} \geq X_n^2\)</span> for all sufficiently
+large <span class="math inline">\(n\)</span>, in every base — including
+the boundary base <span class="math inline">\(b = 2\)</span>, where the
+<em>ratio</em> <span class="math inline">\(S_{n+1}/S_n\)</span> tends to
+exactly <span class="math inline">\(2\)</span> but the
+<em>difference</em> <span class="math inline">\(S_{n+1} - 2S_n\)</span>
+still diverges.</p>
+<p><em>Denominators.</em> Since <span class="math inline">\(E_n &gt;
+0\)</span>, the power of <span class="math inline">\(b\)</span> in <span
+class="math inline">\(X_{n+1}/X_n^2\)</span> is a positive integer, so
+<span class="math inline">\(\mathrm{den}( X_{n+1} / X_n^2 )\)</span>
+divides <span class="math inline">\(\mathrm{den}( c_n^2 / c_{n+1}
+)\)</span>. Writing <span class="math inline">\(c_n\)</span> over the
+denominator <span class="math inline">\((B-1)^2 (bB-1)^2\)</span>, both
+numerator and denominator of <span class="math inline">\(c_n\)</span>
+are positive integers smaller than <span
+class="math inline">\(b^{8(n+1)}\)</span>, so <span
+class="math inline">\(\log \mathrm{den}( c_n^2 / c_{n+1} ) =
+O(n)\)</span>. The recurrence then gives <span
+class="math inline">\(\log \delta_n = O(2^n)\)</span>, while</p>
+<p><span class="math display">\[
+\log x_n = S_n \log b - \log c_n \geq ( n b^n - 2 ) \log b.
+\]</span></p>
+<p>Therefore <span class="math inline">\(\log \delta_{n+1} / \log x_n =
+O( 2^n / ( n b^n ) ) \to 0\)</span> for every <span
+class="math inline">\(b \geq 2\)</span>, which is the required
+condition. At <span class="math inline">\(b = 2\)</span> the quotient
+decays only like <span class="math inline">\(1/n\)</span>: binary is
+exactly the base at which this hypothesis is tight, though still
+satisfied.</p>
+<p><em>The exponent.</em> Since <span class="math inline">\(c_n\)</span>
+is bounded,</p>
+<p><span class="math display">\[
+\limsup_{n\to\infty} \frac{\log X_{n+1}}{\log X_n}
+= \lim_{n\to\infty} \frac{S_{n+1}}{S_n}
+= b.
+\]</span></p>
+<p>The criterion yields <span class="math inline">\(\mu( r_1 - V_b ) =
+b\)</span>. The irrationality exponent is invariant under the map <span
+class="math inline">\(x \mapsto r_1 - x\)</span> with <span
+class="math inline">\(r_1\)</span> rational, so <span
+class="math inline">\(\mu(V_b) = b\)</span>. ∎</p>
+<p><strong>Corollary 4.</strong> The Vulcan constant, OEIS A308705, has
+irrationality exponent <span class="math inline">\(2\)</span>: it is
+approximable by rationals no better than almost every real number,
+despite its explicit digit structure.</p>
+<p><strong>Remark 1.</strong> Theorem 4 recovers Theorem 3 for <span
+class="math inline">\(b \geq 3\)</span> in one stroke, but Theorem 3 is
+not thereby made redundant: its convergents and reduced denominators (4)
+are explicit, which the series criterion does not provide.</p>
+<p><strong>Remark 2.</strong> Theorem 4 does not supersede Theorem 1
+either. For <span class="math inline">\(b \geq 3\)</span> the value
+<span class="math inline">\(\mu(V_b) = b &gt; 2\)</span> already implies
+transcendence by Roth’s theorem, but <span
+class="math inline">\(\mu(V_2) = 2\)</span> is compatible with
+algebraicity; the transcendence of the binary Vulcan constant genuinely
+requires the <span class="math inline">\(p\)</span>-adic information in
+Ridout’s theorem.</p>
+<p><strong>Remark 3.</strong> For the classical Champernowne constants
+<span class="math inline">\(C_b\)</span>, obtained by concatenating the
+positive integers without padding, the exact value <span
+class="math inline">\(\mu(C_b) = b\)</span> for every <span
+class="math inline">\(b \geq 2\)</span> — including the boundary case
+<span class="math inline">\(\mu(C_2) = 2\)</span> — was established by
+Amou in 1991 by a different method. Theorem 4 shows that the padded
+shortlex family exhibits the same phenomenon. The two families share the
+block-exponent asymptotics <span class="math inline">\(S_n / S_{n-1} \to
+b\)</span> but differ in their block contents and denominators, and the
+authors have not located an exponent computation for any padded
+all-words concatenation constant in the literature.</p>
+<h2 id="conclusion">7. Conclusion</h2>
 <p>The generalized Vulcan constants constitute an explicitly computable
-family of transcendental normal numbers. Their construction admits
-rational approximations whose denominators contain sufficiently large
-powers of the underlying base to invoke Ridout’s theorem.</p>
+family of transcendental normal numbers whose irrationality exponents
+are known exactly in every base. Their construction admits rational
+approximations whose denominators contain sufficiently large powers of
+the underlying base to invoke Ridout’s theorem, and whose errors form a
+telescoping series fast-converging enough for the exponent criterion of
+Duverney, Kurosawa, and Shiokawa.</p>
 <p>For bases greater than two, the ordinary irrationality exponent alone
 suffices to establish transcendence through Roth’s theorem. The binary
 case illustrates the additional power of <span
-class="math inline">\(p\)</span>-adic Diophantine approximation, which
-establishes transcendence even when the irrationality exponent may equal
-two.</p>
-<p>The exact irrationality exponent of the binary Vulcan constant
-remains undetermined by the present argument. Its normality in
-multiplicatively independent bases and its algebraic independence from
-other mathematical constants are also natural subjects for further
-investigation.</p>
+class="math inline">\(p\)</span>-adic Diophantine approximation: with
+<span class="math inline">\(\mu(V_2) = 2\)</span>, the binary Vulcan
+constant is approximable no better than a generic real number, and its
+transcendence rests entirely on the <span
+class="math inline">\(p\)</span>-adic refinement.</p>
+<p>The explicit continued fraction expansion of <span
+class="math inline">\(V_2\)</span>, approachable through folding-lemma
+constructions on the convergents of Section 5, is a natural subject for
+further work, as are normality in multiplicatively independent bases and
+algebraic independence from other mathematical constants.</p>
+<p>On priority: the analogous result for the classical unpadded
+Champernowne constants is due to Amou (1991), so the phenomenon <span
+class="math inline">\(\mu = b\)</span> at every base is not new in
+itself; what the present paper contributes is the result for the padded
+shortlex family, together with a short self-contained route through the
+telescoping series and the Duverney–Kurosawa–Shiokawa criterion. Neither
+source paper applies the criterion to a concatenation constant, and a
+search of the surrounding literature has not located an exponent
+computation for the padded variant.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>Champernowne, D. G. (1933). The Construction of Decimals Normal in
@@ -525,17 +732,43 @@ Numbers and Computer Science</a>. In <em>Sequences, Groups, and Number
 Theory</em>, Trends in Mathematics, Birkhäuser.</li>
 <li>McFadzean, D. (2019). <a href="https://oeis.org/A308705">OEIS
 A308705</a>. The On-Line Encyclopedia of Integer Sequences.</li>
+<li>Duverney, D., Kurosawa, T., and Shiokawa, I. (2020). Irrationality
+Exponents of Certain Fast Converging Series of Rational Numbers.
+<em>Tsukuba Journal of Mathematics</em>, 44(2), 235–250. <a
+href="https://projecteuclid.org/journals/tsukuba-journal-of-mathematics/volume-44/issue-2/Irrationality-exponents-of-certain-fast-converging-series-of/10.21099/tkbjm/20204402235.full">Project
+Euclid</a>.</li>
+<li>Amou, M., and Bugeaud, Y. (2010). Exponents of Diophantine
+Approximation and Expansions in Integer Bases. <em>Journal of the London
+Mathematical Society</em>, 81(2), 297–316. <a
+href="https://irma.math.unistra.fr/~bugeaud/travaux/ExpBase1.pdf">Preprint</a>.</li>
+<li>Amou, M. (1991). Approximation to Certain Transcendental Decimal
+Fractions by Algebraic Numbers. <em>Journal of Number Theory</em>,
+37(2), 231–241.</li>
 </ol>
 <p><strong>Acknowledgment.</strong> The transcendence proof and its
 extensions were developed in collaboration with OpenAI GPT-6.2. An
 adversarial review of the arguments, including independent numerical
 verification of the digit expansions, the error identity, the exact
 common-divisor computation, and the exponent asymptotics, was performed
+by Anthropic Claude Fable 5. The route to the exact exponent in every
+base (Section 6) was proposed by OpenAI GPT-6.2 by way of the
+Duverney–Kurosawa–Shiokawa criterion; the telescoping identity, the
+hypotheses of the criterion, and the statements of the cited theorems
+were verified against the sources, in exact arithmetic where applicable,
 by Anthropic Claude Fable 5.</p>
 <h2 id="status">Status</h2>
-<p><strong>Research draft, version 1.0.</strong> The derivations have
-not been independently refereed. The literature search supporting the
-priority discussion is not conclusive.</p>
+<p><strong>Research draft, version 1.1.</strong> Version 1.0
+(2026-12-12) established transcendence, normality, and the exponent for
+<span class="math inline">\(b \geq 3\)</span>. Version 1.1 (2026-12-13)
+adds Section 6, determining <span class="math inline">\(\mu(V_b) =
+b\)</span> for every base and in particular <span
+class="math inline">\(\mu(V_2) = 2\)</span>. The derivations have not
+been independently refereed. A literature search found no prior exponent
+computation for padded all-words concatenation constants; the
+attribution of <span class="math inline">\(\mu(C_b) = b\)</span> for the
+unpadded Champernowne constants to Amou (1991) rests on consistent
+secondary sources, and verification against the primary text remains
+outstanding.</p>
 
     </article>
     <footer>

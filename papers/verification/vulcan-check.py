@@ -2,10 +2,12 @@
 """Exact-arithmetic verification for the Vulcan constant papers.
 
 Covers the v1.0 structural claims (error identity, exact gcd, reduced
-denominator, exponent asymptotics) and the v1.1 proposal's checkable
-claims (consecutive-approximation identity, x_n closed form, continued-
-fraction table, prefix preservation, junction ratios). See issues #212
-and the reviews on it.
+denominator, exponent asymptotics), the v1.1 main route (telescoping
+identity, series representation, and the hypotheses of the
+Duverney-Kurosawa-Shiokawa criterion, Section 6 of the paper), and the
+folding-CF proposal's checkable claims (consecutive-approximation
+identity, x_n closed form, continued-fraction table, prefix
+preservation). See issue #212 and the reviews on it.
 
 Run: python3 vulcan-check.py        (takes under a minute)
 """
@@ -79,6 +81,48 @@ def check_v10(b, nmax):
     print(f"v1.0 claims hold for b={b}, n=2..{nmax}")
 
 
+def check_dks(b, nmax):
+    """Section 6 of the paper: telescoping lemma and DKS hypotheses."""
+    big = digits(b, nmax + 2)
+
+    def c_n(n):
+        B = b**n
+        return (Fraction(B*B - B + 1, (B - 1)**2)
+                - Fraction(1, (b*B - 1)**2))
+
+    # the two forms of c_n agree
+    for n in range(1, nmax + 1):
+        B = Fraction(b**n)
+        assert c_n(n) == B/(B-1) + 1/(B-1)**2 - 1/(b*B-1)**2, (b, n)
+        assert 1 < c_n(n) < 3, (b, n)
+
+    # Lemma 2: r_n - r_{n+1} = c_n / b^S_n, exactly
+    # (approximation() at n=1 gives r_1 = 1/(b-1)^2, the empty prefix)
+    assert approximation(big, b, 1) == Fraction(1, (b - 1)**2)
+    for n in range(1, nmax + 1):
+        r_n = approximation(big, b, n)
+        r_next = approximation(big, b, n + 1)
+        assert r_n - r_next == c_n(n) / b**S(b, n), (b, n)
+
+    # telescoping: r_1 - r_N = sum of the series terms
+    total = sum((c_n(n) / b**S(b, n) for n in range(1, nmax + 1)), Fraction(0))
+    assert total == Fraction(1, (b - 1)**2) - approximation(big, b, nmax + 1)
+
+    # growth bookkeeping: S_{n+1} - b S_n and S_{n+1} - 2 S_n
+    for n in range(1, nmax + 1):
+        assert S(b, n+1) - b*S(b, n) == sum(b**k for k in range(1, n+2)), (b, n)
+        E = sum(b**k for k in range(1, n+2)) + (b - 2) * S(b, n)
+        assert S(b, n+1) - 2*S(b, n) == E and E > 0, (b, n)
+
+    # denominator hypothesis: den(c_n^2 / c_{n+1}) stays O(n) digits,
+    # so log delta_n = O(2^n) = o(S_n log b)
+    worst = max((c_n(n)**2 / c_n(n+1)).denominator.bit_length()
+                for n in range(1, nmax + 1))
+    assert worst < 16 * (nmax + 1) * b.bit_length() + 64
+    print(f"v1.1 Section 6 claims hold for b={b}, n=1..{nmax} "
+          f"(telescoping exact, max step-denominator {worst} bits)")
+
+
 def cf(fr):
     a, q = fr.numerator, fr.denominator
     out = []
@@ -125,4 +169,6 @@ def check_v11(nmax):
 if __name__ == '__main__':
     for b in (2, 3, 4):
         check_v10(b, 6)
+    for b in (2, 3, 4):
+        check_dks(b, 6)
     check_v11(10)
