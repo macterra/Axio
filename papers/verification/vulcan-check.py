@@ -42,17 +42,32 @@ def approximation(big, b, n):
 
 def check_v10(b, nmax):
     big = digits(b, nmax + 2)
+    M = len(big)
     val = 0
     for d in big:
         val = val * b + d
-    V = Fraction(val, b**len(big))
+    V = Fraction(val, b**M)          # truncation: V <= V_b < V + b^-M
+    tail = Fraction(1, b**M)         # upper bound on the omitted digits
     for n in range(2, nmax + 1):
         m = S(b, n - 1)
+        Sn = S(b, n)
         B = b**n
         r = approximation(big, b, n)
-        # error identity and inequality (1)
+        # Section 3 error identity, checked exactly against the truncated
+        # tail T_trunc (the digits from position S_n onward): both sides of
+        #   r_n - V_b = b^-S_n (B/(B-1) + 1/(B-1)^2 - T_n)
+        # truncate to the same finite digit string, so equality is exact.
+        t_val = 0
+        for d in big[Sn:]:
+            t_val = t_val * b + d
+        T_trunc = Fraction(t_val, b**(M - Sn))
+        c = Fraction(B, B - 1) + Fraction(1, (B - 1)**2)
+        assert r - V == Fraction(1, b**Sn) * (c - T_trunc), (b, n)
+        # inequality (1) for V_b itself, not just the truncation:
+        #   upper: r - V_b < r - V        (V <= V_b)
+        #   lower: r - V_b > r - V - tail (V_b < V + tail)
         E = r - V
-        assert 0 < E < 2 * Fraction(1, b**S(b, n)), (b, n)
+        assert E - tail > 0 and E < 2 * Fraction(1, b**Sn), (b, n)
         # exact gcd and reduced denominator (4)
         A = 0
         for d in big[:m]:
