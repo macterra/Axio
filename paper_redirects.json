@@ -3,13 +3,8 @@
     "_usage": "Add entries like: 'Old-Paper-Name': 'New-Paper-Name' (with or without .html extension)",
     "_example": "'Old-Title': 'Better-Title'",
     "Against-The-Recovery-Of-Egoism": "Axionic-Agency-I.3.1",
-    "Axionic-Alignment-I": "Axionic-Agency-I.1",
     "Alignment-As-Semantic-Constraint": "Axionic-Agency-I.2",
-    "Axionic-Kernel-Checklist": "Axionic-Agency-I.5",
-    "Axionic-Kernel-Formal-Properties": "Axionic-Agency-I.6",
-    "Conditionalism-And-Goal-Interpretation": "Axionic-Agency-I.4",
-    "The-Interpretation-Operator": "Axionic-Agency-I.7",
-    "Universality-And-Anti-Egoism": "Axionic-Agency-I.3",
+    "Axionic-Alignment-I": "Axionic-Agency-I.1",
     "Axionic-Alignment-I.1": "Axionic-Agency-I.1",
     "Axionic-Alignment-I.2": "Axionic-Agency-I.2",
     "Axionic-Alignment-I.3": "Axionic-Agency-I.3",
@@ -38,5 +33,11 @@
     "Axionic-Alignment-IV.3": "Axionic-Agency-IV.3",
     "Axionic-Alignment-IV.4": "Axionic-Agency-IV.4",
     "Axionic-Alignment-IV.5": "Axionic-Agency-IV.5",
-    "Axionic-Alignment-IV.6": "Axionic-Agency-IV.6"
+    "Axionic-Alignment-IV.6": "Axionic-Agency-IV.6",
+    "Axionic-Kernel-Checklist": "Axionic-Agency-I.5",
+    "Axionic-Kernel-Formal-Properties": "Axionic-Agency-I.6",
+    "Conditionalism-And-Goal-Interpretation": "Axionic-Agency-I.4",
+    "Safety-by-Architecture": "Structural-Alignment-II",
+    "The-Interpretation-Operator": "Axionic-Agency-I.7",
+    "Universality-And-Anti-Egoism": "Axionic-Agency-I.3"
 }
