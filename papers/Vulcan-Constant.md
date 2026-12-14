@@ -6,7 +6,7 @@ David McFadzean<br>
 
 ## Abstract
 
-The Vulcan constant, catalogued as OEIS A308705, is obtained by concatenating all finite nonempty binary words in order of increasing length and lexicographic order within each length. We generalize this construction to arbitrary integer bases and prove that every resulting constant is transcendental by constructing rational approximations satisfying Ridout's extension of Roth's theorem. We also provide an elementary proof of the previously established normality of these constants in their respective bases and determine their irrationality exponents exactly: $\mu(V_b) = b$ for every base $b \geq 2$. In particular the binary Vulcan constant has irrationality exponent two, the value taken by almost all real numbers. The exponent is obtained by expressing the approximation error as a telescoping series of rational terms and applying a criterion of Duverney, Kurosawa, and Shiokawa for fast converging series.
+The Vulcan constant, catalogued as OEIS A308705, is obtained by concatenating all nonempty binary words in order of increasing length and lexicographic order within each length. We generalize this construction to integer bases $b\geq 2$, prove transcendence by Ridout's theorem and give an elementary proof of normality in base $b$. We show that the rational approximations $r_n$ arising from the blocks eventually set every successive record for minimizing $q^2|V_b-p/q|$ as the denominator bound increases. An elementary comparison of two rational numbers then gives the exact irrationality exponent $\mu(V_b)=b$ and a second-order asymptotic for the best approximation exponents. In particular, the binary Vulcan constant has irrationality exponent two.
 
 ## 1. Introduction
 
@@ -152,12 +152,23 @@ $$
 0 < r_n - V_b < 2 b^{-S_n}. \tag{1}
 $$
 
-We now apply Ridout's theorem.
+We will use the **reduced denominator** $q_n$ both here and in Section 5. The numerator $P_n$ is coprime to $(B-1)^2$. For $n\geq 2$, the prefix represented by $A_n$ ends with the last two words of $W_{n-1}$. Its final $n-1$ digits are all $b-1$ and the preceding digit is $b-2$. Consequently
+
+$$
+A_n+1=b^{n-1}U_n,\qquad U_n\equiv -1\pmod b.
+$$
+
+Since $(B-1)^2\equiv 1\pmod{b^n}$, we also have $P_n\equiv -b^{n-1}\pmod{b^n}$. Thus $\gcd(P_n,Q_n)=b^{n-1}$, even for composite $b$, and
+
+$$
+q_n=b^{m-n+1}(B-1)^2,\qquad
+\log_b q_n=m+n+1+o(1). \tag{2}
+$$
 
 Let $\mathcal P$ be the finite set of prime divisors of $b$. Ridout's extension of Roth's theorem states that for any irrational algebraic real number $\alpha$ and any $\varepsilon > 0$, the inequality
 
 $$
-\left( \prod_{p \in \mathcal P} |q|_p \right) \left| \alpha - \frac{a}{q} \right| < q^{-2-\varepsilon} \tag{2}
+\left( \prod_{p \in \mathcal P} |q|_p \right) \left| \alpha - \frac{a}{q} \right| < q^{-2-\varepsilon} \tag{3}
 $$
 
 has only finitely many solutions in reduced rational numbers $a/q$, with $q > 0$.
@@ -168,62 +179,15 @@ $$
 |q|_p = p^{-v_p(q)}.
 $$
 
-Since $B - 1$ is coprime to $b$,
+Since $B-1$ is coprime to $b$, (2) gives $\prod_{p\in\mathcal P}|q_n|_p=b^{-m+n-1}$. Fix $0<\varepsilon<b-1$. By (1) and (2),
 
 $$
-\prod_{p \in \mathcal P} |Q_n|_p = b^{-m}.
+q_n^{2+\varepsilon}\left(\prod_{p\in\mathcal P}|q_n|_p\right)|V_b-r_n|
+\leq b^{(1+\varepsilon)m-S_n+O_b(n)}
+\longrightarrow 0,
 $$
 
-Also,
-
-$$
-Q_n < b^{m+2n}.
-$$
-
-Combining these observations with (1) gives
-
-$$
-Q_n^{2+\varepsilon} \left( \prod_{p \in \mathcal P} |Q_n|_p \right) |V_b - r_n| < 2 b^{(1+\varepsilon)m + (4+2\varepsilon)n - S_n}.
-$$
-
-Choose any positive $\varepsilon$ satisfying
-
-$$
-0 < \varepsilon < b - 1.
-$$
-
-Because
-
-$$
-\frac{S_n}{m} \longrightarrow b
-\qquad\text{and}\qquad
-\frac{n}{m} \longrightarrow 0,
-$$
-
-we obtain
-
-$$
-\lim_{n\to\infty} Q_n^{2+\varepsilon} \left( \prod_{p \in \mathcal P} |Q_n|_p \right) |V_b - r_n| = 0. \tag{3}
-$$
-
-It remains to account for reduction to lowest terms. Let
-
-$$
-d_n = \gcd(P_n, Q_n), \qquad q_n = \frac{Q_n}{d_n}.
-$$
-
-Then, using $\prod_{p \in \mathcal P} p^{v_p(d_n)} \leq d_n \leq d_n^{2+\varepsilon}$,
-
-$$
-q_n^{2+\varepsilon} \prod_{p \in \mathcal P} |q_n|_p
-= Q_n^{2+\varepsilon} \prod_{p \in \mathcal P} |Q_n|_p
-\cdot d_n^{-2-\varepsilon} \prod_{p \in \mathcal P} p^{v_p(d_n)}
-\leq Q_n^{2+\varepsilon} \prod_{p \in \mathcal P} |Q_n|_p.
-$$
-
-Thus reduction cannot invalidate (3).
-
-By Lemma 1, $V_b$ is irrational. Since the rational approximations converge to $V_b$ and none equals it, they contain infinitely many distinct reduced fractions. Equation (3) therefore supplies infinitely many solutions to Ridout's inequality.
+because $S_n/m\to b$ and $n/m\to0$. The reduced denominators tend to infinity, so these fractions give infinitely many solutions to (3) with $\alpha=V_b$. By Lemma 1, $V_b$ is irrational.
 
 This contradicts the assumption that $V_b$ is algebraic.
 
@@ -331,278 +295,186 @@ $$
 
 **Corollary 2.** The Vulcan constant is normal in base 2.
 
-## 5. Irrationality exponents
+## 5. Record approximations
 
-The rational approximations constructed in Section 3 also provide quantitative information about the Diophantine properties of the generalized Vulcan constants.
-
-Recall that the irrationality exponent of an irrational real number $\alpha$ is
+How well can a rational with denominator below $q_{n+1}$ approximate $V_b$? To compare fractions with different denominators, write
 
 $$
-\mu(\alpha) = \sup\left\lbrace \tau : 0 < \left| \alpha - \frac{a}{q} \right| < q^{-\tau} \text{ infinitely often} \right\rbrace,
+R_x(p/q)=\frac{1}{q^2|x-p/q|},\qquad p/q\ne x.
 $$
 
-where the fractions are reduced.
+We take fractions in lowest terms with $q>0$. A larger value of $R_x$ means a smaller error after scaling by $q^2$.
 
-**Theorem 3.** The generalized Vulcan constants satisfy
+**Theorem 3.** For all sufficiently large $n$, the unique maximizer of $R_{V_b}(p/q)$ over $1\leq q<q_{n+1}$ is $r_n$. In fact,
+
+$$
+\sup_{\substack{1\leq q<q_{n+1}\\ p/q\ne r_n}} R_{V_b}(p/q)
+=o\bigl(R_{V_b}(r_n)\bigr). \tag{4}
+$$
+
+Thus the $r_n$ eventually set every successive record. To see why, we first compare the rational targets $r_n$ and $r_{n+1}$. The following identity bounds the improvement possible for every competing fraction at once.
+
+### Comparing two rationals
+
+For rational $x=u/v$ in lowest terms let $M(x)=\sup_{p/q\ne x}R_x(p/q)$. This is finite since $|uq-vp|\geq 1$ gives $R_x(p/q)\leq v/q$. For any integers $h,j$ with $h(hx-j)\ne0$ we also have
+
+$$
+\frac{1}{|h(hx-j)|}\leq M(x),
+$$
+
+since reducing $j/h$ can only increase the reciprocal on the left.
+
+**Lemma 2.** For distinct rationals $x=u/v$ and $y$, write
+
+$$
+\frac{1}{v^2(y-x)}=\frac{A}{D}
+$$
+
+in lowest terms with $D>0$. Then $R_y(x)=|A|/D$, and for $p/q\ne x,y$,
+
+$$
+R_y(p/q)\leq (1+D^2)M(x). \tag{5}
+$$
+
+*Proof.* The equality follows from the definition. For a competitor $p/q$, set
+
+$$
+k=uq-vp,\qquad h=Dq+Avk,\qquad j=Dp+Auk.
+$$
+
+Direct substitution gives $h=Av^2(qy-p)\ne0$ and $hx-j=D(qx-p)\ne0$. Hence
 
 $$
 \boxed{
-2 \leq \mu(V_2) \leq 3,
-\qquad
-\mu(V_b) = b \quad\text{for } b \geq 3.
-}
+\frac{1}{q(qy-p)}
+=\frac{1}{q(qx-p)}-\frac{D^2}{h(hx-j)}.
+} \tag{6}
 $$
 
-For $b = 2$ the lower bound is the trivial one valid for every irrational number; the elementary method of this section yields no improvement over it. Section 6 closes the gap by a different method, which determines the exponent exactly in every base; the present proof is retained because it exhibits the explicit convergents and their reduced denominators.
+Taking absolute values and applying the two bounds defining $M(x)$ proves (5). ∎
 
-### Proof
+### Proof of Theorem 3
 
-We first determine the reduced denominator of $r_n$. Assume $n \geq 2$.
-
-Put
+**Size of the step.** Write $E_n=r_n-V_b$. The exact error formula in Section 3 gives $E_n\sim b^{-S_n}$, since $T_n$ begins with $n+1$ zeros. In that formula, replacing the tail $T_n$ by $(bB-1)^{-2}$ replaces $V_b$ by $r_{n+1}$. Thus, with $B=b^n$,
 
 $$
-D_n = (b^n - 1)^2.
+r_n-r_{n+1}=b^{-S_n}c_n,\qquad
+c_n=1+\frac{B}{(B-1)^2}-\frac{1}{(bB-1)^2}. \tag{7}
 $$
 
-The numerator is $A_n D_n + 1$, which is coprime to $D_n$.
+Here $1<c_n<3$ and $c_n\to1$. Both numerator and denominator of $c_n$ are $b^{O(n)}$, as is seen by clearing $(B-1)^2(bB-1)^2$.
 
-Moreover, the prefix represented by $A_n$ ends with the final two words of $W_{n-1}$, which in lexicographic order are $(b-1)^{n-2}(b-2)$ and $(b-1)^{n-1}$. The prefix therefore ends with exactly $n-1$ consecutive digits equal to $b-1$, preceded by the digit $b-2$. Hence
+Set $G_n=S_n-2S_{n-1}$. By (2) and (7),
 
 $$
-A_n + 1 = b^{n-1} U_n, \qquad \gcd(U_n, b) = 1.
+t_n=R_{r_{n+1}}(r_n)
+=\frac{1}{q_n^2(r_n-r_{n+1})}
+=\frac{b^{G_n+2n-2}}{(B-1)^4c_n}.
+$$
+
+Let $D_n$ be the reduced denominator of $t_n$. The key growth estimate is
+
+$$
+G_{n+1}-G_n=((b-2)n+b)b^n.
+$$
+
+Even in base two the increment is $2^{n+1}$. In particular $G_n\to\infty$, so the power of $b$ in the numerator of $t_n$ is eventually integral. It follows that $D_n=b^{O(n)}$ and $\log_b t_n=G_n-2n-2+o(1)$. Hence $t_n\to\infty$ and
+
+$$
+\rho_n=(1+D_n^2)\frac{t_{n-1}}{t_n}\longrightarrow 0. \tag{8}
+$$
+
+**Records for the rational targets.** Apply Lemma 2 with $x=r_n$ and $y=r_{n+1}$, so that $A/D=-t_n$. The fraction $r_n$ itself gives $t_n$. Every other competitor gives at most $(1+D_n^2)M(r_n)$. Dividing by $t_n$ and writing $F_n=M(r_{n+1})/t_n$, we obtain
+
+$$
+1\leq F_n\leq \max\{1,\rho_n F_{n-1}\}.
+$$
+
+Eventually $\rho_n\leq 1/2$. Iterating from any such point forces $F_n=1$ after finitely many steps, and it stays equal to one. Applying (5) once more, we find that for all large $n$ and all $p/q\ne r_n,r_{n+1}$,
+
+$$
+R_{r_{n+1}}(p/q)\leq (1+D_n^2)t_{n-1}=\rho_n t_n.
+$$
+
+**Passage to the limit.** When $q<q_{n+1}$ the fraction $r_{n+1}$ is excluded. Replacing the target $r_{n+1}$ by $V_b$ changes each scaled error $q^2|r_{n+1}-p/q|$ by at most
+
+$$
+q_{n+1}^2 E_{n+1}\sim \frac{1}{t_{n+1}}=o(1/t_n),
+$$
+
+by (7) and (8). At $r_n$ the scaled error is therefore asymptotic to $1/t_n$. For every other fraction in the range it is at least $1/(\rho_n t_n)-o(1/t_n)$. Since $\rho_n\to0$, this proves (4). ∎
+
+## 6. The exact irrationality exponent and its next term
+
+For $q>1$ put
+
+$$
+\lambda(p/q)=\frac{-\log|V_b-p/q|}{\log q}
+=2+\frac{\log R_{V_b}(p/q)}{\log q},
+$$
+
+where $\log$ denotes the natural logarithm. The irrationality exponent $\mu(V_b)$ is the limsup of $\lambda(p/q)$ as the reduced denominator tends to infinity.
+
+**Theorem 4.** For every integer $b\geq2$,
+
+$$
+\boxed{\mu(V_b)=b.}
+$$
+
+More precisely,
+
+$$
+\boxed{
+\limsup_{\substack{q\to\infty\\(p,q)=1}}
+(\lambda(p/q)-b)\log\log q=b\log b.
+} \tag{9}
+$$
+
+*Proof.* For $q_n\leq q<q_{n+1}$ and $n$ sufficiently large, Theorem 3 and $R_{V_b}(r_n)\sim t_n\to\infty$ give
+
+$$
+\lambda(p/q)\leq 2+\frac{\log R_{V_b}(r_n)}{\log q_n}
+=\lambda(r_n)=\frac{S_n+o(1)}{S_{n-1}+n+1+o(1)}.
 $$
 
 Since
 
 $$
-D_n \equiv 1 \pmod{b^n},
+S_n-bS_{n-1}=\sum_{k=1}^n b^k,\qquad
+S_{n-1}\sim \frac{n b^n}{b-1},
 $$
 
-the exact common divisor of the numerator and denominator is
+we have $\lambda(r_n)=b+b/n+o(1/n)$. The bound is attained at $r_n$ in each interval, proving $\mu(V_b)=b$. Moreover, $\log\log q\sim n\log b$ uniformly throughout the interval by (2) at both endpoints. Multiplying the bound on $\lambda(p/q)-b$ by $\log\log q$ and again taking $p/q=r_n$ for the lower bound proves (9). ∎
+
+**Corollary 3.** No generalized Vulcan constant is a Liouville number. In particular $\mu(V_2)=2$. Nevertheless $q_n^2|V_2-r_n|\to0$, so $V_2$ is not badly approximable.
+
+### Relation to series criteria
+
+The exponent alone also follows from the series argument of version 1.1. Telescoping (7) gives
 
 $$
-\gcd(P_n, Q_n) = b^{n-1}.
+\frac{1}{(b-1)^2}-V_b=\sum_{n=1}^{\infty}\frac{1}{X_n},
+\qquad X_n=b^{S_n}/c_n>1.
 $$
 
-The reduced denominator is consequently
+Indeed, $X_{n+1}/X_n^2=b^{G_{n+1}}c_n^2/c_{n+1}\to\infty$, and the logarithm of its reduced denominator is $O(n)$. Thus the auxiliary denominators of Duverney, Kurosawa and Shiokawa (Theorem 1), defined by
 
 $$
-q_n = b^{S_{n-1} - n + 1} (b^n - 1)^2. \tag{4}
+\delta_1=\operatorname{den}(X_1),\qquad
+\delta_{n+1}=\delta_n^2\operatorname{den}(X_{n+1}/X_n^2),
 $$
 
-Writing
+satisfy $\log\delta_{n+1}=O(2^n)=o(\log X_n)$, since $\log X_n\geq nb^n\log b-O(1)$. Their criterion gives $\limsup \log X_{n+1}/\log X_n=b$ as the irrationality exponent of the sum. A rational translation and a change of sign preserve this exponent.
 
-$$
-E_n = |V_b - r_n|,
-$$
-
-the exact error expression from Section 3 gives
-
-$$
-E_n = b^{-S_n} (1 + o(1)),
-$$
-
-because the expansion of $T_n$ begins with $n+1$ zeros, so that $T_n \to 0$, while $B/(B-1) + 1/(B-1)^2 \to 1$.
-
-By (4),
-
-$$
-\log_b q_n = S_{n-1} + n + 1 + o(1).
-$$
-
-We obtain
-
-$$
-\lim_{n\to\infty} \frac{-\log E_n}{\log q_n} = b. \tag{5}
-$$
-
-This immediately establishes
-
-$$
-\mu(V_b) \geq b.
-$$
-
-For the upper bound, define
-
-$$
-H_n = \frac{1}{2 q_n E_n}.
-$$
-
-By (5) and the asymptotics of $S_n$,
-
-$$
-\frac{\log H_n}{\log q_n} \longrightarrow b - 1,
-\qquad
-\frac{\log q_n}{\log q_{n-1}} \longrightarrow b.
-$$
-
-The sequence $H_n$ is therefore eventually strictly increasing and unbounded.
-
-For an arbitrary reduced fraction $a/q$ with sufficiently large denominator, choose $n$ so that
-
-$$
-H_{n-1} < q \leq H_n.
-$$
-
-If $a/q \neq r_n$, separation of distinct rational numbers gives
-
-$$
-\left| \frac{a}{q} - r_n \right| \geq \frac{1}{q q_n}.
-$$
-
-By the definition of $H_n$,
-
-$$
-E_n \leq \frac{1}{2 q q_n}.
-$$
-
-The triangle inequality now gives
-
-$$
-\left| V_b - \frac{a}{q} \right| \geq \frac{1}{2 q q_n}.
-$$
-
-The asymptotic relations above imply
-
-$$
-q_n \leq q^{b/(b-1) + o(1)}.
-$$
-
-Thus, for these fractions,
-
-$$
-\left| V_b - \frac{a}{q} \right| \geq q^{-1 - b/(b-1) - o(1)}.
-$$
-
-For fractions equal to $r_n$, equation (5) applies directly.
-
-Combining the two cases gives
-
-$$
-b \leq \mu(V_b) \leq \max\left\lbrace b,\ 1 + \frac{b}{b-1} \right\rbrace.
-$$
-
-For $b \geq 3$, the maximum equals $b$. For $b = 2$, it equals three. This proves the theorem. ∎
-
-**Corollary 3.** No generalized Vulcan constant is a Liouville number.
-
-## 6. The exact irrationality exponent in every base
-
-The obstruction at $b = 2$ in Theorem 3 is structural: the quality of the approximations $r_n$ is governed by the ratio $S_n / S_{n-1} \to b$, and at $b = 2$ this ratio tends to exactly $2$, the boundary below which the convergent-based argument says nothing beyond the trivial bounds. The difficulty disappears when the error $r_1 - V_b$ is written as a series whose consecutive terms are compared by their *difference* of exponents rather than their ratio.
-
-**Lemma 2.** For every $n \geq 1$, with $B = b^n$,
-
-$$
-r_n - r_{n+1} = \frac{c_n}{b^{S_n}},
-\qquad
-c_n = \frac{B^2 - B + 1}{(B-1)^2} - \frac{1}{(bB-1)^2},
-$$
-
-and $1 < c_n < 3$.
-
-*Proof.* Write $m = S_{n-1}$, so that $S_n = m + nB$. The block $W_n$ represents the integer
-
-$$
-C_n = \sum_{j=0}^{B-1} j \, B^{B-1-j},
-$$
-
-and therefore $A_{n+1} = A_n b^{nB} + C_n$, where $b^{nB} = B^B$. Since $r_n = b^{-m} ( A_n + (B-1)^{-2} )$ and $r_{n+1} = b^{-S_n} ( A_{n+1} + (bB-1)^{-2} )$, the prefix terms cancel and
-
-$$
-r_n - r_{n+1}
-= b^{-S_n} \left( \frac{B^B}{(B-1)^2} - C_n - \frac{1}{(bB-1)^2} \right).
-$$
-
-From $\sum_{j=0}^{\infty} j B^{-j} = B/(B-1)^2$ we get $B^B/(B-1)^2 = B^{B-1} \sum_{j=0}^{\infty} j B^{-j}$, hence
-
-$$
-\frac{B^B}{(B-1)^2} - C_n = B^{B-1} \sum_{j=B}^{\infty} j B^{-j}
-= \frac{B^2 - B + 1}{(B-1)^2},
-$$
-
-using $\sum_{j \geq N} j x^j = x^N ( N(1-x) + x ) / (1-x)^2$ with $x = 1/B$ and $N = B$. This proves the identity. For the bounds, write $c_n = 1 + B/(B-1)^2 - (bB-1)^{-2}$. Since $(bB-1)^2 > (B-1)^2$ and $B \geq 2$, the last term satisfies $(bB-1)^{-2} < (B-1)^{-2} \leq B/(B-1)^2$, so $c_n > 1$. The middle term $B/(B-1)^2$ is decreasing in $B$ and attains its maximum value $2$ at $B = 2$, where $c_1 = 3 - \tfrac{1}{9} = \tfrac{26}{9}$; hence $c_n \leq \tfrac{26}{9} < 3$ for all $b$ and $n$. ∎
-
-Since $0 < r_n - V_b < 2 b^{-S_n} \to 0$ by inequality (1), the differences telescope and, writing $X_n = b^{S_n} / c_n$,
-
-$$
-r_1 - V_b = \sum_{n=1}^{\infty} \frac{c_n}{b^{S_n}} = \sum_{n=1}^{\infty} \frac{1}{X_n},
-$$
-
-with $r_1 = (b-1)^{-2}$. Equivalently,
-
-$$
-V_b = \frac{1}{(b-1)^2} - \sum_{n=1}^{\infty} \frac{c_n}{b^{S_n}}.
-$$
-
-**Theorem 4.** For every integer $b \geq 2$,
-
-$$
-\boxed{\mu(V_b) = b.}
-$$
-
-In particular $\mu(V_2) = 2$.
-
-### Proof
-
-We apply the criterion of Duverney, Kurosawa, and Shiokawa (Theorem 1 of their paper): if $\lbrace x_n \rbrace$ is a sequence of rational numbers greater than one with $x_{n+1} \geq x_n^2$ for all sufficiently large $n$, if $\varepsilon_n \in \lbrace -1, 1 \rbrace$, and if the denominators $\delta_1 = \mathrm{den} x_1$, $\delta_{n+1} = \delta_n^2 \mathrm{den} ( x_{n+1} / x_n^2 )$ satisfy $\log \delta_{n+1} = o( \log x_n )$, then
-
-$$
-\mu\!\left( \sum_{n=1}^{\infty} \frac{\varepsilon_n}{x_n} \right)
-= \limsup_{n\to\infty} \frac{\log x_{n+1}}{\log x_n}.
-$$
-
-We verify the hypotheses for $x_n = X_n$ with $\varepsilon_n = 1$.
-
-*The terms are rational and exceed one.* Immediate from $X_n = b^{S_n} / c_n$ with $1 < c_n < 3 < b^{S_n}$.
-
-*Growth.* Using $S_{n+1} - b S_n = \sum_{k=1}^{n+1} b^k$, which follows by comparing coefficients in the defining sums,
-
-$$
-\frac{X_{n+1}}{X_n^2}
-= b^{\,S_{n+1} - 2 S_n} \cdot \frac{c_n^2}{c_{n+1}}
-> \frac{1}{3} \, b^{\,E_n},
-\qquad
-E_n = \sum_{k=1}^{n+1} b^k + (b-2) S_n.
-$$
-
-For every $b \geq 2$ the exponent $E_n$ is positive and tends to infinity; at $b = 2$ it equals $2^{n+2} - 2$. Hence $X_{n+1} \geq X_n^2$ for all sufficiently large $n$, in every base — including the boundary base $b = 2$, where the *ratio* $S_{n+1}/S_n$ tends to exactly $2$ but the *difference* $S_{n+1} - 2S_n$ still diverges.
-
-*Denominators.* Since $E_n > 0$, the power of $b$ in $X_{n+1}/X_n^2$ is a positive integer, so $\mathrm{den}( X_{n+1} / X_n^2 )$ divides $\mathrm{den}( c_n^2 / c_{n+1} )$. Writing $c_n$ over the denominator $(B-1)^2 (bB-1)^2$, both numerator and denominator of $c_n$ are positive integers smaller than $b^{8(n+1)}$, so $\log \mathrm{den}( c_n^2 / c_{n+1} ) = O(n)$. The recurrence then gives $\log \delta_n = O(2^n)$, while
-
-$$
-\log x_n = S_n \log b - \log c_n \geq ( n b^n - 2 ) \log b.
-$$
-
-Therefore $\log \delta_{n+1} / \log x_n = O( 2^n / ( n b^n ) ) \to 0$ for every $b \geq 2$, which is the required condition. At $b = 2$ the quotient decays only like $1/n$: binary is exactly the base at which this hypothesis is tight, though still satisfied.
-
-*The exponent.* Since $c_n$ is bounded,
-
-$$
-\limsup_{n\to\infty} \frac{\log X_{n+1}}{\log X_n}
-= \lim_{n\to\infty} \frac{S_{n+1}}{S_n}
-= b.
-$$
-
-The criterion yields $\mu( r_1 - V_b ) = b$. The irrationality exponent is invariant under the map $x \mapsto r_1 - x$ with $r_1$ rational, so $\mu(V_b) = b$. ∎
-
-**Corollary 4.** The Vulcan constant, OEIS A308705, has irrationality exponent $2$: it is approximable by rationals no better than almost every real number, despite its explicit digit structure.
-
-**Remark 1.** Theorem 4 recovers Theorem 3 for $b \geq 3$ in one stroke, but Theorem 3 is not thereby made redundant: its convergents and reduced denominators (4) are explicit, which the series criterion does not provide.
-
-**Remark 2.** Theorem 4 does not supersede Theorem 1 either. For $b \geq 3$ the value $\mu(V_b) = b > 2$ already implies transcendence by Roth's theorem, but $\mu(V_2) = 2$ is compatible with algebraicity; the transcendence of the binary Vulcan constant genuinely requires the $p$-adic information in Ridout's theorem.
-
-**Remark 3.** For the classical Champernowne constants $C_b$, obtained by concatenating the positive integers without padding, the exact value $\mu(C_b) = b$ for every $b \geq 2$ — including the boundary case $\mu(C_2) = 2$ — was established by Amou in 1991 by a different method. Theorem 4 shows that the padded shortlex family exhibits the same phenomenon. The two families share the block-exponent asymptotics $S_n / S_{n-1} \to b$ but differ in their block contents and denominators, and the authors have not located an exponent computation for any padded all-words concatenation constant in the literature.
+Zhang's Theorem 1 on lacunary series also applies directly to (7), since the exponents have successive ratios tending to $b\geq2$ and the logarithmic heights of the rational coefficients are $O(n)=o(S_n)$. Zhang's Lemma 4.1 studies how a rational perturbation changes continued fractions. Here (6) bounds the reciprocal approximation coefficients directly and leads to the record statement (4).
 
 ## 7. Conclusion
 
-The generalized Vulcan constants constitute an explicitly computable family of transcendental normal numbers whose irrationality exponents are known exactly in every base. Their construction admits rational approximations whose denominators contain sufficiently large powers of the underlying base to invoke Ridout's theorem, and whose errors form a telescoping series fast-converging enough for the exponent criterion of Duverney, Kurosawa, and Shiokawa.
+The same block approximations give transcendence and determine the best scaled errors. For $b>2$, the exponent $b$ already implies transcendence by Roth's theorem. For $b=2$, the exponent two is compatible with algebraicity. Section 3 uses the large powers of two in the reduced denominators to establish transcendence by Ridout's theorem.
 
-For bases greater than two, the ordinary irrationality exponent alone suffices to establish transcendence through Roth's theorem. The binary case illustrates the additional power of $p$-adic Diophantine approximation: with $\mu(V_2) = 2$, the binary Vulcan constant is approximable no better than a generic real number, and its transcendence rests entirely on the $p$-adic refinement.
+The classical Champernowne constants $C_b$, formed without padding, also satisfy $\mu(C_b)=b$, a result attributed to Amou (1991). For the padded family, Theorem 3 identifies the eventual record holders and Theorem 4 quantifies the approach to the limiting exponent. In particular, the binary approximation exponents at these records are $2+2/n+o(1/n)$.
 
-The explicit continued fraction expansion of $V_2$, approachable through folding-lemma constructions on the convergents of Section 5, is a natural subject for further work, as are normality in multiplicatively independent bases and algebraic independence from other mathematical constants.
-
-On priority: the analogous result for the classical unpadded Champernowne constants is due to Amou (1991), so the phenomenon $\mu = b$ at every base is not new in itself; what the present paper contributes is the result for the padded shortlex family, together with a short self-contained route through the telescoping series and the Duverney–Kurosawa–Shiokawa criterion. Neither source paper applies the criterion to a concatenation constant, and a search of the surrounding literature has not located an exponent computation for the padded variant.
+It remains to describe the full continued fraction expansion of $V_2$, including the convergents between records. Other questions concern normality in multiplicatively independent bases and algebraic independence from other constants.
 
 ## References
 
@@ -616,9 +488,10 @@ On priority: the analogous result for the classical unpadded Champernowne consta
 8. Duverney, D., Kurosawa, T., and Shiokawa, I. (2020). Irrationality Exponents of Certain Fast Converging Series of Rational Numbers. *Tsukuba Journal of Mathematics*, 44(2), 235–250. [Project Euclid](https://projecteuclid.org/journals/tsukuba-journal-of-mathematics/volume-44/issue-2/Irrationality-exponents-of-certain-fast-converging-series-of/10.21099/tkbjm/20204402235.full).
 9. Amou, M., and Bugeaud, Y. (2010). Exponents of Diophantine Approximation and Expansions in Integer Bases. *Journal of the London Mathematical Society*, 81(2), 297–316. [Preprint](https://irma.math.unistra.fr/~bugeaud/travaux/ExpBase1.pdf).
 10. Amou, M. (1991). Approximation to Certain Transcendental Decimal Fractions by Algebraic Numbers. *Journal of Number Theory*, 37(2), 231–241.
+11. Zhang, R. (2026). [The Irrationality Exponent of Small-Height Lacunary Series](https://rz.edu.pl/html/small-height-lacunary-irrationality-exponent/). Preprint. [DOI](https://doi.org/10.5281/zenodo.24056144).
 
-**Acknowledgment.** The transcendence proof and its extensions were developed in collaboration with OpenAI GPT-6.2. An adversarial review of the arguments, including independent numerical verification of the digit expansions, the error identity, the exact common-divisor computation, and the exponent asymptotics, was performed by Anthropic Claude Fable 5. The route to the exact exponent in every base (Section 6) was proposed by OpenAI GPT-6.2 by way of the Duverney–Kurosawa–Shiokawa criterion; the telescoping identity, the hypotheses of the criterion, and the statements of the cited theorems were verified against the sources, in exact arithmetic where applicable, by Anthropic Claude Fable 5.
+**Acknowledgment.** The transcendence proof and its extensions were developed in collaboration with OpenAI GPT-6.2. An adversarial review of the arguments, including independent numerical verification of the digit expansions, the error identity, the exact common-divisor computation, and the exponent asymptotics, was performed by Anthropic Claude Fable 5. The series argument in version 1.1 was proposed by OpenAI GPT-6.2 by way of the Duverney–Kurosawa–Shiokawa criterion. The telescoping identity, the hypotheses of the criterion, and the statements of the cited theorems were verified against the sources, in exact arithmetic where applicable, by Anthropic Claude Fable 5. The elementary comparison in Section 5, the record theorem and the refinement (9) were developed with OpenAI Codex for version 1.2.
 
 ## Status
 
-**Research draft, version 1.1.** Version 1.0 (2026-12-12) established transcendence, normality, and the exponent for $b \geq 3$. Version 1.1 (2026-12-13) adds Section 6, determining $\mu(V_b) = b$ for every base and in particular $\mu(V_2) = 2$. The derivations have not been independently refereed. A literature search found no prior exponent computation for padded all-words concatenation constants; the attribution of $\mu(C_b) = b$ for the unpadded Champernowne constants to Amou (1991) rests on consistent secondary sources, and verification against the primary text remains outstanding.
+**Research draft, version 1.2.** Version 1.0 (2026-12-12) established transcendence, normality, and the exponent for $b \geq 3$. Version 1.1 (2026-12-13) determined $\mu(V_b) = b$ for every base and in particular $\mu(V_2) = 2$. Version 1.2 (2026-12-14) gives an elementary proof of the exponent in every base and adds (4) and (9). The derivations have not been independently refereed. A literature search found no prior exponent computation for padded all-words concatenation constants. The attribution of $\mu(C_b) = b$ for the unpadded Champernowne constants to Amou (1991) rests on consistent secondary sources, and verification against the primary text remains outstanding.
