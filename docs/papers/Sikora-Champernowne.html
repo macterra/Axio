@@ -817,17 +817,17 @@ class="math inline">\(p\)</span>. Only modular powers are needed, since
 <span class="math inline">\(T\)</span> can be reduced modulo <span
 class="math inline">\(p(p-1)\)</span>. This proves (10).</p>
 <p><strong>Remark.</strong> The second cancellation recurs periodically.
-Write <span class="math inline">\(n=7470+11392k\)</span>. Stepping <span
-class="math inline">\(k\)</span> within a fixed class <span
-class="math inline">\(k\bmod{11}\)</span> multiplies <span
+Write <span class="math inline">\(n=7470+11392k\)</span>. Each step
+<span class="math inline">\(k\to k+11\)</span> inside a fixed class
+<span class="math inline">\(k\bmod{11}\)</span> multiplies <span
 class="math inline">\(L\)</span> by <span
-class="math inline">\(10^{11392}\equiv1+qp\pmod{p^2}\)</span>, where
-<span class="math inline">\(q\)</span> is the Fermat quotient of ten,
-and shifts <span class="math inline">\(T\)</span> by a multiple of <span
-class="math inline">\(p-1\)</span>, so the expression in (11) divided by
-<span class="math inline">\(p\)</span> is an affine function of <span
-class="math inline">\(k\)</span> modulo <span
-class="math inline">\(p\)</span>. The class <span
+class="math inline">\(10^{11\cdot11392}\equiv1+11qp\pmod{p^2}\)</span>,
+where <span class="math inline">\(q\)</span> is the Fermat quotient of
+ten, and shifts <span class="math inline">\(T\)</span> by a multiple of
+<span class="math inline">\(p-1\)</span>; the expression in (11) divided
+by <span class="math inline">\(p\)</span> is therefore an affine
+function of <span class="math inline">\(k\)</span> modulo <span
+class="math inline">\(p\)</span> on each class. The class <span
 class="math inline">\(k\bmod{11}\)</span> enters through <span
 class="math inline">\(T\)</span> modulo <span
 class="math inline">\(p-1=2^7\cdot89\)</span>: ten has order 44 modulo
@@ -842,8 +842,10 @@ squared cancellation. The first four are <span
 class="math inline">\(n=21287726\)</span>, <span
 class="math inline">\(129773742\)</span>, <span
 class="math inline">\(223586862\)</span> and <span
-class="math inline">\(403022254\)</span>. The affine structure, the
-eleven roots and the period are certified by the verifier.</p>
+class="math inline">\(403022254\)</span>. The verifier scans one full
+period, counting the eleven roots and their classes directly and proving
+the period by the return of the modular state, with no appeal to the
+affine structure.</p>
 <h3 id="the-digits-of-the-denominator-conjecture-10">The digits of the
 denominator (Conjecture 10)</h3>
 <p>Let <span class="math inline">\(Z=\ell-n+1\)</span> and define two

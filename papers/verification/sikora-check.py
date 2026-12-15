@@ -146,25 +146,28 @@ def check_primes():
         assert test == p*expected
         print(f"block {n}: residue modulo p^2 = {test}, e = {1 if test else 2}")
 
-    # The Remark in Section 6: within each class k mod 11 the expression
-    # divided by p is affine in k modulo p, with one root per class. Two
-    # points determine the line, a third certifies affineness, and the
-    # derived root is confirmed against (11) directly.
+    # The Remark in Section 6, certified without the affine argument:
+    # scan every eligible block in one period, counting the roots of (11)
+    # outright. The expression depends on n only through L = 10^(n-1) mod
+    # p^2, u = 10^(n-1) mod phi and 9n mod phi; all three return to their
+    # starting values after 11*p steps of k (asserted below), which proves
+    # the period, so the scan is exhaustive.
+    step_m = pow(10, 11392, m)
+    step_phi = pow(10, 11392, phi)
+    L0, u0 = pow(10, 7469, m), pow(10, 7469, phi)
+    L, u, n = L0, u0, 7470
     roots = []
-    for j in range(11):
-        values = [residue(7470+11392*(j+11*k)) for k in range(3)]
-        assert all(value % p == 0 for value in values), j
-        v = [value//p % p for value in values]
-        slope = (v[1]-v[0]) % p
-        assert (v[2]-v[1]) % p == slope and slope != 0, j
-        k = -v[0]*pow(slope, -1, p) % p
-        n = 7470+11392*(j+11*k)
-        assert residue(n) == 0 and residue(n+11392*11) != 0, j
-        assert residue(n) == residue(n+11392*11*p), j
-        roots.append(n)
-    assert len(set(r % (11392*11*p) for r in roots)) == 11
-    assert sorted(roots)[:4] == [21287726, 129773742, 223586862, 403022254]
-    print(f"e=2 blocks: 11 progressions mod 11392*11*p, first {sorted(roots)[:3]}")
+    for k in range(11*p):
+        T = (9*n*u - 1) % phi
+        value = (cubic(10*L)*(L-1)**2 - pow(10, T, m)*cubic(L)*(100*L-1)**2) % m
+        assert value % p == 0, k
+        if value == 0:
+            roots.append((k % 11, n))
+        L, u, n = L*step_m % m, u*step_phi % phi, n+11392
+    assert (L, u, 9*n % phi) == (L0, u0, 9*7470 % phi)
+    assert sorted(j for j, n in roots) == list(range(11))
+    assert sorted(n for j, n in roots)[:4] == [21287726, 129773742, 223586862, 403022254]
+    print("e=2 blocks: 11 roots in one full period, one per class k mod 11")
 
     # Independent direct test at the first exception using full 7470-digit B.
     L = 10**7469
