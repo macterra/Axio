@@ -267,22 +267,22 @@ The unique preimage of $w$ is $z$. Every other intervening fraction maps to a fr
 
 ### The error (Conjecture 9)
 
-Put $u=10^{-n}$. We have $z=y-\delta^2/(\Delta-\delta)$, with $\delta=10^{-s}c_n$ and $\Delta=10^{-m}c_{n-1}$. Define $Z_* = 10^{2s-m}(C_{10}-z)$. Then
+Put $u=10^{-n}$. We have $z=y-\delta^2/(\Delta-\delta)$, with $\delta=10^{-s}c_n$ and $\Delta=10^{-m}c_{n-1}$. Define $Z_\ast = 10^{2s-m}(C_{10}-z)$. Then
 
 $$
-Z_*=\frac{c_n^2}{c_{n-1}-10^{m-s}c_n}
+Z_\ast=\frac{c_n^2}{c_{n-1}-10^{m-s}c_n}
       -10^{2s-m}(y-C_{10}).
 $$
 
 The difference from $c_n^2/c_{n-1}$ is less than $u^3$ in absolute value, by (2), $0.9<c_j<2$, $s-m=9n10^{n-1}$ and $S_{n+1}>10s$. By (4) applied also to $c_j$,
 
 $$
-|10Z_*-(9-79.2u)|<3100u^2. \tag{9}
+|10Z_\ast-(9-79.2u)|<3100u^2. \tag{9}
 $$
 
 Indeed $c_n=0.9+0.99u+\epsilon$ and $c_{n-1}=0.9+9.9u+\eta$, where $0<\epsilon<3u^2$ and $0<\eta<300u^2$. Subtracting $(0.9-7.92u)c_{n-1}$ from $c_n^2$ leaves a quantity between $-270u^2$ and $86u^2$.
 
-Thus $0.89<Z_*<0.91$ and $z<C_{10}$. Since $0.8u+3100u^2<5u$, rounding $10Z_*$ to $n-1$ decimal places gives $9-80u$. The signed error $z-C_{10}$ therefore has mantissa $-8.92,-8.992,-8.9992,\ldots$ and exponent $-(2s-m+1)$, precisely the precision of [1, Conjecture 9]. The first value is approximately $-8.92\cdot10^{-5590}$.
+Thus $0.89<Z_\ast<0.91$ and $z<C_{10}$. Since $0.8u+3100u^2<5u$, rounding $10Z_\ast$ to $n-1$ decimal places gives $9-80u$. The signed error $z-C_{10}$ therefore has mantissa $-8.92,-8.992,-8.9992,\ldots$ and exponent $-(2s-m+1)$, precisely the precision of [1, Conjecture 9]. The first value is approximately $-8.92\cdot10^{-5590}$.
 
 ## 6. The exceptional common divisor
 
@@ -333,7 +333,7 @@ $$
 The six-by-six Sylvester determinant gives
 
 $$
-|\operatorname{Res}_t(F(t),F(10t))|=2^5\,3^6\,5^3\,157\,11393.
+|\mathrm{Res}_t(F(t),F(10t))|=2^5\,3^6\,5^3\,157\,11393.
 $$
 
 For each remaining prime start at $t=1$, replace $t$ by $10t\bmod r$ until the first return to one, and test both cubic values at every step.
@@ -364,22 +364,22 @@ At $n=7470$ the expression divided by $p$ is $4668\bmod p$. At $n=21287726$ it i
 Let $Z=\ell-n+1$ and define two integers
 
 $$
-P_*=\frac{45U^2 F(L)V^2}{13122},\qquad
-Q_*=\frac{45U^2 F(B)W^2}{13122}.
+P_\ast=\frac{45U^2 F(L)V^2}{13122},\qquad
+Q_\ast=\frac{45U^2 F(B)W^2}{13122}.
 $$
 
 Integrality follows from the factors of 2 and 3 above. Substituting (10) into $|h|/g$ gives
 
 $$
-\boxed{\operatorname{den}(z)=
-10^Z\,\frac{10^T P_*-Q_*}{p^e}.} \tag{12}
+\boxed{\mathrm{den}(z)=
+10^Z\,\frac{10^T P_\ast-Q_\ast}{p^e}.} \tag{12}
 $$
 
 For $B\ge1000$,
 
 $$
-3.38< P_* / 10^{7n-3}<3.44,\qquad
-3.3< Q_* / 10^{7n-4}<3.44 .
+3.38< P_\ast / 10^{7n-3}<3.44,\qquad
+3.3< Q_\ast / 10^{7n-4}<3.44 .
 $$
 
 Indeed the first ratio is $(45000/13122)(1-1/B)^2(1-1/(10B))^2(1-11/B+120/B^2-200/B^3)$. The second has the same leading factor multiplied by $(1-1/B)^2(1-10/B)^2(1-1.1/B+1.2/B^2-0.2/B^3)$. Bounding the factors at $1/B\le0.001$ gives the displayed bounds.
@@ -388,13 +388,13 @@ For $e=0$, set $d_0=7n-3$. Borrowing once in (12) gives the exact digit string
 
 | Initial digits | Nines | Following digits | Zeros |
 |---|---|---|---|
-| $P_*-1$ | $T-d_0$ copies | $10^{d_0}-Q_*$ | $Z$ copies |
+| $P_\ast-1$ | $T-d_0$ copies | $10^{d_0}-Q_\ast$ | $Z$ copies |
 
-The first and third fields have lengths $7n-2$ and $7n-3$, since $P_*-1$ has the same length as $P_*$ and $10^{d_0}-Q_*$ starts with a six. Also $T=J_n-J_{n-1}$ and $Z=J_{n-2}-1$. These are the four lengths in [1, Conjecture 10]. For $n=3$ the two nonconstant fields are $3384585496849525154$ and $664929355687517845$. Formula (12) determines their contents in every ordinary case. When $e>0$, division by $p^e$ shortens the total length by $4e$ digits, contradicting the universal pattern.
+The first and third fields have lengths $7n-2$ and $7n-3$, since $P_\ast-1$ has the same length as $P_\ast$ and $10^{d_0}-Q_\ast$ starts with a six. Also $T=J_n-J_{n-1}$ and $Z=J_{n-2}-1$. These are the four lengths in [1, Conjecture 10]. For $n=3$ the two nonconstant fields are $3384585496849525154$ and $664929355687517845$. Formula (12) determines their contents in every ordinary case. When $e>0$, division by $p^e$ shortens the total length by $4e$ digits, contradicting the universal pattern.
 
 ## 7. Proof of the child assertion
 
-Write $d_z=\operatorname{den}(z)$ and $I=s-m+\ell+6n-3$. By (12), the bounds just obtained and $T>100$,
+Write $d_z=\mathrm{den}(z)$ and $I=s-m+\ell+6n-3$. By (12), the bounds just obtained and $T>100$,
 
 $$
 3.37< p^e d_z/10^I <3.44.
@@ -408,7 +408,7 @@ $$
 <0.099\,p^{2e}10^{J+1}. \tag{13}
 $$
 
-Indeed $2s-m-2I=J+1$ and the remaining factor is the reciprocal of $Z_*(p^ed_z/10^I)^2$. Since $J\ge140$, Legendre's criterion and (5) give a convergent with a following coefficient of length (8). For each of $e=0,1,2$ the interval in (13) lies strictly between the corresponding consecutive powers of ten even after subtracting two at its lower endpoint. The error sign gives odd coefficient index.
+Indeed $2s-m-2I=J+1$ and the remaining factor is the reciprocal of $Z_\ast(p^ed_z/10^I)^2$. Since $J\ge140$, Legendre's criterion and (5) give a convergent with a following coefficient of length (8). For each of $e=0,1,2$ the interval in (13) lies strictly between the corresponding consecutive powers of ten even after subtracting two at its lower endpoint. The error sign gives odd coefficient index.
 
 It remains to exclude any competing coefficient of comparable size. Let $t=p'/q$ be a convergent with $q_n<q<q_{n+1}$ and $t\ne z$. Its image $j/h$ under (6) differs from $w$ by injectivity, and from $x$ because $t\ne x$. Applying (6) first at $(x,y)$ and then at $(w,x)$ gives
 

@@ -634,9 +634,9 @@ before comparing it to the other fractions.</p>
 class="math inline">\(z=y-\delta^2/(\Delta-\delta)\)</span>, with <span
 class="math inline">\(\delta=10^{-s}c_n\)</span> and <span
 class="math inline">\(\Delta=10^{-m}c_{n-1}\)</span>. Define <span
-class="math inline">\(Z_* = 10^{2s-m}(C_{10}-z)\)</span>. Then</p>
+class="math inline">\(Z_\ast = 10^{2s-m}(C_{10}-z)\)</span>. Then</p>
 <p><span class="math display">\[
-Z_*=\frac{c_n^2}{c_{n-1}-10^{m-s}c_n}
+Z_\ast=\frac{c_n^2}{c_{n-1}-10^{m-s}c_n}
       -10^{2s-m}(y-C_{10}).
 \]</span></p>
 <p>The difference from <span
@@ -647,7 +647,7 @@ class="math inline">\(s-m=9n10^{n-1}\)</span> and <span
 class="math inline">\(S_{n+1}&gt;10s\)</span>. By (4) applied also to
 <span class="math inline">\(c_j\)</span>,</p>
 <p><span class="math display">\[
-|10Z_*-(9-79.2u)|&lt;3100u^2. \tag{9}
+|10Z_\ast-(9-79.2u)|&lt;3100u^2. \tag{9}
 \]</span></p>
 <p>Indeed <span class="math inline">\(c_n=0.9+0.99u+\epsilon\)</span>
 and <span class="math inline">\(c_{n-1}=0.9+9.9u+\eta\)</span>, where
@@ -657,10 +657,10 @@ class="math inline">\((0.9-7.92u)c_{n-1}\)</span> from <span
 class="math inline">\(c_n^2\)</span> leaves a quantity between <span
 class="math inline">\(-270u^2\)</span> and <span
 class="math inline">\(86u^2\)</span>.</p>
-<p>Thus <span class="math inline">\(0.89&lt;Z_*&lt;0.91\)</span> and
+<p>Thus <span class="math inline">\(0.89&lt;Z_\ast&lt;0.91\)</span> and
 <span class="math inline">\(z&lt;C_{10}\)</span>. Since <span
 class="math inline">\(0.8u+3100u^2&lt;5u\)</span>, rounding <span
-class="math inline">\(10Z_*\)</span> to <span
+class="math inline">\(10Z_\ast\)</span> to <span
 class="math inline">\(n-1\)</span> decimal places gives <span
 class="math inline">\(9-80u\)</span>. The signed error <span
 class="math inline">\(z-C_{10}\)</span> therefore has mantissa <span
@@ -743,7 +743,7 @@ F(10L).
 \]</span></p>
 <p>The six-by-six Sylvester determinant gives</p>
 <p><span class="math display">\[
-|\operatorname{Res}_t(F(t),F(10t))|=2^5\,3^6\,5^3\,157\,11393.
+|\mathrm{Res}_t(F(t),F(10t))|=2^5\,3^6\,5^3\,157\,11393.
 \]</span></p>
 <p>For each remaining prime start at <span
 class="math inline">\(t=1\)</span>, replace <span
@@ -848,19 +848,19 @@ denominator (Conjecture 10)</h3>
 <p>Let <span class="math inline">\(Z=\ell-n+1\)</span> and define two
 integers</p>
 <p><span class="math display">\[
-P_*=\frac{45U^2 F(L)V^2}{13122},\qquad
-Q_*=\frac{45U^2 F(B)W^2}{13122}.
+P_\ast=\frac{45U^2 F(L)V^2}{13122},\qquad
+Q_\ast=\frac{45U^2 F(B)W^2}{13122}.
 \]</span></p>
 <p>Integrality follows from the factors of 2 and 3 above. Substituting
 (10) into <span class="math inline">\(|h|/g\)</span> gives</p>
 <p><span class="math display">\[
-\boxed{\operatorname{den}(z)=
-10^Z\,\frac{10^T P_*-Q_*}{p^e}.} \tag{12}
+\boxed{\mathrm{den}(z)=
+10^Z\,\frac{10^T P_\ast-Q_\ast}{p^e}.} \tag{12}
 \]</span></p>
 <p>For <span class="math inline">\(B\ge1000\)</span>,</p>
 <p><span class="math display">\[
-3.38&lt; P_* / 10^{7n-3}&lt;3.44,\qquad
-3.3&lt; Q_* / 10^{7n-4}&lt;3.44 .
+3.38&lt; P_\ast / 10^{7n-3}&lt;3.44,\qquad
+3.3&lt; Q_\ast / 10^{7n-4}&lt;3.44 .
 \]</span></p>
 <p>Indeed the first ratio is <span
 class="math inline">\((45000/13122)(1-1/B)^2(1-1/(10B))^2(1-11/B+120/B^2-200/B^3)\)</span>.
@@ -882,9 +882,9 @@ the exact digit string</p>
 </thead>
 <tbody>
 <tr>
-<td><span class="math inline">\(P_*-1\)</span></td>
+<td><span class="math inline">\(P_\ast-1\)</span></td>
 <td><span class="math inline">\(T-d_0\)</span> copies</td>
-<td><span class="math inline">\(10^{d_0}-Q_*\)</span></td>
+<td><span class="math inline">\(10^{d_0}-Q_\ast\)</span></td>
 <td><span class="math inline">\(Z\)</span> copies</td>
 </tr>
 </tbody>
@@ -892,9 +892,9 @@ the exact digit string</p>
 <p>The first and third fields have lengths <span
 class="math inline">\(7n-2\)</span> and <span
 class="math inline">\(7n-3\)</span>, since <span
-class="math inline">\(P_*-1\)</span> has the same length as <span
-class="math inline">\(P_*\)</span> and <span
-class="math inline">\(10^{d_0}-Q_*\)</span> starts with a six. Also
+class="math inline">\(P_\ast-1\)</span> has the same length as <span
+class="math inline">\(P_\ast\)</span> and <span
+class="math inline">\(10^{d_0}-Q_\ast\)</span> starts with a six. Also
 <span class="math inline">\(T=J_n-J_{n-1}\)</span> and <span
 class="math inline">\(Z=J_{n-2}-1\)</span>. These are the four lengths
 in [1, Conjecture 10]. For <span class="math inline">\(n=3\)</span> the
@@ -908,8 +908,8 @@ class="math inline">\(4e\)</span> digits, contradicting the universal
 pattern.</p>
 <h2 id="proof-of-the-child-assertion">7. Proof of the child
 assertion</h2>
-<p>Write <span class="math inline">\(d_z=\operatorname{den}(z)\)</span>
-and <span class="math inline">\(I=s-m+\ell+6n-3\)</span>. By (12), the
+<p>Write <span class="math inline">\(d_z=\mathrm{den}(z)\)</span> and
+<span class="math inline">\(I=s-m+\ell+6n-3\)</span>. By (12), the
 bounds just obtained and <span
 class="math inline">\(T&gt;100\)</span>,</p>
 <p><span class="math display">\[
@@ -926,7 +926,7 @@ class="math inline">\(\ell\ge9(n-2)\)</span>. From (9),</p>
 \]</span></p>
 <p>Indeed <span class="math inline">\(2s-m-2I=J+1\)</span> and the
 remaining factor is the reciprocal of <span
-class="math inline">\(Z_*(p^ed_z/10^I)^2\)</span>. Since <span
+class="math inline">\(Z_\ast(p^ed_z/10^I)^2\)</span>. Since <span
 class="math inline">\(J\ge140\)</span>, Legendre’s criterion and (5)
 give a convergent with a following coefficient of length (8). For each
 of <span class="math inline">\(e=0,1,2\)</span> the interval in (13)

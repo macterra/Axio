@@ -460,8 +460,8 @@ $$
 Indeed, $X_{n+1}/X_n^2=b^{G_{n+1}}c_n^2/c_{n+1}\to\infty$, and the logarithm of its reduced denominator is $O(n)$. Thus the auxiliary denominators of Duverney, Kurosawa and Shiokawa (Theorem 1), defined by
 
 $$
-\delta_1=\operatorname{den}(X_1),\qquad
-\delta_{n+1}=\delta_n^2\operatorname{den}(X_{n+1}/X_n^2),
+\delta_1=\mathrm{den}(X_1),\qquad
+\delta_{n+1}=\delta_n^2\mathrm{den}(X_{n+1}/X_n^2),
 $$
 
 satisfy $\log\delta_{n+1}=O(2^n)=o(\log X_n)$, since $\log X_n\geq nb^n\log b-O(1)$. Their criterion gives $\limsup \log X_{n+1}/\log X_n=b$ as the irrationality exponent of the sum. A rational translation and a change of sign preserve this exponent.
