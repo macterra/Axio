@@ -132,15 +132,39 @@ def check_primes():
         print(f"prime {p}: order {order}, simultaneous roots {hits}")
 
     p = 11393
-    for n, expected in [(7470, 4668), (21287726, 0)]:
-        assert n % (p-1) == 7470
-        m = p*p
-        phi = p*(p-1)
+    m = p*p
+    phi = p*(p-1)
+
+    def residue(n):
         L = pow(10, n-1, m)
         T = (9*n*pow(10, n-1, phi)-1) % phi
-        test = (cubic(10*L)*(L-1)**2 - pow(10, T, m)*cubic(L)*(100*L-1)**2) % m
+        return (cubic(10*L)*(L-1)**2 - pow(10, T, m)*cubic(L)*(100*L-1)**2) % m
+
+    for n, expected in [(7470, 4668), (21287726, 0)]:
+        assert n % (p-1) == 7470
+        test = residue(n)
         assert test == p*expected
         print(f"block {n}: residue modulo p^2 = {test}, e = {1 if test else 2}")
+
+    # The Remark in Section 6: within each class k mod 11 the expression
+    # divided by p is affine in k modulo p, with one root per class. Two
+    # points determine the line, a third certifies affineness, and the
+    # derived root is confirmed against (11) directly.
+    roots = []
+    for j in range(11):
+        values = [residue(7470+11392*(j+11*k)) for k in range(3)]
+        assert all(value % p == 0 for value in values), j
+        v = [value//p % p for value in values]
+        slope = (v[1]-v[0]) % p
+        assert (v[2]-v[1]) % p == slope and slope != 0, j
+        k = -v[0]*pow(slope, -1, p) % p
+        n = 7470+11392*(j+11*k)
+        assert residue(n) == 0 and residue(n+11392*11) != 0, j
+        assert residue(n) == residue(n+11392*11*p), j
+        roots.append(n)
+    assert len(set(r % (11392*11*p) for r in roots)) == 11
+    assert sorted(roots)[:4] == [21287726, 129773742, 223586862, 403022254]
+    print(f"e=2 blocks: 11 progressions mod 11392*11*p, first {sorted(roots)[:3]}")
 
     # Independent direct test at the first exception using full 7470-digit B.
     L = 10**7469

@@ -357,6 +357,8 @@ $$
 
 At $n=7470$ the expression divided by $p$ is $4668\bmod p$. At $n=21287726$ it is zero modulo $p$. Only modular powers are needed, since $T$ can be reduced modulo $p(p-1)$. This proves (10).
 
+**Remark.** The second cancellation recurs periodically. Write $n=7470+11392k$. Stepping $k$ within a fixed class $k\bmod{11}$ multiplies $L$ by $10^{11392}\equiv1+qp\pmod{p^2}$, where $q$ is the Fermat quotient of ten, and shifts $T$ by a multiple of $p-1$, so the expression in (11) divided by $p$ is an affine function of $k$ modulo $p$. The class $k\bmod{11}$ enters through $T$ modulo $p-1=2^7\cdot89$: ten has order 44 modulo 89, and 11392 has additive order 11 in $\mathbb Z/44\mathbb Z$. Each of the eleven classes carries exactly one root, so the blocks with $e=2$ form eleven arithmetic progressions in $n$ with common difference $11\cdot11392\cdot11393$, and one exceptional block in $p$ has the squared cancellation. The first four are $n=21287726$, $129773742$, $223586862$ and $403022254$. The affine structure, the eleven roots and the period are certified by the verifier.
+
 ### The digits of the denominator (Conjecture 10)
 
 Let $Z=\ell-n+1$ and define two integers
@@ -437,4 +439,4 @@ Theorems 1 and 2 concern strict records in every base and the largest intervenin
 3. D. McFadzean. [On the Transcendence and Normality of the Vulcan Constant](Vulcan-Constant.md), version 1.2, Lemma 2 (2026).
 4. A. Ya. Khinchin. *Continued Fractions*. University of Chicago Press (1964).
 
-**Status.** Research draft 1.0. Developed with OpenAI Codex. The proofs and the proposed corrections have not been independently refereed.
+**Status.** Research draft 1.1. Version 1.0 (2026-12-14) was developed with OpenAI Codex. Version 1.1 (2026-12-15) adds the Remark in Section 6 on the periodicity of the second cancellation, proposed in external review by OpenAI GPT and verified independently by Anthropic Claude Fable 5. The proofs and the proposed corrections have not been independently refereed.
