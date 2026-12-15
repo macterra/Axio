@@ -132,15 +132,42 @@ def check_primes():
         print(f"prime {p}: order {order}, simultaneous roots {hits}")
 
     p = 11393
-    for n, expected in [(7470, 4668), (21287726, 0)]:
-        assert n % (p-1) == 7470
-        m = p*p
-        phi = p*(p-1)
+    m = p*p
+    phi = p*(p-1)
+
+    def residue(n):
         L = pow(10, n-1, m)
         T = (9*n*pow(10, n-1, phi)-1) % phi
-        test = (cubic(10*L)*(L-1)**2 - pow(10, T, m)*cubic(L)*(100*L-1)**2) % m
+        return (cubic(10*L)*(L-1)**2 - pow(10, T, m)*cubic(L)*(100*L-1)**2) % m
+
+    for n, expected in [(7470, 4668), (21287726, 0)]:
+        assert n % (p-1) == 7470
+        test = residue(n)
         assert test == p*expected
         print(f"block {n}: residue modulo p^2 = {test}, e = {1 if test else 2}")
+
+    # The Remark in Section 6, certified without the affine argument:
+    # scan every eligible block in one period, counting the roots of (11)
+    # outright. The expression depends on n only through L = 10^(n-1) mod
+    # p^2, u = 10^(n-1) mod phi and 9n mod phi; all three return to their
+    # starting values after 11*p steps of k (asserted below), which proves
+    # the period, so the scan is exhaustive.
+    step_m = pow(10, 11392, m)
+    step_phi = pow(10, 11392, phi)
+    L0, u0 = pow(10, 7469, m), pow(10, 7469, phi)
+    L, u, n = L0, u0, 7470
+    roots = []
+    for k in range(11*p):
+        T = (9*n*u - 1) % phi
+        value = (cubic(10*L)*(L-1)**2 - pow(10, T, m)*cubic(L)*(100*L-1)**2) % m
+        assert value % p == 0, k
+        if value == 0:
+            roots.append((k % 11, n))
+        L, u, n = L*step_m % m, u*step_phi % phi, n+11392
+    assert (L, u, 9*n % phi) == (L0, u0, 9*7470 % phi)
+    assert sorted(j for j, n in roots) == list(range(11))
+    assert sorted(n for j, n in roots)[:4] == [21287726, 129773742, 223586862, 403022254]
+    print("e=2 blocks: 11 roots in one full period, one per class k mod 11")
 
     # Independent direct test at the first exception using full 7470-digit B.
     L = 10**7469

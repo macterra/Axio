@@ -149,7 +149,7 @@ $$
 For $n \geq 2$, the expression in parentheses is strictly positive and less than two. Hence
 
 $$
-0 < r_n - V_b < 2 b^{-S_n}. \tag{1}
+0 < r_n - V_b < 2 b^{-S_n}. \qquad (1)
 $$
 
 We will use the **reduced denominator** $q_n$ both here and in Section 5. The numerator $P_n$ is coprime to $(B-1)^2$. For $n\geq 2$, the prefix represented by $A_n$ ends with the last two words of $W_{n-1}$. Its final $n-1$ digits are all $b-1$ and the preceding digit is $b-2$. Consequently
@@ -162,13 +162,13 @@ Since $(B-1)^2\equiv 1\pmod{b^n}$, we also have $P_n\equiv -b^{n-1}\pmod{b^n}$. 
 
 $$
 q_n=b^{m-n+1}(B-1)^2,\qquad
-\log_b q_n=m+n+1+o(1). \tag{2}
+\log_b q_n=m+n+1+o(1). \qquad (2)
 $$
 
 Let $\mathcal P$ be the finite set of prime divisors of $b$. Ridout's extension of Roth's theorem states that for any irrational algebraic real number $\alpha$ and any $\varepsilon > 0$, the inequality
 
 $$
-\left( \prod_{p \in \mathcal P} |q|_p \right) \left| \alpha - \frac{a}{q} \right| < q^{-2-\varepsilon} \tag{3}
+\left( \prod_{p \in \mathcal P} |q|_p \right) \left| \alpha - \frac{a}{q} \right| < q^{-2-\varepsilon} \qquad (3)
 $$
 
 has only finitely many solutions in reduced rational numbers $a/q$, with $q > 0$.
@@ -309,7 +309,7 @@ We take fractions in lowest terms with $q>0$. A larger value of $R_x$ means a sm
 
 $$
 \sup_{\substack{1\leq q<q_{n+1}\\ p/q\ne r_n}} R_{V_b}(p/q)
-=o\bigl(R_{V_b}(r_n)\bigr). \tag{4}
+=o\bigl(R_{V_b}(r_n)\bigr). \qquad (4)
 $$
 
 Thus the $r_n$ eventually set every successive record. To see why, we first compare the rational targets $r_n$ and $r_{n+1}$. The following identity bounds the improvement possible for every competing fraction at once.
@@ -333,7 +333,7 @@ $$
 in lowest terms with $D>0$. Then $R_y(x)=|A|/D$, and for $p/q\ne x,y$,
 
 $$
-R_y(p/q)\leq (1+D^2)M(x). \tag{5}
+R_y(p/q)\leq (1+D^2)M(x). \qquad (5)
 $$
 
 *Proof.* The equality follows from the definition. For a competitor $p/q$, set
@@ -348,7 +348,7 @@ $$
 \boxed{
 \frac{1}{q(qy-p)}
 =\frac{1}{q(qx-p)}-\frac{D^2}{h(hx-j)}.
-} \tag{6}
+} \qquad (6)
 $$
 
 Taking absolute values and applying the two bounds defining $M(x)$ proves (5). âˆŽ
@@ -359,7 +359,7 @@ Taking absolute values and applying the two bounds defining $M(x)$ proves (5). â
 
 $$
 r_n-r_{n+1}=b^{-S_n}c_n,\qquad
-c_n=1+\frac{B}{(B-1)^2}-\frac{1}{(bB-1)^2}. \tag{7}
+c_n=1+\frac{B}{(B-1)^2}-\frac{1}{(bB-1)^2}. \qquad (7)
 $$
 
 Here $1<c_n<3$ and $c_n\to1$. Both numerator and denominator of $c_n$ are $b^{O(n)}$, as is seen by clearing $(B-1)^2(bB-1)^2$.
@@ -381,7 +381,7 @@ $$
 Even in base two the increment is $2^{n+1}$. In particular $G_n\to\infty$, so the power of $b$ in the numerator of $t_n$ is eventually integral. It follows that $D_n=b^{O(n)}$ and $\log_b t_n=G_n-2n-2+o(1)$. Hence $t_n\to\infty$ and
 
 $$
-\rho_n=(1+D_n^2)\frac{t_{n-1}}{t_n}\longrightarrow 0. \tag{8}
+\rho_n=(1+D_n^2)\frac{t_{n-1}}{t_n}\longrightarrow 0. \qquad (8)
 $$
 
 **Records for the rational targets.** Apply Lemma 2 with $x=r_n$ and $y=r_{n+1}$, so that $A/D=-t_n$. The fraction $r_n$ itself gives $t_n$. Every other competitor gives at most $(1+D_n^2)M(r_n)$. Dividing by $t_n$ and writing $F_n=M(r_{n+1})/t_n$, we obtain
@@ -427,7 +427,7 @@ $$
 \boxed{
 \limsup_{\substack{q\to\infty\\(p,q)=1}}
 (\lambda(p/q)-b)\log\log q=b\log b.
-} \tag{9}
+} \qquad (9)
 $$
 
 *Proof.* For $q_n\leq q<q_{n+1}$ and $n$ sufficiently large, Theorem 3 and $R_{V_b}(r_n)\sim t_n\to\infty$ give
@@ -460,8 +460,8 @@ $$
 Indeed, $X_{n+1}/X_n^2=b^{G_{n+1}}c_n^2/c_{n+1}\to\infty$, and the logarithm of its reduced denominator is $O(n)$. Thus the auxiliary denominators of Duverney, Kurosawa and Shiokawa (Theorem 1), defined by
 
 $$
-\delta_1=\operatorname{den}(X_1),\qquad
-\delta_{n+1}=\delta_n^2\operatorname{den}(X_{n+1}/X_n^2),
+\delta_1=\mathrm{den}(X_1),\qquad
+\delta_{n+1}=\delta_n^2\mathrm{den}(X_{n+1}/X_n^2),
 $$
 
 satisfy $\log\delta_{n+1}=O(2^n)=o(\log X_n)$, since $\log X_n\geq nb^n\log b-O(1)$. Their criterion gives $\limsup \log X_{n+1}/\log X_n=b$ as the irrationality exponent of the sum. A rational translation and a change of sign preserve this exponent.
