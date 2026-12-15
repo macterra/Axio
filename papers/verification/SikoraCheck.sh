@@ -6,6 +6,6 @@ out=$(mktemp -d)
 trap 'rm -rf -- "$out"' EXIT
 export LEAN_PATH="$out"
 lean --version
-for module in Sikora SikoraCounterexample SikoraInterval SikoraDecimal SikoraCF; do
+for module in Sikora SikoraCounterexample SikoraInterval SikoraDecimal SikoraCF SikoraCompetition SikoraRecords; do
   lean -DwarningAsError=true -o "$out/$module.olean" "$module.lean"
 done

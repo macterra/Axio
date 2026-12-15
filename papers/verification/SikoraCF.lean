@@ -74,15 +74,12 @@ theorem evenIndex {i a b p d} (fr : Frame i a b p d) :
     rw [show p*(k*d+b)-d*(k*p+a) = -(a*d-b*p) by grind]
     omega
 
-theorem predecessor (x : Rat) (hd : 1 < (x.den : Int)) :
-    ∃ i a b, Frame i a b x.num x.den ∧ 0 ≤ b ∧ b < x.den ∧
-      a*x.den-b*x.num = 1 := by
-  let p := x.num
-  let d : Int := x.den
+theorem predecessor (p d : Int) (hd : 1 < d) (hg : Int.gcd p d = 1) :
+    ∃ i a b, Frame i a b p d ∧ 0 ≤ b ∧ b < d ∧ a*d-b*p = 1 := by
   have h : ∃ c t : Int, c*d-t*p = 1 := by
-    have hc := Nat.extendedGcd_bezout p.natAbs x.den
-    rw [show p.natAbs.gcd x.den = 1 from x.reduced] at hc
-    let w := p.natAbs.extendedGcd x.den
+    have hc := Nat.extendedGcd_bezout p.natAbs d.natAbs
+    rw [show p.natAbs.gcd d.natAbs = 1 from hg, Int.natAbs_of_nonneg (by omega : 0 ≤ d)] at hc
+    let w := p.natAbs.extendedGcd d.natAbs
     change (1 : Int) = (p.natAbs : Int)*w.coeffA+d*w.coeffB at hc
     rcases Int.natAbs_eq p with hpos | hneg
     · exact ⟨w.coeffB, -w.coeffA, by grind⟩
@@ -109,7 +106,7 @@ def err (p d x y : Int) := d*x-p*y
 For a lower convergent both terms are positive. -/
 def Above (a b p d k x y : Int) := k*err p d x y < a*y-b*x
 
-theorem splitTail {a b p d : Int} (det : a*d-b*p = 1) (k : Int) :
+theorem splitTail {a b p d : Int} (det : a*d-b*p ≠ 0) (k : Int) :
     Eventually (Above a b p d k) ∨
       Eventually (fun x y => a*y-b*x < k*err p d x y) := by
   have hn : -b-k*d ≠ 0 ∨ a+k*p ≠ 0 := by grind
@@ -120,7 +117,7 @@ theorem splitTail {a b p d : Int} (det : a*d-b*p = 1) (k : Int) :
 def Window (a b p d : Int) (k : Nat) (x y : Int) :=
   0 < err p d x y ∧ Above a b p d k x y ∧ a*y-b*x < ((k : Int)+1)*err p d x y
 
-theorem stableFloor {a b p d : Int} (det : a*d-b*p = 1)
+theorem stableFloor {a b p d : Int} (det : a*d-b*p ≠ 0)
     (lo : Eventually (fun x y => 0 < err p d x y ∧ Above a b p d 1 x y))
     (n : Nat) (hi : Eventually (fun x y => a*y-b*x < (n : Int)*err p d x y)) :
     ∃ k : Nat, 0 < k ∧ Eventually (Window a b p d k) := by
@@ -156,7 +153,9 @@ theorem legendre (z : Rat) (hd : 1 < (z.den : Int)) (cap : Nat)
       let e := err z.num z.den x y
       0 < e ∧ 2*z.den*e < y ∧ y < (cap : Int)*z.den*e)) :
     ∃ i k, LowerCF i z.num z.den k := by
-  obtain ⟨i,a,b,fr,hb,hl,det⟩ := predecessor z hd
+  obtain ⟨i,a,b,fr,hb,hl,det⟩ := predecessor z.num z.den hd (by
+    change z.num.natAbs.gcd (z.den : Int).natAbs = 1
+    rw [Int.natAbs_natCast]; exact z.reduced)
   have aux (x y : Int) : (z.den : Int)*(a*y-b*x)+b*err z.num z.den x y = y := by
     unfold err
     grind
@@ -179,7 +178,7 @@ theorem legendre (z : Rat) (hd : 1 < (z.den : Int)) (cap : Nat)
     have h₃ := aux x y
     apply Int.lt_of_mul_lt_mul_left _ (Int.le_of_lt (Int.lt_trans (by decide) hd))
     grind
-  obtain ⟨k,hk,hw⟩ := stableFloor det low cap high
+  obtain ⟨k,hk,hw⟩ := stableFloor (show a*(z.den : Int)-b*z.num ≠ 0 by omega) low cap high
   exact ⟨i,k,a,b,fr,det,hb,hl,hk,hw⟩
 
 theorem reflectedCross : j*q = reflected.num*h := by
@@ -290,7 +289,8 @@ theorem infiniteCF :
     intro x y _ hh
     obtain ⟨he,l,u⟩ := hh
     have hp := Int.mul_pos (Int.mul_pos thresholdPos distancesPos.1) he
-    exact ⟨he, by rw [Int.add_mul, Int.add_mul] at l; exact Int.lt_of_le_of_lt (Int.le_add_of_nonneg_left (Int.le_of_lt hp)) l, u⟩)
+    rw [Int.add_mul, Int.add_mul] at l
+    exact ⟨he, Int.lt_of_le_of_lt (Int.le_add_of_nonneg_left (Int.le_of_lt hp)) l, u⟩)
   refine ⟨i,k,cf,?_,?_,fourFewer⟩
   · obtain ⟨a,b,fr,hdet,_⟩ := cf
     have := evenIndex fr
