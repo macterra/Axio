@@ -71,9 +71,9 @@ $$
 Let M be the nearest integer to q at the base speed, resolving ties downward. Define
 
 $$
-v_\ast=\sqrt{\frac{2\mu}{R_0}+\frac{9}{2R_0^3}
+v_{\ast}=\sqrt{\frac{2\mu}{R_0}+\frac{9}{2R_0^3}
 -\left(\frac{\nu\mu}{M+d/8}\right)^{2/3}},\qquad
-v=\frac{\mathrm{round}(n^8v_\ast)}{n^8}. \qquad (1)
+v=\frac{\mathrm{round}(n^8v_{\ast})}{n^8}. \qquad (1)
 $$
 
 The speed uses only y and n. Both roundings choose the lower integer at a tie. Put
@@ -86,7 +86,7 @@ For a positive rational trial value u, the tests for the two roundings are
 
 $$
 q(v_b)\le u\iff c^2\le u^2(b-v_b^2)^3,\qquad
-n^8v_\ast\le u\iff [b-(u/n^8)^2]^3\le[c/(M+d/8)]^2 .
+n^8v_{\ast}\le u\iff [b-(u/n^8)^2]^3\le[c/(M+d/8)]^2 .
 $$
 
 Testing half-integers by binary search implements both roundings using rational arithmetic. The resulting coordinates have bit length O(log n). No orbital integration enters the encoder.
@@ -241,14 +241,14 @@ $$
 We used squared speed bounded by a constant over R. Integration costs at most order Jn⁻⁹, because the integral of R⁻⁶ per radian is bounded by 1/(hR⁴). The primitive endpoint term is of order n⁻⁹. With the initial averaged energy denoted by E★,
 
 $$
-E_\ast=\epsilon_0+\bar W(z_0,\mathbf R_0),\qquad
-\epsilon=E_\ast-\bar W+O(Jn^{-9}). \qquad (6)
+E_{\ast}=\epsilon_0+\bar W(z_0,\mathbf R_0),\qquad
+\epsilon=E_{\ast}-\bar W+O(Jn^{-9}). \qquad (6)
 $$
 
 The initial circular average is rotationally invariant. The quadrupole term is −9/(4R₀³), since the mean squared projection of the inner vector is 25/2. The odd cubic term averages to zero by half-turn symmetry. The next term is of order R₀⁻⁵, giving
 
 $$
-E_\ast=E_c(v)+O(n^{-10}),\qquad
+E_{\ast}=E_c(v)+O(n^{-10}),\qquad
 \epsilon-\epsilon_0=O(n^{-6}),\qquad E_i-E_{i0}=O(n^{-6}). \qquad (7)
 $$
 
@@ -327,26 +327,26 @@ $$
 For the comparison ellipse define
 
 $$
-A_\ast=\sqrt{1+2E_\astH^2/\mu^2},\qquad D_\ast=1+A_\ast\cos f .
+A_{\ast}=\sqrt{1+2E_{\ast}H^2/\mu^2},\qquad D_{\ast}=1+A_{\ast}\cos f .
 $$
 
 Both eccentricities are close to one. From (6) and (9),
 
 $$
-|A-A_\ast|\le C\left(n^{-4}D^3+Jn^{-7}+n^{-5}D^{3/2}\right).
+|A-A_{\ast}|\le C\left(n^{-4}D^3+Jn^{-7}+n^{-5}D^{3/2}\right).
 $$
 
 The first term comes from multiplying the local R⁻³ potential by squared angular momentum. The last comes from the change in squared angular momentum times the binding energy. Dividing by D, and using D ≥ c/n, gives
 
 $$
-\frac{|D-D_\ast|}{D}
+\frac{|D-D_{\ast}|}{D}
 \le C\left(n^{-4}D^{3/2}+Jn^{-6}\right).
 $$
 
 In particular the two denominators are comparable. Including the angular Jacobian and the cubed angular momentum in the time element gives
 
 $$
-dt=\frac{H^3}{\mu^2D_\ast^2}
+dt=\frac{H^3}{\mu^2D_{\ast}^2}
 \left[1+O(n^{-4}D^{3/2}+Jn^{-6})\right]df.
 $$
 
@@ -572,8 +572,8 @@ The scalar eccentricity is the magnitude of the vector. The signed component can
 **Corrected energy and outer timing.** Write W for the interaction potential per unit outer reduced mass after subtracting the monopole and use a bar for the time average along the inner Kepler ellipse with the outer position fixed. The bounded primitive estimate in Section 4 gives
 
 $$
-\epsilon(t)=\epsilon_\ast-\bar W(t)+O(Jn^{-9}),\qquad
-\epsilon_\ast=\epsilon_0+\bar W(0).
+\epsilon(t)=\epsilon_{\ast}-\bar W(t)+O(Jn^{-9}),\qquad
+\epsilon_{\ast}=\epsilon_0+\bar W(0).
 $$
 
 The state derivative of the mean potential is of order R⁻³ on the compact inner family. Rotations of the original circle do not change its average. The additional speed perturbation thus changes its initial mean potential by order n⁻¹². The circular average already differs from the quadrupole approximation by order n⁻¹⁰. This preserves the corrected energy accuracy used in the apoapsis comparison. In particular, the absolute error in time per turn relative to the predicted period remains
