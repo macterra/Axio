@@ -1,5 +1,7 @@
 # Substack archive ZIP files
 *.zip
+# but allow published paper data archives
+!docs/papers/data/*.zip
 email*.csv
 
 # Python cache
