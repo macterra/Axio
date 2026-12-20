@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Noetherian obstruction to switching between disjoint sets of instruction blocks - Axionic Agency Lab</title>
+    <link rel="icon" type="image/png" href="../images/axionic-logo.png">
+
+    <!-- MathJax for LaTeX rendering -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+
+    <!-- Site Styles (Dark Theme) -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="../" class="nav-brand">
+            <img src="../images/axionic-logo.png" alt="Axionic">
+            <span>Axionic Agency Lab</span>
+        </a>
+        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+        <ul class="nav-links">
+            <li><a href=".././">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../team.html">Team</a></li>
+<li><a href="../publications.html" class="active">Publications</a></li>
+<li><a href="../book/">Book</a></li>
+
+        </ul>
+    </nav>
+    <article class="paper-content">
+
+<h1
+id="a-noetherian-obstruction-to-switching-between-disjoint-sets-of-instruction-blocks">A
+Noetherian obstruction to switching between disjoint sets of instruction
+blocks</h1>
+<p>David McFadzean<br> <em>Axionic Agency Lab</em><br> 2026.12.19 ·
+Revised research draft</p>
+<p><em>Noetherian series, part 2 of 4: <a
+href="https://axionic.org/papers/Noetherian-Stack-Reversal.html">Stack
+reversal</a> · <strong>Block obstruction</strong> · <a
+href="https://axionic.org/papers/Noetherian-Register-Drift.html">Register
+drift</a> · <a
+href="https://axionic.org/papers/Quadratic-Stack-Cost.html">Quadratic
+cost</a>. Companion to the <a
+href="https://axionic.org/papers/GUC-Specification.html">GUC
+specification</a>.</em></p>
+<h2 id="why-group-instructions">1. Why group instructions?</h2>
+<p>A machine can avoid long uninterrupted pushes by inserting occasional
+pops. Consider one stack on which R multiplies the approximate register
+by b and L multiplies it by the reciprocal, in each case up to bounded
+additive error. The repeated pattern RRL gains a factor of b every three
+steps. The repeated pattern LLR loses the same factor. Observing every
+third step gives the original reversal obstruction when the blocks line
+up at the switch.</p>
+<p>The following result allows the blocks themselves to vary. Even when
+their net factors agree, their ordered intermediate factors may differ.
+Those intermediate observations supply an analytic test.</p>
+<h2 id="statement">2. Statement</h2>
+<p>Use a compact real-analytic manifold without boundary, a global
+analytic diffeomorphism F, and a single quotient f of two global
+analytic functions P and Q. Let the finite alphabet consist of distinct
+positive real multipliers. A step carrying multiplier a satisfies</p>
+<p><span class="math display">\[
+|f(Fx)-a f(x)|\le D.
+\]</span></p>
+<p>A fixed error allowance in reading the logical register is absorbed
+into D. If the logical step has error at most δ and the observation
+error is at most η, one may take</p>
+<p><span class="math display">\[
+D=\delta+(1+\max a)\eta .
+\]</span></p>
+<p>Choose a positive block length L and two disjoint nonempty sets of
+words of length L over this alphabet, denoted by U and V. An observation
+at time zero is the boundary between blocks. Block j runs from time jL
+through time (j+1)L and includes all L steps. The words are words of
+multipliers. Distinct logical instructions with identical multipliers do
+not count as distinct letters.</p>
+<p><strong>Theorem.</strong> There are an integer m at least one and a
+finite K depending only on the fixed system and conventions above with
+the following property. If blocks −m through −1 belong to U and blocks 0
+through m−1 belong to V, all readings exist, and all step errors satisfy
+the bound, then</p>
+<p><span class="math display">\[
+|f(x_0)|\le K .
+\]</span></p>
+<p>The words on each side can occur in any order, with repetitions. The
+initial physical point may depend on the run. The theorem assumes no
+limit on the number of hidden variables beyond finite dimension.</p>
+<h2 id="a-test-for-one-block">3. A test for one block</h2>
+<p>For a multiplier word v write its prefix products as</p>
+<p><span class="math display">\[
+c_0(v)=1,\qquad c_r(v)=\prod_{i=1}^r v_i .
+\]</span></p>
+<p>The list of prefix products determines v by consecutive division.
+Write P and Q with subscript r for their compositions with the rth
+iterate of F. Define</p>
+<p><span class="math display">\[
+G=\prod_{r=0}^L Q_r,\qquad
+Y_r=P_r\prod_{0\le s\le L,\ s\ne r}Q_s .
+\]</span></p>
+<p>For a word u define the analytic function</p>
+<p><span class="math display">\[
+B_u=\sum_{r=1}^L (Y_r-c_r(u)Y_0)^2 .
+\]</span></p>
+<p>Finally put</p>
+<p><span class="math display">\[
+h=\prod_{u\in U}B_u,\qquad g=G^{2d},\qquad d=|U|.
+\]</span></p>
+<p>All these are global analytic functions. At any valid block starting
+at y,</p>
+<p><span class="math display">\[
+\frac{h(y)}{g(y)}
+=\prod_{u\in U}\sum_{r=1}^L
+\left(f(F^r y)-c_r(u) f(y)\right)^2. \qquad (1)
+\]</span></p>
+<p>If the actual word is v then each reading differs from its predicted
+prefix product times the initial reading by at most</p>
+<p><span class="math display">\[
+E=D\sum_{j=0}^{L-1}\max(1,\max a)^j .
+\]</span></p>
+<p>Let M be the absolute reading at the block start. For a U block one
+factor of (1) is bounded by L times the square of E. Each other factor
+is at most a constant times the square of 1+M. Thus</p>
+<p><span class="math display">\[
+0\le h(y)\le C(1+M)^{2d-2}g(y). \qquad (2)
+\]</span></p>
+<p>For a V block the positive number</p>
+<p><span class="math display">\[
+\Delta=\min_{u\in U,v\in V}\max_{1\le r\le L}|c_r(v)-c_r(u)|
+\]</span></p>
+<p>exists by finiteness, disjointness and injectivity of the prefix
+list. For each u there is at least one r giving a residual of magnitude
+at least ΔM−E. The index may depend on u. Whenever M is at least twice E
+divided by Δ,</p>
+<p><span class="math display">\[
+h(y)\ge(\Delta M/2)^{2d}g(y). \qquad (3)
+\]</span></p>
+<p>No assumption that the net block multipliers differ has been
+used.</p>
+<h2 id="propagation-and-cancellation">4. Propagation and
+cancellation</h2>
+<p>Let T be pullback by the block update, the Lth iterate of F. Use the
+Noetherian ring of global analytic functions on the compact manifold
+[1]. Form the ideals</p>
+<p><span class="math display">\[
+I=\langle T^j h:j&lt;0\rangle,\qquad
+J=\langle T^j g:j\ge0\rangle .
+\]</span></p>
+<p>The backward shift maps I into itself. The forward shift maps J into
+itself. For any automorphism S of a Noetherian ring, inclusion of SI in
+I implies equality by stabilization of the ascending chain of inverse
+images. Both displayed ideals are therefore invariant in both
+directions.</p>
+<p>Take finite nonempty generating sublists indexed by negative indices
+A and nonnegative indices B respectively. Zero ideals can use one zero
+generator. If J is zero, no segment in the theorem exists. Fix m large
+enough to include both lists among the stipulated blocks. Evaluation of
+finite analytic representations on the compact manifold gives</p>
+<p><span class="math display">\[
+\max_{j\in B}|T^j h|\le C_1\max_{j\in A}|T^j h|,
+\qquad
+\max_{j\in A}|T^j g|\le C_2\max_{j\in B}|T^j g|. \qquad (4)
+\]</span></p>
+<p>This m is fixed before any run. Now set W equal to the absolute
+reading at the switch. Since there are only finitely many steps in the
+window and the multipliers are bounded above and away from zero,
+iteration of the step bounds forward and backward gives constants
+independent of the segment such that every block-start magnitude
+satisfies</p>
+<p><span class="math display">\[
+cW-C_3\le M_j\le C_4(1+W),\qquad c&gt;0.
+\]</span></p>
+<p>For W sufficiently large, (2) bounds every past ratio by a constant
+times W to the power 2d−2, while (3) bounds every future ratio below by
+a positive constant times W to the power 2d. Apply (4) to obtain</p>
+<p><span class="math display">\[
+c_5 W^{2d}\max_{j\in B}T^j g
+\le\max_{j\in B}T^j h
+\le C_6 W^{2d-2}\max_{j\in B}T^j g.
+\]</span></p>
+<p>All functions are evaluated at the switch. The maximum on the right
+is strictly positive because every denominator in the selected blocks is
+nonzero. Cancellation bounds the square of W. This proves the theorem.
+∎</p>
+<h2 id="consequences-and-boundaries">5. Consequences and boundaries</h2>
+<p><strong>Variable zigzags.</strong> Take U to contain all three
+permutations of RRL and V all three permutations of LLR. Every past
+block gains one stack digit and every future block loses one, even if
+the order changes from block to block. A fixed-length implementation of
+this sort cannot reverse at arbitrarily high register values. The
+special case of two periodic words also follows directly by taking an
+iterate when the net factors differ.</p>
+<p><strong>Equal net factors.</strong> Take U to contain RL and V to
+contain LR. Every block has net multiplier one. The two-step
+intermediate readings distinguish the orders, so the same result
+applies.</p>
+<p><strong>Bounded transition interval.</strong> A fixed number of
+intervening unconstrained blocks is allowed if all steps still have
+multipliers in the finite positive alphabet and bounded errors. Begin
+the future ideal after that gap. Its one-sided invariance and finite
+generation are unchanged. The comparison constants can depend on the
+gap. This argument assumes the same block alignment on both sides. A
+change of alignment requires a separate argument.</p>
+<p><strong>Limitations.</strong> Two phases may use the same block
+vocabulary at different frequencies. The proof here alone does not
+handle this case. The theorem does not exclude schedules with no fixed
+separating block length, an unbounded turnaround interval, or
+qualitative changes of decoder or event map. For ordinary counters with
+bounded increments and decrements the multiplier is always one. The
+words cannot be distinguished by these prefix products. The two-layout
+example of the companion manuscript remains outside the hypotheses. The
+argument gives no impossibility theorem for GUC-3P as a whole.</p>
+<ol type="1">
+<li>Jesús M. Ruiz, <a
+href="https://www.numdam.org/article/PSMIR_1986___4_84_0.pdf">On the
+Real Spectrum of a Ring of Global Analytic Functions</a>, Section 2,
+citing Frisch.</li>
+</ol>
+<p>The companion archive <a
+href="https://axionic.org/papers/data/Noetherian-Series-Data.zip">Noetherian-Series-Data.zip</a>
+contains the finite checkers and reference outputs for the series.</p>
+<p>Developed with ChatGPT. Claude Fable reviewed the proof and reported
+independent checks of the finite estimates. No priority claim is
+made.</p>
+
+    </article>
+    <footer>
+        <p>&copy; Axionic Agency Lab</p>
+    </footer>
+</body>
+</html>
