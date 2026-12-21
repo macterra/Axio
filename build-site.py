@@ -425,12 +425,54 @@ def generate_papers_index(papers_metadata):
         for area in research_areas
     ]
 
+    # Named paper series outside the Axionic Agency volumes, in reading order
+    named_series = [
+        ('gravitational', 'Gravitational Computation', [
+            'GUC-Specification.html',
+            'Rational-Finite-Excursions.html',
+            'Gravitational-XOR.html',
+            'WGUC-3P-Specification.html',
+            'Angular-Two-Bit.html',
+            'Escape-Period-Bound.html',
+            'Parabolic-Escape-Extension.html',
+        ]),
+        ('noetherian', 'The Noetherian Series', [
+            'Noetherian-Stack-Reversal.html',
+            'Noetherian-Block-Obstruction.html',
+            'Noetherian-Register-Drift.html',
+            'Quadratic-Stack-Cost.html',
+            'Noetherian-Absolute-Reversal.html',
+        ]),
+    ]
+    named_series_files = {f for _, _, files in named_series for f in files}
+
+    # Reading order for Foundational Papers: charter documents, structural
+    # alignment, self-location, number theory. Papers not listed here are
+    # appended alphabetically.
+    foundational_order = [
+        'Axionic-Constitution.html',
+        'Axionic-Commitments.html',
+        'Axionic-Glossary.html',
+        'Structural-Alignment.html',
+        'Structural-Alignment-II.html',
+        'MCSL.html',
+        'BMSL.html',
+        'EEBR.html',
+        'Vulcan-Constant.html',
+        'Sikora-Champernowne.html',
+    ]
+    foundational_rank = {f: i for i, f in enumerate(foundational_order)}
+
     # Group papers by series
     series_papers = {s[0]: [] for s in series_config}
+    named_papers = {}
     standalone_papers = []
 
     for paper in papers_metadata:
         filename = paper.get('filename', '')
+        if filename in named_series_files:
+            named_papers[filename] = paper
+            continue
         matched = False
         for series_id, _ in series_config:
             if filename.startswith(f'Axionic-Agency-{series_id}.'):
@@ -443,6 +485,10 @@ def generate_papers_index(papers_metadata):
     # Build HTML - start with standalone/foundational papers
     papers_list_html = ""
 
+    standalone_papers.sort(
+        key=lambda p: (foundational_rank.get(p.get('filename', ''), len(foundational_order)),
+                       p.get('title', '')))
+
     # Add standalone papers first
     if standalone_papers:
         papers_list_html += """
@@ -451,6 +497,32 @@ def generate_papers_index(papers_metadata):
         """
 
         for paper in standalone_papers:
+            title = paper['title']
+            filename = paper['filename']
+            subtitle = paper.get('subtitle', '')
+            subtitle_html = f"<p class='paper-subtitle'>{escape(subtitle)}</p>" if subtitle else ""
+
+            papers_list_html += f"""
+            <div class="paper-entry">
+                <h3><a href="{filename}">{escape(title)}</a></h3>
+                {subtitle_html}
+            </div>
+            """
+
+        papers_list_html += "</section>"
+
+    # Named series, each in reading order
+    for section_id, section_name, files in named_series:
+        papers = [named_papers[f] for f in files if f in named_papers]
+        if not papers:
+            continue
+
+        papers_list_html += f"""
+        <section id="series-{section_id}" class="paper-series">
+            <h2>{section_name}</h2>
+        """
+
+        for paper in papers:
             title = paper['title']
             filename = paper['filename']
             subtitle = paper.get('subtitle', '')

@@ -1,5 +1,7 @@
 # A Noetherian obstruction to stack reversal under analytic dynamics
 
+*Runs of consecutive base-b pushes cannot be reversed into consecutive pops above a bounded height.*
+
 David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.19 · Revised research draft

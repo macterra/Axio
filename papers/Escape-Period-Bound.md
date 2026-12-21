@@ -1,5 +1,7 @@
 # Eventual repetition of observations on an escaping binary
 
+*When the third body escapes with positive radial speed, the observed word per binary revolution is eventually constant.*
+
 David McFadzean · Axionic Agency Lab · 2026.12.20 · Revised research draft
 
 *Companion to the [WGUC-3P specification](https://axionic.org/papers/WGUC-3P-Specification.html) and the [two-bit construction](https://axionic.org/papers/Angular-Two-Bit.html). Extended to parabolic escape in the [parabolic extension](https://axionic.org/papers/Parabolic-Escape-Extension.html).*

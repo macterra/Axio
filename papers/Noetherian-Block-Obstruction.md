@@ -1,5 +1,7 @@
 # A Noetherian obstruction to switching between disjoint sets of instruction blocks
 
+*Grouping pushes and pops into instruction blocks does not evade the reversal bound.*
+
 David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.19 · Revised research draft

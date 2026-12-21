@@ -1,5 +1,7 @@
 # Does the period obstruction survive parabolic escape?
 
+*Yes: eventual repetition persists when the third body escapes with vanishing radial speed.*
+
 David McFadzean · Axionic Agency Lab · 2026.12.20 · Revised research draft
 
 *Extends the [escape period bound](https://axionic.org/papers/Escape-Period-Bound.html) to parabolic escape. Companion to the [WGUC-3P specification](https://axionic.org/papers/WGUC-3P-Specification.html).*

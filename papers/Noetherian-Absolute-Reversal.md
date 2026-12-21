@@ -1,5 +1,7 @@
 # An absolute obstruction to stack round trips under compact analytic dynamics
 
+*For digit-coded stacks the peak depth of any zero-to-zero excursion is absolutely bounded.*
+
 David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.20 · Revised research draft

@@ -1,5 +1,7 @@
 # The Weak Gravitational Universality Conjecture
 
+*Can three bodies run the same programmable machine at every finite tape capacity, if the launch may depend on the storage installed?*
+
 David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.20 · Proposed specification v1.1
