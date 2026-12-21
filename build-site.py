@@ -445,6 +445,11 @@ def generate_papers_index(papers_metadata):
             'Gravitational-Write.html',
             'Marker-Obstruction.html',
             'WGUC-Programmability.html',
+            'Two-Register-Rewrite.html',
+            'Register-Ordered-Pairs.html',
+            'Gravitational-Zero-Branch.html',
+            'Permanent-Restoration.html',
+            'Escape-Reversals.html',
         ]),
         ('noetherian', 'The Noetherian Series', [
             'Noetherian-Stack-Reversal.html',

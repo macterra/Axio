@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permanent restoration after a conditional gravitational decrement - Axionic Agency Lab</title>
+    <link rel="icon" type="image/png" href="../images/axionic-logo.png">
+
+    <!-- MathJax for LaTeX rendering -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+
+    <!-- Site Styles (Dark Theme) -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="../" class="nav-brand">
+            <img src="../images/axionic-logo.png" alt="Axionic">
+            <span>Axionic Agency Lab</span>
+        </a>
+        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+        <ul class="nav-links">
+            <li><a href=".././">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../team.html">Team</a></li>
+<li><a href="../publications.html" class="active">Publications</a></li>
+<li><a href="../book/">Book</a></li>
+
+        </ul>
+    </nav>
+    <article class="paper-content">
+
+<h1
+id="permanent-restoration-after-a-conditional-gravitational-decrement">Permanent
+restoration after a conditional gravitational decrement</h1>
+<p><em>After a conditional decrement, the restored pair is read
+correctly at every later crossing, forever.</em></p>
+<p>David McFadzean<br> <em>Axionic Agency Lab</em><br> 2026.12.21 ·
+Research draft</p>
+<p><em>Uses the launch of the <a
+href="https://axionic.org/papers/Gravitational-Zero-Branch.html">zero
+branch</a> unchanged. Companion to the <a
+href="https://axionic.org/papers/WGUC-3P-Specification.html">WGUC-3P
+specification</a>.</em></p>
+<h2 id="the-whole-logical-trace">1. The whole logical trace</h2>
+<p>Use the launch, fixed guard, and polynomial readers of the <a
+href="https://axionic.org/papers/Gravitational-Zero-Branch.html">zero
+branch</a> without a change of any parameter. The following three-state
+program describes every accepted event forever, for all sufficiently
+large S and every 0 ≤ a,b ≤ √S. Write I for the launch label, P for the
+positive branch and Z for the zero branch and subsequent resting
+state.</p>
+<table>
+<thead>
+<tr>
+<th>Current control</th>
+<th>Condition</th>
+<th>Update</th>
+<th>Successor control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I</td>
+<td>first register positive</td>
+<td>decrement first</td>
+<td>P</td>
+</tr>
+<tr>
+<td>I</td>
+<td>first register zero</td>
+<td>hold both</td>
+<td>Z</td>
+</tr>
+<tr>
+<td>P</td>
+<td>always</td>
+<td>increment first</td>
+<td>Z</td>
+</tr>
+<tr>
+<td>Z</td>
+<td>always</td>
+<td>hold both</td>
+<td>Z</td>
+</tr>
+</tbody>
+</table>
+<p>For the launch use the strict inequality that the first outer
+position coordinate is negative. For eligible events use the two control
+cells from the <a
+href="https://axionic.org/papers/Gravitational-Zero-Branch.html">zero
+branch</a>. At positive input the transient state P really has the
+decreased integer. Its next logical successor restores the original
+pair. At zero the first logical observation after launch is already the
+restored state. Both paths have the original integers at every raw
+return starting at the second.</p>
+<p>This upgrades the one-operation analysis by controlling an infinite
+tail. The program has a single conditional instruction followed by at
+most one increment and permanent rest. There is no second visit to
+I.</p>
+<h2 id="control-for-all-later-crossings">2. Control for all later
+crossings</h2>
+<p>In the scaled coordinates of the preceding papers, the first and
+second components of the limiting outer velocity are c = 0.6156618 and
+zero. Section 3 of <a
+href="https://axionic.org/papers/Register-Ordered-Pairs.html">ordered
+pairs</a> gives an integrable O(δ/(1+t)²) acceleration bound.
+Consequently the velocity stays within O(δ) of (c,0) for all time. At
+the second return Y₁ &gt; 0 and Y₁+Y₂ &gt; 0 with strict limiting
+margins. Both quantities increase thereafter. Every later positive
+binary ray crossing qualifies and receives Z. Angular speed stays
+between strictly positive constants in auxiliary time, and the physical
+time scale is fixed on each run. The accepted times diverge.</p>
+<h2 id="bounding-every-later-reading">3. Bounding every later
+reading</h2>
+<p>The first two raw increments have opposite integer targets. The proof
+of <a
+href="https://axionic.org/papers/Register-Ordered-Pairs.html">ordered
+pairs</a> bounds the accumulated discrepancy through turn two by 0.008
+plus a uniform o(1), componentwise, in</p>
+<p><span class="math display">\[
+G=S^3(e-(3/5,0)).
+\]</span></p>
+<p>Extend the same fixed-interval expansion through the third
+revolution. Its limiting increment is the Section 4 integral of that
+paper with m = 2 and the limiting line from the <a
+href="https://axionic.org/papers/Gravitational-Zero-Branch.html">zero
+branch</a>. The last two values on the final data row of certified.txt
+are the Simpson estimates. The interval certificate tests that both
+magnitudes are less than 0.066 before adding the 0.003 remainder. The
+disk argument does not depend on the turn number since the line stays
+clear and the anomaly derivative is unchanged. Thus at the third return
+both components of G differ from the original integers by at most 0.077
+plus o(1).</p>
+<p>Let t₃ be that return time. Then Y₁(t₃) tends to 4πc &gt; 7.7. For
+all sufficiently large S,</p>
+<p><span class="math display">\[
+Y_1(t)\ge 7.5+0.6(t-t_3),\qquad t\ge t_3.
+\]</span></p>
+<p>On this entire tail the binary satisfies |x| ≤ 1.61, |v| ≤ 2.01 and
+|l| ≤ 0.81 by the uniform small element perturbation about the reference
+ellipse. The speed bound follows directly from v = J(e+x/r)/l. The
+points between Y−ηx/2 and Y+ηx/2 have length at least 0.99 Y₁.
+Integrating the derivative of B along the segment yields</p>
+<p><span class="math display">\[
+S^3 |f|\le\frac{2(1.61)}{0.99^3Y_1^3}.
+\]</span></p>
+<p>Since the norm of the map from f to the eccentricity derivative is at
+most |l|+|x||v|, this gives</p>
+<p><span class="math display">\[
+|\dot G|\le 14/Y_1^3,\qquad
+\int_{t_3}^\infty |\dot G|dt\le\frac{14}{2(0.6)(7.5)^2}&lt;0.208 .
+\]</span></p>
+<p>This preliminary bound alone is insufficient for the 1/4 margin.
+Retain the correlation between speed and radius. The exact identity</p>
+<p><span class="math display">\[
+r^2|v|^2=2r-r^2(1-|e|^2)/l^2
+\le l^2/(1-|e|^2)
+\]</span></p>
+<p>shows that r|v| ≤ 1.01 uniformly for sufficiently large S. Hence the
+same calculation gives the sharper bound</p>
+<p><span class="math display">\[
+|\dot G|\le 7/Y_1^3,\qquad
+\int_{t_3}^\infty |\dot G|dt&lt;0.104 .
+\]</span></p>
+<p>The summed discrepancy from the original integer pair is now at most
+0.181 plus o(1) per component for all subsequent times. The reader uses
+G multiplied by (5l/4)³ at the crossings. This factor differs from one
+by O((1+C)δ) uniformly on the whole flight. Multiplying by G of size
+O(1+C) costs o(1). Together with the second-turn estimate this proves
+permanent restoration with strict margins.</p>
+<h2 id="scope">4. Scope</h2>
+<p>The proof controls the register observations after a genuine
+transient change. It cannot supply a renewable clock for issuing
+commands. The outer flight escapes and spends only a finite time near
+the binary. A finite test of ten returns is included as a cross-check.
+The tail statement uses the analytic estimate above and does not
+extrapolate the test.</p>
+<p>The ten-return cross-check is part of cartesian_test.py, archived at
+<a
+href="https://axionic.org/papers/data/WGUC-Register-Data.zip">WGUC-Register-Data.zip</a>
+with its reference output numerics.txt.</p>
+<p>Developed with ChatGPT. The third-turn remainder, the correlated
+radius–speed estimate and the 0.181 tail bound received AI proof review
+by Claude Fable, including an independent ten-return barycentric
+integration confirming restoration with the predicted margins. This is
+not formal verification or external peer review.</p>
+
+    </article>
+    <footer>
+        <p>&copy; Axionic Agency Lab</p>
+    </footer>
+</body>
+</html>

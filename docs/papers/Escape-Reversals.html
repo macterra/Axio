@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A uniform reversal bound for two eccentricity registers during escape - Axionic Agency Lab</title>
+    <link rel="icon" type="image/png" href="../images/axionic-logo.png">
+
+    <!-- MathJax for LaTeX rendering -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+
+    <!-- Site Styles (Dark Theme) -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="../" class="nav-brand">
+            <img src="../images/axionic-logo.png" alt="Axionic">
+            <span>Axionic Agency Lab</span>
+        </a>
+        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+        <ul class="nav-links">
+            <li><a href=".././">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../team.html">Team</a></li>
+<li><a href="../publications.html" class="active">Publications</a></li>
+<li><a href="../book/">Book</a></li>
+
+        </ul>
+    </nav>
+    <article class="paper-content">
+
+<h1
+id="a-uniform-reversal-bound-for-two-eccentricity-registers-during-escape">A
+uniform reversal bound for two eccentricity registers during escape</h1>
+<p><em>During escape, the number of sign reversals in either register’s
+increments is absolutely bounded.</em></p>
+<p>David McFadzean<br> <em>Axionic Agency Lab</em><br> 2026.12.21 ·
+Research draft</p>
+<p><em>Limits the <a
+href="https://axionic.org/papers/Two-Register-Rewrite.html">two-register</a>
+family, including the <a
+href="https://axionic.org/papers/Register-Ordered-Pairs.html">ordered
+pairs</a> and <a
+href="https://axionic.org/papers/Gravitational-Zero-Branch.html">zero
+branch</a> launches. Companion to the <a
+href="https://axionic.org/papers/WGUC-3P-Specification.html">WGUC-3P
+specification</a>.</em></p>
+<h2 id="statement">1. Statement</h2>
+<p>The convergence of the two readers on a single escaping trajectory
+does not by itself bound how many changes of direction can be obtained
+by increasing the launch scale. The following argument gives a uniform
+bound for the encoding of this series. It includes a slow outward flight
+and the fast transverse passages used to switch commands.</p>
+<p>Use the original masses, relative binary launch, similarity and
+positive binary ray. Use the same two component readers F at every
+observation without changing layout. Write S for the scale, 0 ≤ a,b ≤
+√S, and L(t) = R(0)+tV(0) in auxiliary units. In this note L is an
+unscaled position. Fix κ &gt; 0 and assume</p>
+<p><span class="math display">\[
+v_o=|V(0)|\ge1,\qquad |L(t)|\ge\kappa(S+v_ot)\quad (t\ge0).
+\]</span></p>
+<p>For all sufficiently large S, take <strong>any</strong> increasing
+subsequence of ray observations on which one selected component reads an
+integer with error less than 1/4. Delete holds from the sequence of
+differences of those integers. The number of changes of sign in the
+remaining sequence is bounded by a constant depending only on κ and the
+fixed binary family. The two components can be considered separately. No
+bound is required on the number of skipped events or the flight
+duration.</p>
+<p>The launch rows of <a
+href="https://axionic.org/papers/Register-Ordered-Pairs.html">ordered
+pairs</a> and the perturbed line of the <a
+href="https://axionic.org/papers/Gravitational-Zero-Branch.html">zero
+branch</a> satisfy the hypothesis for a common positive κ at large S by
+their fixed forward clearance, nonzero scaled speed and eventual linear
+growth. The parent radial launches also satisfy it. The threshold can be
+large for the nearly stationary scaled rows. The conclusion is
+qualitative.</p>
+<h2 id="straight-flight-estimates">2. Straight flight estimates</h2>
+<p>Use ρ(t) = S+vₒt. All constants below may depend on κ. As in the
+escape proof, impose temporarily the near-ellipse bounds of the parent
+and |R−L| &lt; κρ/2. Then</p>
+<p><span class="math display">\[
+|\ddot R|\le K\rho^{-2},\quad |f|+|\dot l|+|\dot e|\le K\rho^{-3},\quad
+|R-L|\le Kt/(v_o S).
+\]</span></p>
+<p>Integration bounds total variations of l,e by K/(vₒS²). The relative
+line error is O(1/(vₒ² S)), strictly improving the bootstrap for large
+S. Initial offsets are O(S⁻⁵ᐟ²), so the element bounds improve as well.
+The solution continues globally. In particular |l−4/5| and |e−(3/5,0)|
+are O(S⁻²) throughout. Consecutive ray returns t_j obey fixed upper and
+positive lower bounds on their spacing. The same holds for the polar
+time weight. All these estimates are independent of the accepted
+subsequence.</p>
+<h2 id="the-total-error-in-the-increment-sequence">3. The total error in
+the increment sequence</h2>
+<p>Put H(z) = 3zzᵀ/|z|⁵−I/|z|³. On turn j freeze this matrix at L(t_j).
+Let P be the vector from Section 2 of <a
+href="https://axionic.org/papers/Two-Register-Rewrite.html">Two-Register-Rewrite</a>,
+the orbital integral for a unit direction. Define</p>
+<p><span class="math display">\[
+M_j=S^3 |L(t_j)|^{-3}P(L(t_j)/|L(t_j)|).
+\]</span></p>
+<p>We claim an absolute bound</p>
+<p><span class="math display">\[
+\sum_{j\ge0}|F_{j+1}-F_j-M_j|\le K .
+\]</span></p>
+<p>First compare the tide with H(L(t))x. Differentiating B twice and
+integrating along the binary segment bounds the instantaneous error by
+Kρ⁻⁴(1+t/(vₒS)). The segment and the straight comparison are separated
+from zero by a fixed multiple of ρ. In the eccentricity equation the
+linear map on force has bounded norm. After scaling, the integrated cost
+is at most</p>
+<p><span class="math display">\[
+K S^3\int_0^\infty\rho^{-4}(1+t/(v_o S))dt
+=K\left(1/(3v_o)+1/(6v_o^3)\right).
+\]</span></p>
+<p>Freezing the time-dependent matrix within each turn costs at most the
+maximum turn length times its total variation, multiplied by a constant
+and S³. Indeed each within-turn difference is bounded by that turn’s
+integral of the derivative norm. This cost is bounded uniformly
+because</p>
+<p><span class="math display">\[
+S^3\int_0^\infty \left|\frac{d}{dt}H(L(t))\right|dt
+\le K S^3\int_0^\infty v_o\rho^{-4}dt\le K .
+\]</span></p>
+<p>This argument also covers very fast flights where ρ changes
+substantially within the first turn.</p>
+<p>For the frozen integral use equal polar angles as in the parent. The
+position, velocity, angular time weight and linear eccentricity map
+differ from the reference ones by O(S⁻²). The cost summed over turns is
+bounded by</p>
+<p><span class="math display">\[
+K S^3 S^{-2}\sum_{j\ge0}(S+v_o t_j)^{-3}
+\le K S(S^{-3}+1/(v_o S^2)).
+\]</span></p>
+<p>Here we used the lower bound on turn length and the decreasing
+integral test. The resulting reference integrals are precisely M_j. This
+proves the claim for the unmultiplied register G = S³(e−(3/5,0)) on the
+ray.</p>
+<p>Finally write F = mG, with m = (5l/4)³. Use total variation on the
+whole flight. The supremum of |m−1| is O(S⁻²), the variation of m is
+O(1/(vₒS²)), the variation of G is O(S/vₒ), and its supremum is
+O(√S+S/vₒ). The product rule for differences bounds the total variation
+of (m−1)G by a uniform constant. This proves the claim for F. In
+particular no error per accepted return has been multiplied by a
+potentially unbounded count.</p>
+<h2 id="counting-reversals">4. Counting reversals</h2>
+<p>In each component the sign of M_j is controlled by a polynomial of
+degree at most two in t_j. Up to positive factors the polynomials
+are</p>
+<p><span class="math display">\[
+-L_1 L_2,\qquad 15L_1^2-6|L|^2 .
+\]</span></p>
+<p>Each sequence can be split into at most three consecutive blocks of
+one weak sign. Zeros may be assigned to an adjacent block. If a
+polynomial vanishes identically take a single block.</p>
+<p>For the chosen accepted subsequence, each difference uses a disjoint
+interval of raw increments. At most two such intervals straddle a block
+boundary. Within a block an integer move opposite the weak sign forces
+more than 1/2 absolute accumulated error on its interval, by the strict
+register margin. There are at most 2K such intervals by Section 3.
+Removing these and the straddlers leaves at most two reversals.
+Reinserting each discarded nonzero move adds at most two reversals. A
+bound of 6+4K follows, including arbitrary holds. Apply the argument to
+finite prefixes for an infinite sequence.</p>
+<p>The checker audit_reversals.py exhausts short ideal sign patterns and
+accepted subsequences with unit integer moves. It tests the counting
+argument using the minimal charge of one half per wrong-direction
+interval. It does not verify the analytic sum bound.</p>
+<h2 id="scope">5. Scope</h2>
+<p>This obstructs even a family of arbitrarily long alternating unit
+commands on one directly read register in this escape regime. It leaves
+the two-instruction construction intact. A recurrent outer motion
+violates the forward line condition. Other phases, different
+observables, layout changes or a guard using sections away from the
+given ray may also escape the theorem. The argument draws no conclusion
+about the full conjecture.</p>
+<h2 id="consequence-for-changing-the-addressed-register">6. Consequence
+for changing the addressed register</h2>
+<p>The same summability estimate works for a fixed linear combination of
+components. Its leading numerator is still a quadratic polynomial. For
+the difference F₁−F₂ the integer error is below 1/2, so a single unit
+change no longer gives a uniform charge. Subsample at changes of size
+two instead. Any integer change of magnitude two opposite the ideal sign
+costs more than one unit of error. The same disjoint-interval argument
+then bounds the number of alternations of such changes.</p>
+<p>In particular, arbitrarily many repetitions of “increment first
+twice, increment second twice” are impossible in this regime under these
+readers, even though neither register decreases. At the ends of
+successive two-instruction blocks the difference alternates by +2 and
+−2. This obstruction concerns the register interpretation itself,
+independently of the command labels.</p>
+<p>The counting audit is archived at <a
+href="https://axionic.org/papers/data/WGUC-Register-Data.zip">WGUC-Register-Data.zip</a>;
+run <code>python3 audit_reversals.py</code> in the New directory and
+compare with reversals.txt.</p>
+<p>Developed with ChatGPT. The summability estimate, the freezing
+argument and the block-counting lemma received AI proof review by Claude
+Fable, including re-derivation of the three cost integrals and
+reproduction of the 1,170,684-case audit. This is not formal
+verification or external peer review.</p>
+
+    </article>
+    <footer>
+        <p>&copy; Axionic Agency Lab</p>
+    </footer>
+</body>
+</html>
