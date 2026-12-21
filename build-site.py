@@ -450,6 +450,7 @@ def generate_papers_index(papers_metadata):
             'Gravitational-Zero-Branch.html',
             'Permanent-Restoration.html',
             'Escape-Reversals.html',
+            'CWGUC-3P-Proof.html',
         ]),
         ('noetherian', 'The Noetherian Series', [
             'Noetherian-Stack-Reversal.html',
