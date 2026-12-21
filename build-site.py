@@ -325,6 +325,10 @@ def convert_markdown_to_html(markdown_content):
         html = markdown_content.replace('\n\n', '</p>\n<p>')
         return f"<div>{html}</div>"
 
+# Memepool instance the DID footers link to; change here to point the whole
+# site at another instance.
+MEMEPOOL_BASE = 'https://4tress.org/memepool/p/'
+
 _memeplex_dids = None
 
 def plain_subtitle(text):
@@ -365,7 +369,8 @@ def process_paper_file(src_path, dest_path):
     did = get_memeplex_did(src_path.stem)
     if did:
         content_html += (f'\n<p class="memeplex-did">Memeplex: '
-                         f'<code>{escape(did)}</code></p>\n')
+                         f'<a href="{MEMEPOOL_BASE}{escape(did)}">'
+                         f'<code>{escape(did)}</code></a></p>\n')
 
     # Generate navigation
     nav_html = generate_navigation('publications.html', '../')

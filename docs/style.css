@@ -1113,3 +1113,13 @@ mjx-container {
 .memeplex-did code {
     word-break: break-all;
 }
+
+.memeplex-did a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #334155;
+}
+
+.memeplex-did a:hover {
+    color: #94a3b8;
+}
