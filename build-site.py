@@ -425,12 +425,28 @@ def generate_papers_index(papers_metadata):
         for area in research_areas
     ]
 
+    # Named paper series outside the Axionic Agency volumes, in reading order
+    named_series = [
+        ('noetherian', 'The Noetherian Series', [
+            'Noetherian-Stack-Reversal.html',
+            'Noetherian-Block-Obstruction.html',
+            'Noetherian-Register-Drift.html',
+            'Quadratic-Stack-Cost.html',
+            'Noetherian-Absolute-Reversal.html',
+        ]),
+    ]
+    named_series_files = {f for _, _, files in named_series for f in files}
+
     # Group papers by series
     series_papers = {s[0]: [] for s in series_config}
+    named_papers = {}
     standalone_papers = []
 
     for paper in papers_metadata:
         filename = paper.get('filename', '')
+        if filename in named_series_files:
+            named_papers[filename] = paper
+            continue
         matched = False
         for series_id, _ in series_config:
             if filename.startswith(f'Axionic-Agency-{series_id}.'):
@@ -451,6 +467,32 @@ def generate_papers_index(papers_metadata):
         """
 
         for paper in standalone_papers:
+            title = paper['title']
+            filename = paper['filename']
+            subtitle = paper.get('subtitle', '')
+            subtitle_html = f"<p class='paper-subtitle'>{escape(subtitle)}</p>" if subtitle else ""
+
+            papers_list_html += f"""
+            <div class="paper-entry">
+                <h3><a href="{filename}">{escape(title)}</a></h3>
+                {subtitle_html}
+            </div>
+            """
+
+        papers_list_html += "</section>"
+
+    # Named series, each in reading order
+    for section_id, section_name, files in named_series:
+        papers = [named_papers[f] for f in files if f in named_papers]
+        if not papers:
+            continue
+
+        papers_list_html += f"""
+        <section id="series-{section_id}" class="paper-series">
+            <h2>{section_name}</h2>
+        """
+
+        for paper in papers:
             title = paper['title']
             filename = paper['filename']
             subtitle = paper.get('subtitle', '')

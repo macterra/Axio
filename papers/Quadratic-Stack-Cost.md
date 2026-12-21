@@ -1,5 +1,7 @@
 # A quadratic lower bound for stack round trips under compact analytic dynamics
 
+*Any round trip to depth n takes at least on the order of n² steps.*
+
 David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.19 · Research draft · Proposed strengthening

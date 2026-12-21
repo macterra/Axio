@@ -1,5 +1,7 @@
 # Rigidity of average register growth under compact analytic dynamics
 
+*High on a stack, the average log growth rate is pinned near one of finitely many values.*
+
 David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.19 · Revised research draft

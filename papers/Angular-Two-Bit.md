@@ -1,5 +1,7 @@
 # An exact two-bit trace with a one-time initialization in the planar three-body problem
 
+*Four rational launches with common masses and readouts run the complete fourteen-transition cycle forever.*
+
 David McFadzean · Axionic Agency Lab · 2026.12.20 · Revised research draft
 
 *Companion to the [WGUC-3P specification](https://axionic.org/papers/WGUC-3P-Specification.html) and the [escape period bound](https://axionic.org/papers/Escape-Period-Bound.html).*
