@@ -427,6 +427,15 @@ def generate_papers_index(papers_metadata):
 
     # Named paper series outside the Axionic Agency volumes, in reading order
     named_series = [
+        ('gravitational', 'Gravitational Computation', [
+            'GUC-Specification.html',
+            'Rational-Finite-Excursions.html',
+            'Gravitational-XOR.html',
+            'WGUC-3P-Specification.html',
+            'Angular-Two-Bit.html',
+            'Escape-Period-Bound.html',
+            'Parabolic-Escape-Extension.html',
+        ]),
         ('noetherian', 'The Noetherian Series', [
             'Noetherian-Stack-Reversal.html',
             'Noetherian-Block-Obstruction.html',
@@ -438,9 +447,8 @@ def generate_papers_index(papers_metadata):
     named_series_files = {f for _, _, files in named_series for f in files}
 
     # Reading order for Foundational Papers: charter documents, structural
-    # alignment, self-location, number theory, then the gravitational
-    # computation program (which leads into the Noetherian series below).
-    # Papers not listed here are appended alphabetically.
+    # alignment, self-location, number theory. Papers not listed here are
+    # appended alphabetically.
     foundational_order = [
         'Axionic-Constitution.html',
         'Axionic-Commitments.html',
@@ -452,13 +460,6 @@ def generate_papers_index(papers_metadata):
         'EEBR.html',
         'Vulcan-Constant.html',
         'Sikora-Champernowne.html',
-        'GUC-Specification.html',
-        'Rational-Finite-Excursions.html',
-        'Gravitational-XOR.html',
-        'WGUC-3P-Specification.html',
-        'Angular-Two-Bit.html',
-        'Escape-Period-Bound.html',
-        'Parabolic-Escape-Extension.html',
     ]
     foundational_rank = {f: i for i, f in enumerate(foundational_order)}
 
