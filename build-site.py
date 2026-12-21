@@ -437,6 +437,31 @@ def generate_papers_index(papers_metadata):
     ]
     named_series_files = {f for _, _, files in named_series for f in files}
 
+    # Reading order for Foundational Papers: charter documents, structural
+    # alignment, self-location, number theory, then the gravitational
+    # computation program (which leads into the Noetherian series below).
+    # Papers not listed here are appended alphabetically.
+    foundational_order = [
+        'Axionic-Constitution.html',
+        'Axionic-Commitments.html',
+        'Axionic-Glossary.html',
+        'Structural-Alignment.html',
+        'Structural-Alignment-II.html',
+        'MCSL.html',
+        'BMSL.html',
+        'EEBR.html',
+        'Vulcan-Constant.html',
+        'Sikora-Champernowne.html',
+        'GUC-Specification.html',
+        'Rational-Finite-Excursions.html',
+        'Gravitational-XOR.html',
+        'WGUC-3P-Specification.html',
+        'Angular-Two-Bit.html',
+        'Escape-Period-Bound.html',
+        'Parabolic-Escape-Extension.html',
+    ]
+    foundational_rank = {f: i for i, f in enumerate(foundational_order)}
+
     # Group papers by series
     series_papers = {s[0]: [] for s in series_config}
     named_papers = {}
@@ -458,6 +483,10 @@ def generate_papers_index(papers_metadata):
 
     # Build HTML - start with standalone/foundational papers
     papers_list_html = ""
+
+    standalone_papers.sort(
+        key=lambda p: (foundational_rank.get(p.get('filename', ''), len(foundational_order)),
+                       p.get('title', '')))
 
     # Add standalone papers first
     if standalone_papers:
