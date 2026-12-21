@@ -4,7 +4,7 @@ David McFadzean<br>
 *Axionic Agency Lab*<br>
 2026.12.19 · Revised research draft
 
-*Noetherian series, part 1 of 4: **Stack reversal** · [Block obstruction](https://axionic.org/papers/Noetherian-Block-Obstruction.html) · [Register drift](https://axionic.org/papers/Noetherian-Register-Drift.html) · [Quadratic cost](https://axionic.org/papers/Quadratic-Stack-Cost.html). Companion to the [GUC specification](https://axionic.org/papers/GUC-Specification.html).*
+*Noetherian series, part 1 of 5: **Stack reversal** · [Block obstruction](https://axionic.org/papers/Noetherian-Block-Obstruction.html) · [Register drift](https://axionic.org/papers/Noetherian-Register-Drift.html) · [Quadratic cost](https://axionic.org/papers/Quadratic-Stack-Cost.html) · [Absolute bound](https://axionic.org/papers/Noetherian-Absolute-Reversal.html). Companion to the [GUC specification](https://axionic.org/papers/GUC-Specification.html).*
 
 ## Abstract
 
