@@ -435,6 +435,11 @@ def generate_papers_index(papers_metadata):
             'Angular-Two-Bit.html',
             'Escape-Period-Bound.html',
             'Parabolic-Escape-Extension.html',
+            'Torque-Carry.html',
+            'Two-Raw-Returns.html',
+            'Gravitational-Write.html',
+            'Marker-Obstruction.html',
+            'WGUC-Programmability.html',
         ]),
         ('noetherian', 'The Noetherian Series', [
             'Noetherian-Stack-Reversal.html',

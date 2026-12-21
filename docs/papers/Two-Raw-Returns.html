@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Both carry decisions on consecutive raw gravitational returns - Axionic Agency Lab</title>
+    <link rel="icon" type="image/png" href="../images/axionic-logo.png">
+
+    <!-- MathJax for LaTeX rendering -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+
+    <!-- Site Styles (Dark Theme) -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="../" class="nav-brand">
+            <img src="../images/axionic-logo.png" alt="Axionic">
+            <span>Axionic Agency Lab</span>
+        </a>
+        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+        <ul class="nav-links">
+            <li><a href=".././">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../team.html">Team</a></li>
+<li><a href="../publications.html" class="active">Publications</a></li>
+<li><a href="../book/">Book</a></li>
+
+        </ul>
+    </nav>
+    <article class="paper-content">
+
+<h1
+id="both-carry-decisions-on-consecutive-raw-gravitational-returns">Both
+carry decisions on consecutive raw gravitational returns</h1>
+<p><em>Both high-bit branches are decided by a measured change of outer
+angular momentum at the second consecutive raw return.</em></p>
+<p>David McFadzean<br> <em>Axionic Agency Lab</em><br> 2026.12.21 ·
+Research draft</p>
+<p><em>Companion to <a
+href="https://axionic.org/papers/Torque-Carry.html">Torque-Carry</a> and
+the <a
+href="https://axionic.org/papers/WGUC-3P-Specification.html">WGUC-3P
+specification</a>.</em></p>
+<h2 id="claim">1. Claim</h2>
+<p>Start the two-bit WGUC exercise in Carry at position one with any of
+the four words. The following proposed construction gives the correct
+next <strong>two</strong> configurations at the first and second
+positive outer returns. There is no tape-dependent eligibility
+condition. Both head position and control are functions solely of the
+instantaneous outer Jacobi state. The initial outer state is identical
+for all four words. The binary alone supplies the updated tape.</p>
+<p>This changes the phase encoding in <a
+href="https://axionic.org/papers/Torque-Carry.html">Torque-Carry</a>.
+The earlier fourteen-transition trace used a high-bit test in its guard.
+Here the second movement is determined by a measured change in the outer
+angular momentum. The construction is limited to two transitions.
+Appending its output to the earlier trace is unjustified because the
+encodings differ.</p>
+<h2 id="launch">2. Launch</h2>
+<p>Use Sections 2–4 of <a
+href="https://axionic.org/papers/Torque-Carry.html">Torque-Carry</a>
+with exactly the same masses, binary radius, circular speed, outer
+radius, physical similarity and outer readout Z. Change the target
+period in binary cycles to M + 1/16. Keep the same rational speed
+rounding. The changed target is bounded distance from the baseline. The
+estimates used there do not require the particular fraction 1/64.</p>
+<p>Write the incoming low and high bits as L and H, respectively, in
+cell order. Write ψ for twice the binary polar angle. The ideal launch
+target is</p>
+<p><span class="math display">\[
+\psi_0=3\pi/8+\pi L+(2H-1)\pi/20 .
+\]</span></p>
+<p>Use the rational circle parametrization of Torque-Carry with t
+rounded to the nearest multiple of the inverse tenth power of n. Its
+target is tan(13π/160) for H = 0 and tan(17π/160) for H = 1. Rotate by a
+positive quarter turn if L = 1. The half-angle formula then gives the
+required ψ up to O(n⁻¹⁰). These two fixed tangent values can be isolated
+by the sign change of the real part of (1+it)⁸⁰ on [0.25,0.27] and
+[0.34,0.36] respectively. The targets are the only zeros on their
+intervals, with a positive-to-negative sign change. Bisection with
+rational comparisons gives polynomial bit cost.</p>
+<p>This avoids equal-mass exchange symmetry by changing the code.
+Changing H now rotates the binary through π/20 at fixed L, rather than
+exchanging the two labels. Nothing in the outer launch changes.</p>
+<h2 id="signal">3. Signal</h2>
+<p>Let θ be the outer polar angle. Use every ascending crossing of the
+positive horizontal outer ray, excluding the launch from subsequent
+crossings. For j = 1, 2 the same uniform estimates as in the companion
+give</p>
+<p><span class="math display">\[
+\psi_j=\psi_0+j\pi/4+o(1) \pmod {2\pi},
+\qquad Z_j=\cos\psi_0-\cos\psi_j+o(1).
+\]</span></p>
+<p>It is essential to retain the launch cosine in equation (1) of the
+companion. The simplification following its equation (2) used a
+different launch and no longer applies. The circular averaged potential
+is independent of launch orientation.</p>
+<p>Put σ = 2H−1. Elementary subtraction gives</p>
+<p><span class="math display">\[
+Z_1=(-1)^L 2\sin(\pi/8)\cos(\pi/20)+o(1),
+\]</span></p>
+<p><span class="math display">\[
+Z_2=(-1)^L\sqrt2\sin(5\pi/8+\sigma\pi/20)+o(1).
+\]</span></p>
+<p>Thus the leading first signal is independent of H. Its magnitude is
+approximately 0.756. The second magnitudes are approximately 1.375 and
+1.206 for high bits zero and one. In particular 1.29 strictly separates
+them. This is equality of limiting first signals only. The finite outer
+states can already differ at the first return.</p>
+<p>Use the fixed thresholds below. They apply at launch as well, where Z
+= 0.</p>
+<table>
+<thead>
+<tr>
+<th>Z</th>
+<th>State</th>
+<th>Head</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>below −1.29</td>
+<td>Return</td>
+<td>1</td>
+</tr>
+<tr>
+<td>(−1.29, −1)</td>
+<td>Carry</td>
+<td>3</td>
+</tr>
+<tr>
+<td>(−1, −0.4)</td>
+<td>Carry</td>
+<td>2</td>
+</tr>
+<tr>
+<td>(−0.4, 0.4)</td>
+<td>Carry</td>
+<td>1</td>
+</tr>
+<tr>
+<td>(0.4, 1)</td>
+<td>Return</td>
+<td>0</td>
+</tr>
+<tr>
+<td>above 1</td>
+<td>Carry</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tape-and-joint-verification">4. Tape and joint verification</h2>
+<p>For binary relative position (X,Y) use</p>
+<p><span class="math display">\[
+c=X^2-Y^2,\qquad s=2XY,\qquad
+L&#39;=\mathbf1\{c&lt;0\},
+\]</span></p>
+<p><span class="math display">\[
+H&#39;=\mathbf1\{\mathrm{Im}(c+is)^8&lt;0\}
+\ \mathsf{XOR}\
+\mathbf1\{5c&gt;3(X^2+Y^2),\ s&lt;0\}.
+\]</span></p>
+<p>XOR here denotes a Boolean combination defining a fixed semialgebraic
+partition. The first high-bit sign reads H throughout the three
+observations, since eight times the ideal angle advances by an integer
+multiple of 2π each step and starts at 3π plus 8πL plus or minus 2π/5.
+The second test is true precisely at j = 2 with L = 1. Indeed for L = 0
+the three angle ranges in degrees have centres 67.5, 112.5 and 157.5
+with offsets ±9. For L = 1 add 180. The positive cosine in the fourth
+quadrant is below 0.6 at the middle observation and above 0.6 at the
+last. The low-bit sign flips once and keeps the new value. All needed
+comparisons are strict in the limit. Round-off of launch parameters and
+the return errors therefore preserve them for sufficiently large n.</p>
+<table>
+<thead>
+<tr>
+<th>Launch</th>
+<th>First return</th>
+<th>Second return</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>Return 0, 10</td>
+<td>Carry 1, 10</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Carry 2, 00</td>
+<td>Return 1, 01</td>
+</tr>
+<tr>
+<td>01</td>
+<td>Return 0, 11</td>
+<td>Carry 1, 11</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Carry 2, 01</td>
+<td>Carry 3, 00</td>
+</tr>
+</tbody>
+</table>
+<p>The marker remains at cell zero and the scanned symbol follows from
+the head. Cell three is the implicit blank. In particular, the two odd
+inputs agree in control and head at the first return, and their second
+transitions go in opposite directions. A monopole replacement holds the
+angular momentum constant and forces the normalized signal to zero
+wherever defined, so this head cannot move in that ablation.</p>
+<h2 id="scope-and-numerical-audit">5. Scope and numerical audit</h2>
+<p>The inputs separately control two rotations of one binary phase. A
+common outer launch and consecutive raw observations exclude several
+initialization and scheduling artifacts. The binary phase also
+predetermines both writes in this model. Neither independent actuation
+of the high bit at the intermediate state nor feedback from the measured
+head to the binary has been established.</p>
+<p>There is a direct obstruction to extending this particular encoding
+by merely waiting. On input 00 the third required transition is Carry at
+head two with word 00. The leading third signal is positive, since the
+cosine at 58.5 degrees is positive while the cosine at 193.5 degrees is
+negative. No positive row selects Carry 2. The raw extension already
+fails at step three.</p>
+<p>Run check_two.py with Python, SciPy and a C++17 g++ compiler. The
+two.cpp solver uses the equations of the original package, step sizes
+0.8 and 0.6 in unscaled time, and no input-specific speed adjustments.
+It locates the ascending ray by a short fractional step and reads Z
+directly. The torque integral is a separate diagnostic on the same
+numerical orbit. The high-bit sector threshold was refined during
+development, so the data are exploratory.</p>
+<p>Both resolutions passed all eight required successors at n = 14 and
+16. At n = 12 the second transition on 10 failed at both resolutions.
+The logs include the smaller failures. These finite experiments are not
+enclosures. The asymptotic proof depends on the source estimates and
+claims no explicit onset.</p>
+<p>The solver, driver, branch table and logs are archived at <a
+href="https://axionic.org/papers/data/WGUC-Milestones-Data.zip">WGUC-Milestones-Data.zip</a>.</p>
+<p>Developed with ChatGPT. The identities, decoder decisions and
+step-three obstruction received AI proof review by Claude Fable,
+including an independent barycentric reintegration at n = 14 that
+reproduced all sixteen decisions. This is not formal verification or
+external peer review.</p>
+
+    </article>
+    <footer>
+        <p>&copy; Axionic Agency Lab</p>
+    </footer>
+</body>
+</html>
