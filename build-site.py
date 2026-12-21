@@ -327,6 +327,12 @@ def convert_markdown_to_html(markdown_content):
 
 _memeplex_dids = None
 
+def plain_subtitle(text):
+    """Flatten markdown in a subtitle line (links, bold) to plain text for index and search display."""
+    text = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text)
+    return text.replace('**', '')
+
+
 def get_memeplex_did(stem):
     """DID of the paper's Memeplex edition, from papers/memeplex-dids.json."""
     global _memeplex_dids
@@ -661,7 +667,7 @@ def process_papers():
 
         # Extract subtitle (italic text on its own line, like *Some subtitle*)
         subtitle_match = re.search(r'^\*(.+?)\*\s*$', content, re.MULTILINE)
-        subtitle = subtitle_match.group(1) if subtitle_match else ''
+        subtitle = plain_subtitle(subtitle_match.group(1)) if subtitle_match else ''
 
         papers_metadata.append({
             'title': title,
@@ -1499,7 +1505,7 @@ def main():
 
                 # Extract subtitle (italic text after title)
                 subtitle_match = re.search(r'^\*(.+?)\*\s*$', paper_content, re.MULTILINE)
-                subtitle = subtitle_match.group(1) if subtitle_match else ''
+                subtitle = plain_subtitle(subtitle_match.group(1)) if subtitle_match else ''
 
                 # Extract date (format: YYYY.MM.DD)
                 date_match = re.search(r'^(\d{4}\.\d{2}\.\d{2})\s*$', paper_content, re.MULTILINE)
