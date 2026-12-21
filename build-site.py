@@ -325,6 +325,16 @@ def convert_markdown_to_html(markdown_content):
         html = markdown_content.replace('\n\n', '</p>\n<p>')
         return f"<div>{html}</div>"
 
+_memeplex_dids = None
+
+def get_memeplex_did(stem):
+    """DID of the paper's Memeplex edition, from papers/memeplex-dids.json."""
+    global _memeplex_dids
+    if _memeplex_dids is None:
+        did_path = Path('papers/memeplex-dids.json')
+        _memeplex_dids = json.loads(did_path.read_text(encoding='utf-8')) if did_path.exists() else {}
+    return _memeplex_dids.get(stem)
+
 def process_paper_file(src_path, dest_path):
     """Convert a markdown paper to HTML with proper styling (dark theme)"""
     with open(src_path, 'r', encoding='utf-8') as f:
@@ -344,6 +354,12 @@ def process_paper_file(src_path, dest_path):
 
     # Fix internal markdown links to point to .html files
     content_html = re.sub(r'href="([^"]+)\.md"', r'href="\1.html"', content_html)
+
+    # Append the Memeplex DID of this paper's published edition, if any
+    did = get_memeplex_did(src_path.stem)
+    if did:
+        content_html += (f'\n<p class="memeplex-did">Memeplex: '
+                         f'<code>{escape(did)}</code></p>\n')
 
     # Generate navigation
     nav_html = generate_navigation('publications.html', '../')
