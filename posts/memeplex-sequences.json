@@ -1,13 +1,13 @@
 {
   "parent": {
-    "did": null,
+    "did": "did:cid:bagaaieraeexausrtrbyaixrcy3vhvgmcqu6qbb6wx7w6mtkvdbg4r6e64ioq",
     "title": "Axio Blog Sequences",
     "summary": "The reading sequences of the Axio blog, each one a collection of posts in reading order."
   },
   "sequences": [
     {
       "post": "182120522.the-axionic-alignment-sequence",
-      "did": null,
+      "did": "did:cid:bagaaierarahzyetxvcn6or724uolfqcq4zjwwqpalrlckdrs63ai3vp37e5q",
       "title": "The Axionic Agency Sequence",
       "subtitle": "From Coherence to Coexistence",
       "summary": "The Axionic Agency Sequence develops a constitutive theory of agency under conditions of reflection, self-modeling, and self-modification. It does not begin with alignment, safety, or value preservation. It begins with a prior question: under what architectural and semantic conditions does a system meaningfully count as an agent at all once it becomes capable of inspecting, revising, and extending itself?\n\nSequence index: https://axionic.org/posts/182120522.the-axionic-alignment-sequence.html",
@@ -301,7 +301,7 @@
     },
     {
       "post": "180457610.the-axiocracy-sequence",
-      "did": null,
+      "did": "did:cid:bagaaieragvz3tqn2ppn24ps6g4yr65yq3omkpsqrz7xuetmu5a6o77rlj2ja",
       "title": "The Axiocracy Sequence",
       "subtitle": "From Coercion to Coordination",
       "summary": "Axiocracy is the political expression of Axio: a framework in which coherent agency, rather than authority or collective sentiment, becomes the organizing principle of governance. It integrates Axio’s formal definitions of coercion, rights, harm, consent, and economic incentives into a unified architecture. This sequence shows how coercive political structures collapse, how voluntary systems scale, and how civilizations evolve under agency-first dynamics.\n\nSequence index: https://axionic.org/posts/180457610.the-axiocracy-sequence.html",
@@ -508,7 +508,7 @@
     },
     {
       "post": "180411867.the-value-sequence",
-      "did": null,
+      "did": "did:cid:bagaaiera5o5vlpquywgjhr3jnv3ywvpmzk575hb64molcsvcsz5lbzazhgfq",
       "title": "The Value Sequence",
       "subtitle": "From Agency to Ethics",
       "summary": "Value is the most misunderstood concept in philosophy. Traditions either try to anchor it in metaphysics (”objective value”) or dissolve it into relativism (”anything goes”). Both positions fail for the same structural reason: they attempt to locate value outside the agent. Axio rejects that mistake.\n\nSequence index: https://axionic.org/posts/180411867.the-value-sequence.html",
@@ -696,7 +696,7 @@
     },
     {
       "post": "180629112.the-ai-sequence",
-      "did": null,
+      "did": "did:cid:bagaaieraoik6xbuo7liw7562teu4v46rnoydwoypknv25opdgtu46fhsfeeq",
       "title": "The AI Sequence",
       "subtitle": "From Prediction to Agency",
       "summary": "We now live alongside artificial minds—systems capable of modeling language and reasoning patterns with unprecedented fluency. Yet these minds remain pre-agentic: they lack the internal architecture required for understanding, decision, and persistence. This sequence analyzes that distinction. It traces the progression from predictive models, to cognitive structure, to the conditions under which real agency emerges. In doing so, it clarifies both the strengths of current systems and the structural gaps they have not yet crossed.\n\nSequence index: https://axionic.org/posts/180629112.the-ai-sequence.html",
@@ -805,7 +805,7 @@
     },
     {
       "post": "179387335.the-quantum-sequence",
-      "did": null,
+      "did": "did:cid:bagaaieragbmkyz472qqamqucn3xk7bnry3fmezhqey3wuvck6gasfdsqy6eq",
       "title": "The Quantum Sequence",
       "subtitle": "From Amplitudes to Agency",
       "summary": "This sequence develops the Axio framework for understanding reality as a structured ensemble of branching quantum timelines. It introduces the formal machinery—Measure, Vantage, Branchcones, Pattern Identifiers—and uses them to clarify causation, probability, identity, agency, ethics, and free will inside a deterministic multiverse. Each post refines a different facet of the Quantum Branching Universe (QBU), showing how branching replaces mystery with structure, how probability becomes a relation between measure and credence, and how agency becomes the art of steering amplitude. Together, these pieces form a coherent ontology of choice and perspective in an endlessly splitting universe.\n\nSequence index: https://axionic.org/posts/179387335.the-quantum-sequence.html",
@@ -895,7 +895,7 @@
     },
     {
       "post": "178432176.the-chaos-sequence",
-      "did": null,
+      "did": "did:cid:bagaaierawblyzdmlxifuxv6p2xwgr7vnfvqh34dmj3kez227x75ffdrqqllq",
       "title": "The Chaos Sequence",
       "subtitle": "From infinite randomness to coherent agency",
       "summary": "The Chaos Sequence forms one of Axio’s foundational arcs. It begins from the measure-theoretic fact that almost all real numbers are random, and builds toward a metaphysical system where coherence, causation, and consciousness are emergent filters over a substrate of infinite randomness. Through this sequence, this framework unfolds from physics to philosophy of mind, tracing how order, time, and identity arise from an unstructured informational reservoir—the Chaos Reservoir.\n\nSequence index: https://axionic.org/posts/178432176.the-chaos-sequence.html",
@@ -981,7 +981,7 @@
     },
     {
       "post": "178650287.the-conditionalism-sequence",
-      "did": null,
+      "did": "did:cid:bagaaierap4yuie5lt5xlng3pq3q5hiqmdin72uco2pf6wxxkghnws7f5ccsa",
       "title": "The Conditionalism Sequence",
       "subtitle": "From coherence to truth.",
       "summary": "This sequence captures the emergence of Conditionalism as Axio’s theory of knowledge—a disciplined epistemology in which meaning arises only through interpretation. It traces how truth matured from moral coherence to formal logic, from belief to reflexive understanding. Together these essays define the conditions under which truth can exist at all.\n\nSequence index: https://axionic.org/posts/178650287.the-conditionalism-sequence.html",
@@ -1067,7 +1067,7 @@
     },
     {
       "post": "178561764.the-dialectic-catalyst-sequence",
-      "did": null,
+      "did": "did:cid:bagaaiera57knybbsqoo4xtwthtormsee3oouvyyzfmyvpmprjvzvkhzyigoa",
       "title": "The Dialectic Catalyst Sequence",
       "subtitle": "From conversation to coherence",
       "summary": "This sequence captures the emergence of Axio’s distinctive partnership between human and AI—a disciplined dialogue in which reasoning becomes co‑constructed. It traces how interaction matured from projection to collaboration: the human providing direction, intention, and interpretation; the AI supplying recall, precision, and coherence. Together they form a composite intellect whose strength lies in complementarity rather than imitation.\n\nSequence index: https://axionic.org/posts/178561764.the-dialectic-catalyst-sequence.html",
@@ -1129,7 +1129,7 @@
     },
     {
       "post": "178436667.the-physics-of-agency-sequence",
-      "did": null,
+      "did": "did:cid:bagaaieratovafvvtzbnkamseyeqwcnwurcxo6owxcovsy24vp4fgtleerwqa",
       "title": "The Physics of Agency Sequence",
       "subtitle": "From energy and entropy to choice and meaning",
       "summary": "This sequence develops the formal architecture of agency as a physical process. It begins with energy, entropy, and information—the universal primitives—and shows how intention, autonomy, and meaning emerge from their interaction. Across ten installments, Axio builds a thermodynamic and informational foundation for genuine agency, tracing how coherence, feedback, and branching dynamics produce the capacity for choice.\n\nSequence index: https://axionic.org/posts/178436667.the-physics-of-agency-sequence.html",
@@ -1179,7 +1179,7 @@
     },
     {
       "post": "178434650.the-defending-bayes-sequence",
-      "did": null,
+      "did": "did:cid:bagaaierasqg3eg2b5metuir3rzoqhaptk3s5ae2ufnnv2pzc6f6eq7jafjfa",
       "title": "The Defending Bayes Sequence",
       "subtitle": "From probability to philosophy of mind.",
       "summary": "This sequence anchors Axio’s epistemology: a defense of Bayesian reasoning not as mere statistical machinery but as the logic of belief in a branching universe. It extends from physics to philosophy of mind, demonstrating how rational agents maintain coherence across uncertainty, timelines, and quantum branches.\n\nSequence index: https://axionic.org/posts/178434650.the-defending-bayes-sequence.html",
@@ -1225,7 +1225,7 @@
     },
     {
       "post": "179373939.the-cybernetics-sequence",
-      "did": null,
+      "did": "did:cid:bagaaieraleykso23ndhhsljvgdizulwe3ujkncwo5t7522ontxcuukkq3cfa",
       "title": "The Cybernetics Sequence",
       "subtitle": "From Control to Consciousness",
       "summary": "Cybernetics provides a precise vocabulary for understanding how agents act coherently within their environments. At its core lies a simple but far-reaching principle: every form of effective regulation requires a model. Models allow systems to discriminate states, anticipate consequences, and adjust behavior in ways that preserve goals.\n\nSequence index: https://axionic.org/posts/179373939.the-cybernetics-sequence.html",
@@ -1259,7 +1259,7 @@
     },
     {
       "post": "180340867.the-metagame-sequence",
-      "did": null,
+      "did": "did:cid:bagaaiera7xbd2poomltykzggn6ynis2nzi3kzz6hggaozuphff32lk63yjaa",
       "title": "The Metagame Sequence",
       "subtitle": "From Finite Games to Infinite Metagames",
       "summary": "The Metagame Sequence reveals the structural hierarchy beneath all games, systems, incentives, and choices. It begins with the simple observation that every action takes place within a larger game, and ends at the quantum substrate where patterns compete for amplitude-weighted continuity across branching reality. This sequence is the backbone of Axio’s framework for understanding strategy, agency, and coherence at every scale.\n\nSequence index: https://axionic.org/posts/180340867.the-metagame-sequence.html",
