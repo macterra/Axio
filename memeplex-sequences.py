@@ -4,10 +4,12 @@ Build and publish the Memeplex collections for the blog sequences
 
 Each sequence index post (posts/<id>.the-*-sequence.html) becomes one Memeplex
 collection listing its member posts in order, and a parent collection lists the
-sequences.
+sequences. posts/sequence-additions.json adds newer posts to those sequences and
+defines sequences that have no index post.
 
 Files:
     posts/memeplex-dids.json        DID of each post's Memeplex edition (input)
+    posts/sequence-additions.json   members beyond those in the index posts (input)
     posts/memeplex-sequences.json   the collections, with the DID of each one
                                     already published (output)
 
@@ -38,6 +40,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 DIDS_PATH = Path('posts/memeplex-dids.json')
+ADDITIONS_PATH = Path('posts/sequence-additions.json')
 MANIFEST_PATH = Path('posts/memeplex-sequences.json')
 
 GATEKEEPER = os.environ.get('ARCHON_GATEKEEPER', 'http://127.0.0.1:4224/api/v1')
@@ -50,7 +53,8 @@ PARENT_TITLE = 'Axio Blog Sequences'
 PARENT_SUMMARY = ('The reading sequences of the Axio blog, each one a collection '
                   'of posts in reading order.')
 
-# The order of The Axio Index (posts/180343052.the-axio-index.html).
+# The order of The Axio Index (posts/180343052.the-axio-index.html), with the
+# sequences that have no index post placed beside related ones.
 SEQUENCES = [
     'the-chaos-sequence',
     'the-quantum-sequence',
@@ -58,12 +62,16 @@ SEQUENCES = [
     'the-cybernetics-sequence',
     'the-conditionalism-sequence',
     'the-defending-bayes-sequence',
+    'the-rationality-sequence',
     'the-dialectic-catalyst-sequence',
     'the-metagame-sequence',
     'the-value-sequence',
     'the-axiocracy-sequence',
+    'the-consciousness-sequence',
     'the-ai-sequence',
+    'the-ai-and-work-sequence',
     'the-axionic-alignment-sequence',
+    'the-ai-compatibility-sequence',
 ]
 
 # Links in the index posts whose slug never existed on the blog and whose text
@@ -185,8 +193,39 @@ def build_sequence(slug, posts, by_title, dids):
     }
 
 
+def add_members(entries, parts, posts, dids):
+    """Append each part's posts to the section with its title, or to the sequence
+    itself if it has none. A post already in the sequence moves to the new place."""
+    for part in parts:
+        section = entries
+        if 'part' in part:
+            section = next((e['entries'] for e in entries if 'entries' in e and e['title'] == part['part']), None)
+            if section is None:
+                section = []
+                entries.append({'title': part['part'], 'entries': section})
+        for slug in part['posts']:
+            if slug not in posts:
+                sys.exit(f'{ADDITIONS_PATH}: no such post: {slug}')
+            did = dids[posts[slug]['id']]
+            for members in [entries] + [e['entries'] for e in entries if 'entries' in e]:
+                members[:] = [e for e in members if e.get('did') != did]
+            section.append({'did': did, 'title': posts[slug]['title']})
+
+
+def build_added_sequence(added):
+    return {
+        'post': None,
+        'did': None,
+        'title': added['title'],
+        'summary': added['summary'],
+        'entries': [],
+        'omitted': [],
+    }
+
+
 def build_manifest():
     posts = load_posts()
+    additions = json.loads(ADDITIONS_PATH.read_text(encoding='utf-8'))
     by_title = {title_key(p['title']): slug for slug, p in posts.items()}
     dids = json.loads(DIDS_PATH.read_text(encoding='utf-8'))
 
@@ -194,16 +233,27 @@ def build_manifest():
     if unlisted:
         sys.exit(f'sequence posts missing from SEQUENCES: {unlisted}')
 
+    unknown = sorted(s for s in additions if s not in SEQUENCES)
+    if unknown:
+        sys.exit(f'{ADDITIONS_PATH}: sequences missing from SEQUENCES: {unknown}')
+
+    sequences = []
+    for slug in SEQUENCES:
+        added = additions.get(slug, {'parts': []})
+        seq = build_sequence(slug, posts, by_title, dids) if slug in posts else build_added_sequence(added)
+        add_members(seq['entries'], added['parts'], posts, dids)
+        sequences.append(seq)
+
     manifest = {
         'parent': {'did': None, 'title': PARENT_TITLE, 'summary': PARENT_SUMMARY},
-        'sequences': [build_sequence(s, posts, by_title, dids) for s in SEQUENCES],
+        'sequences': sequences,
     }
     if MANIFEST_PATH.exists():
         old = load_manifest()
-        published = {s['post']: s['did'] for s in old['sequences']}
+        published = {s['title']: s['did'] for s in old['sequences']}
         manifest['parent']['did'] = old['parent']['did']
         for seq in manifest['sequences']:
-            seq['did'] = published.get(seq['post'])
+            seq['did'] = published.get(seq['title'])
     return manifest
 
 

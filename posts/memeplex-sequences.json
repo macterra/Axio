@@ -87,6 +87,26 @@
         {
           "did": "did:cid:bagaaieraa3hon4rldzfsba4xc4n3ti6zryk2ds5la4r4bmspjosox2776nwa",
           "title": "Chaos and the Ruliad"
+        },
+        {
+          "did": "did:cid:bagaaiera3jjwzpbkbptfed3owoiothbutikewtaunszmjafwu6zdqmxmwzaq",
+          "title": "The Shape of Coherence"
+        },
+        {
+          "did": "did:cid:bagaaieran34nsicdtuwa7boexljjr2qz2cmdmnaweeprcrnzq5ktefpsub4a",
+          "title": "The Universe in a Bitstring"
+        },
+        {
+          "did": "did:cid:bagaaieraj23co5edtsrnfu75zagscdigd4rt4vqugj73exfwwbcoqqbomfeq",
+          "title": "Why There Is Something Rather than Nothing"
+        },
+        {
+          "did": "did:cid:bagaaieralmwniu36uvgyp34iwv6vk66atykubkku634iaamzallvxwq22sia",
+          "title": "Reality Without Selection"
+        },
+        {
+          "did": "did:cid:bagaaierahgshnqxzyrwgxpybl2ot67cannq2cto7g6pqmd62ksnmchee6jlq",
+          "title": "Mathematics Has No Upstairs"
         }
       ],
       "omitted": []
@@ -177,6 +197,34 @@
         {
           "did": "did:cid:bagaaieransc4u66cuckbpquwsez6ev7fur27enpedlin2k6vnh4bxizfnz5q",
           "title": "Quantum Realism Is Inevitable"
+        },
+        {
+          "did": "did:cid:bagaaiera23apu4khzoaryd32t6zhvf4etx4zp37ndvbrw4yzoahig6hwvojq",
+          "title": "You’re Not a Random Branch"
+        },
+        {
+          "did": "did:cid:bagaaieractc4sjsrrrctzwchkd5yknzetoxskmydqxmltnykj7o44rp4emkq",
+          "title": "The Observer Joins the Branch"
+        },
+        {
+          "did": "did:cid:bagaaieradlxtqgf4tfzcrepqfvj2huvp3lqbqxzhcpe42ggaoblcqreedfyq",
+          "title": "The Lazy-Rendering Myth"
+        },
+        {
+          "did": "did:cid:bagaaierat74ftkef4xpgauqkoymjnnik3pixhii6a5oimafullfdzewzmkga",
+          "title": "The Probability of an Alternate History"
+        },
+        {
+          "did": "did:cid:bagaaiera6iojczj3tgvnuspsfphbkfvb57jvlz767mfxcwtgitkmplibec7a",
+          "title": "Causality Without Intervention"
+        },
+        {
+          "did": "did:cid:bagaaierau3icm2dpcqnsmmq2j6ij2axxvhpslf4iqxjq6fhfyziifbfmeosa",
+          "title": "Where Choice Branches"
+        },
+        {
+          "did": "did:cid:bagaaierab43m5ghirctgb55yddhpevsijwy5holja3yipxi36kwuz5dl6fha",
+          "title": "The Identity Horizon"
         }
       ],
       "omitted": []
@@ -261,6 +309,14 @@
         {
           "did": "did:cid:bagaaieram4qn6xnsaghcx2vmgzdfv2z7nuvivtp6czgoqd2khhzbe3ebcbqa",
           "title": "Principia Cybernetica"
+        },
+        {
+          "did": "did:cid:bagaaieradx3vh722b3lnrcqda4tqljvb5ge4aweckhitqsfunpqhl27llxea",
+          "title": "Where Properties Live"
+        },
+        {
+          "did": "did:cid:bagaaieraa56rvxgsc5zat76eqthi4ogvwdzafae7v375mrut5qijqd7427sq",
+          "title": "A Ghost Without a Will"
         }
       ],
       "omitted": []
@@ -347,6 +403,26 @@
         {
           "did": "did:cid:bagaaierascsirdo3js6xbqd5pspyla4hw7uquxxmu2gi3fsfisfessjwfzmq",
           "title": "Understanding Requires Models"
+        },
+        {
+          "did": "did:cid:bagaaieravpf4y656csx2afqdyxbhrqy647fkngwpddo6j7bo3gby3rvuky7q",
+          "title": "What Is Philosophy?"
+        },
+        {
+          "did": "did:cid:bagaaieragrej5bau5lq4ldjsmkmfjmx4zkwa6rgdu3o2euhfvbxeibwl5rgq",
+          "title": "Constraint, Formalism, and Empiricism"
+        },
+        {
+          "did": "did:cid:bagaaieraopt6j27mrnapm42qtqhcl6wwxnljrwwzk35sowmcjgyzbrehfbrq",
+          "title": "Only Conditional Values Can Be True"
+        },
+        {
+          "did": "did:cid:bagaaieraeg3d6yc6yhnzzs3clyyptt6y3hagocdaznshmwv7jyft4cayk4da",
+          "title": "Every Assertion Hides an If"
+        },
+        {
+          "did": "did:cid:bagaaierajp57ryy4wj3qlmjtbueq6lsm3a7g4pppvv7wpwmc7yfo2d3eweqa",
+          "title": "Metaphysics Is Concept Engineering"
         }
       ],
       "omitted": []
@@ -393,6 +469,141 @@
         {
           "did": "did:cid:bagaaierantcrt4fj4xfcs5mx5v6n36ohm2ngpo4want7stizif2exmt22rla",
           "title": "Defending Bayes, Part 9 (Interlude)"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": null,
+      "did": "did:cid:bagaaiera2rvys4a7emgih6hodcmhki5tmivrnnopzkjl6r6odlm3oftgt5aq",
+      "title": "The Rationality Sequence",
+      "summary": "What it means to reason well: probability, choice, criticism and the limits of explanation.",
+      "entries": [
+        {
+          "title": "Part 0 — Orientation",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieramwks3epjw56v5xieycyhvq3io6srd523l3m4ozsyg5aj4qpdmokq",
+              "title": "The Beginning of Wisdom"
+            }
+          ]
+        },
+        {
+          "title": "Part I — Probability and Its Limits",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraqoyb7vapogi5wjq665vztrknjoph2w5vd6gpf7ugop3x6h3mrtiq",
+              "title": "Probability After Probabilism"
+            },
+            {
+              "did": "did:cid:bagaaierax5zwnt66zodqlk4cl4kobhdg5z2cytqqlitsxihojwhl52lae24a",
+              "title": "Fallibilist Bayesianism"
+            },
+            {
+              "did": "did:cid:bagaaierajvavhuxz7jilc22pmfidd3wqlie5vyvjo35e7xi7ptvris5uf5na",
+              "title": "The Probability Tribes"
+            },
+            {
+              "did": "did:cid:bagaaierazpiaeouac7wibjjy7nwpy3djzf4smflyhkxihj6pdpgidindtgva",
+              "title": "The Bias Before Bayes"
+            },
+            {
+              "did": "did:cid:bagaaierakmvaop3gwqfgtwdyaxkpagn7m5dax3cla4gyy2fp3ui4qbpzwuuq",
+              "title": "The Bayesian Trapdoor"
+            },
+            {
+              "did": "did:cid:bagaaierageluu5eti3foadhohuhthyvcsrwuz76f3lt4qkgypugo4uq2m55q",
+              "title": "The Number Is a Model"
+            },
+            {
+              "did": "did:cid:bagaaiera3stiah63e3b7zl4ba7twyujgvaz4uxypbsjtgrh4dmiguyfzrm3a",
+              "title": "Epistemology as Self-Location"
+            }
+          ]
+        },
+        {
+          "title": "Part II — Choice and Self-Location",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieransjoefpocve45rpikek5zwmkbgwwujjuaooox3rwxg7mcd2xjrkq",
+              "title": "The Unit of Rational Choice"
+            },
+            {
+              "did": "did:cid:bagaaieraegpgx3muao6qnk5exomjrvb6775ljtt2kkjgg5dumuk5ecpvgi7q",
+              "title": "The Devil Is in the Assumptions"
+            },
+            {
+              "did": "did:cid:bagaaieraudtnxgd5j2lx2ksrswnwvgx4g2fbkicuec4saqaz6cpylc3qgp6a",
+              "title": "You’re Not a Random Sample"
+            },
+            {
+              "did": "did:cid:bagaaiera23apu4khzoaryd32t6zhvf4etx4zp37ndvbrw4yzoahig6hwvojq",
+              "title": "You’re Not a Random Branch"
+            },
+            {
+              "did": "did:cid:bagaaierayg2yvj73buhrmhs2amaz2caaics3i7yb3ldnztamx76s6tpnb7la",
+              "title": "You’re Not a Random Copy"
+            }
+          ]
+        },
+        {
+          "title": "Part III — What Rationality Is",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraukisadbtci7jjbnohmoa654rdpvmzro3soxteprl24o2ffzcmyia",
+              "title": "Faith Is a Frozen Update Rule"
+            },
+            {
+              "did": "did:cid:bagaaieraawj2cglrvroqfqjb3o3xnwnavux6qfm4byfku2225u7x3sngkkiq",
+              "title": "Meta-Rationality Is Just Rationality All the Way Up"
+            },
+            {
+              "did": "did:cid:bagaaieradddj42hfwp2ol3ee7vlukkyvp4dencekyywgzr75dn46uyjdk4ra",
+              "title": "Evolutionary Rationality"
+            },
+            {
+              "did": "did:cid:bagaaierax4mvxmchri2azsllm2plvzcxcdjzmq7cnmct7u2g57dxdqakn5kq",
+              "title": "The Rationality Tribes"
+            },
+            {
+              "did": "did:cid:bagaaiera7isftfeyhzknabx7icz72teft7alkj4otiza3itmmgqinnzlplfq",
+              "title": "The Randomness Beneath Thought"
+            }
+          ]
+        },
+        {
+          "title": "Part IV — How Reasoning Fails",
+          "entries": [
+            {
+              "did": "did:cid:bagaaiera4mwo3v3z3whifz2irdhhrcqaap6fxw36l2e7kwh5ft54ai3eml3a",
+              "title": "Einstein Didn’t Say It, and It Isn’t True"
+            },
+            {
+              "did": "did:cid:bagaaierajqiiurqs5ok5jx5qai3yukz6zah2rhtnxqs3zuodicvm7a7nynka",
+              "title": "The Reductio Problem"
+            },
+            {
+              "did": "did:cid:bagaaiera3olwng7mq2c7tavmeul52upu5rtlr7bnakl6q6dxkvbdf7nq2jgq",
+              "title": "The Worst Memes Are Seductive"
+            },
+            {
+              "did": "did:cid:bagaaiera342mqziztjbzfzindne7wmj4vy57wvstvyplwisbh2akwhdcyzgq",
+              "title": "When Consensus Stops Being Evidence"
+            }
+          ]
+        },
+        {
+          "title": "Part V — The Reach of Explanation",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierapwudq6gdf2fwsmtw5rckrser6eyh4kxsowlli37m2ei2oxhz23pa",
+              "title": "No One Has Shown We Are Universal Explainers"
+            },
+            {
+              "did": "did:cid:bagaaierahb7euoblnap5uxq2czqb2mv7liwna2wf24dmm2bxr65fagvybo4a",
+              "title": "Explicable, but Not to Us"
+            }
+          ]
         }
       ],
       "omitted": []
@@ -455,6 +666,14 @@
         {
           "did": "did:cid:bagaaierauccrvldb4lnqics2g3lv2wjyfmsxhrujnq7o44gir5g5xvocg3ca",
           "title": "The Gemini Protocol"
+        },
+        {
+          "did": "did:cid:bagaaierafaihictpt4lm4siqoks3uedneuyv6nv64ctk7nkjrly2zrleykxa",
+          "title": "The AI Fork Is About Agency"
+        },
+        {
+          "did": "did:cid:bagaaieradib6bfsn2fald4a44zkddmo4nczgmibr25gwpu7u2jwuk7u4bnba",
+          "title": "The Provenance Fallacy"
         }
       ],
       "omitted": []
@@ -531,6 +750,18 @@
             {
               "did": "did:cid:bagaaieraebmoyeenw5d6ixexsmexwh73kjjor6orin4gkheynepscpke4etq",
               "title": "The Coherence Criterion"
+            },
+            {
+              "did": "did:cid:bagaaierap3snxhx2gpog5zsk3nm6qb2pvvynwwzuzpyserdbw5bx6urzjqca",
+              "title": "Flourishing and Obligation"
+            },
+            {
+              "did": "did:cid:bagaaieraw2dt6mqvvrg5c7ph3go5b3qpdwy3opajrlmlakajahesudxmoloq",
+              "title": "The Epstein Fallacy"
+            },
+            {
+              "did": "did:cid:bagaaiera3i7h4wruafdbfwgfft3a3cqxyeeodj4geojpfvrxhseriedyd6ia",
+              "title": "Which Way Is Up"
             }
           ]
         },
@@ -564,6 +795,14 @@
             {
               "did": "did:cid:bagaaierag2epcmxth7fdpremkaqgvvhu6pfvlcg2v57n525whe47ta32oqaq",
               "title": "The Free Rider Fallacy"
+            },
+            {
+              "did": "did:cid:bagaaieraaaobywkaybdpai7bx75teq4ow3fpcuddx6ffh3mdbwvnbdhiejxa",
+              "title": "The Discipline of Value"
+            },
+            {
+              "did": "did:cid:bagaaieracuvsw7lxlgf56wc4jte24dbzsxvxrj4eipmh4yzmi7ucncz66ksa",
+              "title": "The Coat and the Ticket"
             }
           ]
         },
@@ -605,6 +844,22 @@
             {
               "did": "did:cid:bagaaierarylrn54i3aaxi5ntcwy2ymkurz4v4r3dkfigevkf3td4otboeosq",
               "title": "Against Moral Extortion"
+            },
+            {
+              "did": "did:cid:bagaaieraq6s6hudsksepd5xoknuargg7enua7m5b7tyrallbjjve2urgpfia",
+              "title": "Against Utilitarianism"
+            },
+            {
+              "did": "did:cid:bagaaieraidbkauurqwisky6z4ixaq2o47iajdvp72emoeryrl3bdga5kgzha",
+              "title": "Death Does Not Command Service"
+            },
+            {
+              "did": "did:cid:bagaaiera4eh4bckgg6jji55az6li7okppinqoxbnkmsd4xnhg6nuqm43tgzq",
+              "title": "Sapient Agency Realism"
+            },
+            {
+              "did": "did:cid:bagaaieradxzs4hn6i4yqgwrv7uusequ2zb2quyatx5tlxmklbhx6mkr46d4a",
+              "title": "What Makes a Morality?"
             }
           ]
         },
@@ -638,6 +893,10 @@
             {
               "did": "did:cid:bagaaierayb6pk27dljobagsx32uiixoda5x57oeahpuqotr3bjhebqcayz5a",
               "title": "What Counts as Evil"
+            },
+            {
+              "did": "did:cid:bagaaieraxn2a34k4dmqvuxapfemd6ee3j2cktjohrpfqv53u2it5rduzdyha",
+              "title": "The Aesthetics of Agency"
             }
           ]
         },
@@ -673,8 +932,53 @@
               "title": "The Myth of Wealth Hoarding"
             },
             {
+              "did": "did:cid:bagaaierazft3ykgwecds3fjli4mb2ooh4tfyjn22pb2ad5cito72obod34rq",
+              "title": "Against Button Morality"
+            },
+            {
+              "did": "did:cid:bagaaierau3cyivjs4gbdrnl27dugd4yzvm46asb2niuslgnc4zomw2l34h4q",
+              "title": "Insect Ethics"
+            },
+            {
+              "did": "did:cid:bagaaiera6qmhpsve5irptdzsli2bdfl4ud6ewfgdhnmk2kx4qsj3ut6n3tya",
+              "title": "The Case for Continuing Life"
+            },
+            {
+              "did": "did:cid:bagaaieradgpbo3arbsfsk52znvqrl2micm756ubwslw44ltuh3zpfirzimpa",
+              "title": "The Dignity of Transcendence"
+            }
+          ]
+        },
+        {
+          "title": "Part VI — Viability Ethics",
+          "entries": [
+            {
               "did": "did:cid:bagaaiera2mijqqnbye6qgdbjnhvzeijtx764jg6uaiu5slurjhsb3pvw2wka",
               "title": "The Ethics of Viability"
+            },
+            {
+              "did": "did:cid:bagaaieraxny5r5jmvgsnhq2qtuff3i5syuqgsjdz6wcr7y4q2w6n5wr7iwca",
+              "title": "Viability Ethics Under Fire"
+            },
+            {
+              "did": "did:cid:bagaaierafogrjngvs7ehl4rf54mffvigvjo26k67d65nzr7y6hgrwovh4g6q",
+              "title": "Risk Is Harm"
+            },
+            {
+              "did": "did:cid:bagaaierazu6jif77ytkgf6wlv5jufejaf2j7mctttjvterf7adriu53psjdq",
+              "title": "The Physics of Harm"
+            },
+            {
+              "did": "did:cid:bagaaiera7zjzduruejvsotj4ntldu6mbgyje77knp342276okagzkscbzl7a",
+              "title": "The Coexistence Protocol"
+            },
+            {
+              "did": "did:cid:bagaaieraomsvntkemddhwbfte4psx5rpjx62ubharltbiyusdid35yo33ina",
+              "title": "Innocence Is Not Armor"
+            },
+            {
+              "did": "did:cid:bagaaieraogxki2q23q6o6ykvwlyhtau3t7qm3fcici724q3kvwr3cevhvuaa",
+              "title": "Against Pacifism"
             }
           ]
         }
@@ -730,6 +1034,18 @@
             {
               "did": "did:cid:bagaaiera6hv3vd34am5dmrqnwnhtt5oy3nfnxeaw6siuehz2ix2rdbrycmqa",
               "title": "Invisible Chains"
+            },
+            {
+              "did": "did:cid:bagaaieratpkjfx2tieqyagutd5tt6smphaznfbjeljqqumfi66iesrss3qgq",
+              "title": "The National Interest Fallacy"
+            },
+            {
+              "did": "did:cid:bagaaierarzvjhsjxv5othqs4dolcjtfxh3eds3jt7nb773ljozlq6tf7cbsq",
+              "title": "The Price of Agency"
+            },
+            {
+              "did": "did:cid:bagaaiera4bfogludatqfkkfgeoceglrcch4qkyddiowbqedwyqsrtcrbubwa",
+              "title": "The Grey Zone of Coercion"
             }
           ]
         },
@@ -783,6 +1099,22 @@
             {
               "did": "did:cid:bagaaieravzoajryhifwu4rycdtddwxkmm2orrn6k635k6urgnvfx2s7z3tcq",
               "title": "The Presumption of Innocence"
+            },
+            {
+              "did": "did:cid:bagaaieraitgqs7vfxzsn6iescwajtmewbwj5y56tddaj5kepssfmwxq2ykza",
+              "title": "The Thought Police"
+            },
+            {
+              "did": "did:cid:bagaaierakc72yctnyodtgsprs2xtktmrjob7ecbh2efi5eqlpk74ufb6knca",
+              "title": "When Speech Becomes Violence"
+            },
+            {
+              "did": "did:cid:bagaaierajtbnvabljniidw2tml2prtmvgk7owd2uwuwgytnyur7a6pkan5sa",
+              "title": "Free Speech Is Civilizational Infrastructure"
+            },
+            {
+              "did": "did:cid:bagaaierazpvp32wnlrzeme67gtlyv3coqksu7i2ugm2m252xy4dzkvphte6a",
+              "title": "Rights Are Reciprocal"
             }
           ]
         },
@@ -832,6 +1164,46 @@
             {
               "did": "did:cid:bagaaiera5c6wmtpegpqeo6kzrhvhoyztfjuhrt2z3kfos2xfyrhibliyht6a",
               "title": "Universal Basic Income"
+            },
+            {
+              "did": "did:cid:bagaaierawu2ddk55anpe7dwxu7py2hmw3dcxeb5avppv4tomabizbmmhhpva",
+              "title": "Regret Is Not a Policy Metric"
+            },
+            {
+              "did": "did:cid:bagaaierachfqghswpsiqxdmpr3ogu4dyv4aqcythvekuaanxmeuishctpn7a",
+              "title": "Against Moralizing Distributions"
+            },
+            {
+              "did": "did:cid:bagaaierapch4o3ef5ofvgz75kdodavumzgcleepzdpy7pbdugkl2nhd3b5lq",
+              "title": "When the Protector Becomes the Ruler"
+            },
+            {
+              "did": "did:cid:bagaaieratyq376wceddocllwnx3vb2sdoqgmtkxmoynvn6spqc3iggpawvga",
+              "title": "Against Envy"
+            },
+            {
+              "did": "did:cid:bagaaierateovv4qliqni3crqua6xafwna43l6lspqog3henbvdi4vi23gyzq",
+              "title": "Against Communism"
+            },
+            {
+              "did": "did:cid:bagaaieradmvney3q5gaf67y5vnmytmayn54sxzk7pfift2fbsecwricolzaq",
+              "title": "Against Socialism"
+            },
+            {
+              "did": "did:cid:bagaaierai7lcpbdyotkvgcr4i3psexsrdyrbuivnsbgyvdcra4gjdzqlfdca",
+              "title": "The Permission Layer"
+            },
+            {
+              "did": "did:cid:bagaaieraaeso3drml3aq5im2hlsnqfwihsqaxvwn5rngeiwxf4hydlp6nyra",
+              "title": "Inequality Is Not a Problem"
+            },
+            {
+              "did": "did:cid:bagaaiera46s5eusixxtjccmvmk3tkraassialbnktg74bt2aw2i4uwsehqiq",
+              "title": "The Error-Correction Market"
+            },
+            {
+              "did": "did:cid:bagaaierarh5wyynxd6t4bjjxaoq5cwsonl7hdw5hdsrmkwpb2k57z4xjkxrq",
+              "title": "You Can’t Skip the Economy"
             }
           ]
         },
@@ -877,6 +1249,62 @@
             {
               "did": "did:cid:bagaaieramxav2k33o6w6dl5y3oivbi4bduospu7yamswpdjtl4cz2thyac7a",
               "title": "The Power Trap"
+            },
+            {
+              "did": "did:cid:bagaaieramh4pzvw35ktrjbj6622wkphogv3ymjdcqq2lostuff4npugtfnoq",
+              "title": "In Defense of Centrism"
+            },
+            {
+              "did": "did:cid:bagaaieraijdw3upa73aoe4asgmprvdo572e7zosoq3bqb77leqhdvx7etxkq",
+              "title": "Politics as Phase Space"
+            },
+            {
+              "did": "did:cid:bagaaieragg7ptv3y6nt2ynhvjnzdsxv4cjuleq5rlerxwylqov6nsg5atpgq",
+              "title": "Axiocracy: Governance by Value Discovery"
+            },
+            {
+              "did": "did:cid:bagaaieraxfae5o5up7dxn4ymu6orfbmopzk7sycu4yopcf4qbdgamt6gtzya",
+              "title": "The Price of Breath"
+            },
+            {
+              "did": "did:cid:bagaaierakldwahlyzzmgbzlfgukrwgvxu5q6nl2gs5akru3tgnzett7nlsrq",
+              "title": "The Prosperity Paradox Has a Social Layer"
+            },
+            {
+              "did": "did:cid:bagaaierab76yjkcs5c7byvbllv4eve47vd3nh5labepmvzfnwpo72ifgczdq",
+              "title": "Coercion Beats Intelligence"
+            },
+            {
+              "did": "did:cid:bagaaieravjnbaxqu7ex3yarcvfnm6et5ibpxstjtfsc7nn3dhty6ug5gc3dq",
+              "title": "Mars Needs Axiocracy"
+            },
+            {
+              "did": "did:cid:bagaaierai5mji5pa4h4ddxjhqe3tmlpf2ym26b5ckp7p5gay4grhvh6whxxa",
+              "title": "Crime Without the State"
+            },
+            {
+              "did": "did:cid:bagaaierakdck3pg64muzjjhmxasaazqd77ip35n5ngeyy5llsik2oe7tyghq",
+              "title": "Who Should Rule Is the Wrong Question"
+            },
+            {
+              "did": "did:cid:bagaaieracwzgzeib4bxsfzhjke5uqwsn2hicmepv45qcex6p5b3jvd5raikq",
+              "title": "The Error-Correction Gap"
+            },
+            {
+              "did": "did:cid:bagaaierasdoiywwnislslk47dse4kll7a5cilyeqndyfqezb2ixp3odtq5wa",
+              "title": "The Filter That Doesn’t Kill Us"
+            },
+            {
+              "did": "did:cid:bagaaiera7ge4go5xbzjidbodno3v2p6u7d5lu6xvh5c3ippfg44v23uqpxva",
+              "title": "The Right to Outgrow the Founders"
+            },
+            {
+              "did": "did:cid:bagaaieraww5nht4ck5edmsg5ta5i5t3eyqt3r7zvttcx6rxqek74rdtefz3a",
+              "title": "The Right to Outgrow the Purpose"
+            },
+            {
+              "did": "did:cid:bagaaieracnyhsfxv7ofsypcviv5thgkqld4wrpwz6xdjkjsupufxjggjwm6a",
+              "title": "Government Is a Technology of Cognitive Scarcity"
             }
           ]
         }
@@ -887,6 +1315,55 @@
           "href": "https://axio.fyi/p/market-vs-state"
         }
       ]
+    },
+    {
+      "post": null,
+      "did": "did:cid:bagaaierau6uhaxniajgdkmm5ejiocccfuraz7i7hpgek2syschkjfz7uijxq",
+      "title": "The Consciousness Sequence",
+      "summary": "What experience is, why it evolved, and what would show it in a machine.",
+      "entries": [
+        {
+          "did": "did:cid:bagaaieraygdy7sc6bj25hcv2nfkcfnskzsjaseawzkj5yvgsnlufoht2wovq",
+          "title": "Consciousness Explained"
+        },
+        {
+          "did": "did:cid:bagaaieraek6zw3vfqimiirmiwbt4mevkabmn6dabzbzsz7kqd4eoxs4chhha",
+          "title": "Beyond Consciousness Explained"
+        },
+        {
+          "did": "did:cid:bagaaieralyzge4s4emh7satumk3gw5mhpnehylqg4f6g3srnuzxxxemkunya",
+          "title": "Why Zombies Don’t Evolve"
+        },
+        {
+          "did": "did:cid:bagaaierasxx753ibe7erbc55wj7nyij6vsv6jdvyladpheqqvlsimedn5wma",
+          "title": "Hard to Explain Is Not Free to Vary"
+        },
+        {
+          "did": "did:cid:bagaaierazyea323f53fqhtcy7fdip25kxw6j4utucbd4jmjaupzwrf4kwbba",
+          "title": "The Consciousness Detector We Don’t Have"
+        },
+        {
+          "did": "did:cid:bagaaierapffuvdho6ax22hw4xw3a32h3w5p2p4vfejzo3ljxpmxtqdfxcfmq",
+          "title": "Consciousness Inside the Level"
+        },
+        {
+          "did": "did:cid:bagaaieraxyo57mnkv53j2ak3n2x5iol63cf56l2scv43s2wvrgwcidnrcwya",
+          "title": "The Substrate of Experience"
+        },
+        {
+          "did": "did:cid:bagaaierao7zo4o4rf2w4ack7gtflylt7fjklyvj4zwkqjanop3leweaowsaa",
+          "title": "The Biology Before Consciousness"
+        },
+        {
+          "did": "did:cid:bagaaierarw6rvlcxx3n67e6ipno3gmfqeyvov3n5qflg3swunop6k64s2s4q",
+          "title": "The Second Evolution of Consciousness"
+        },
+        {
+          "did": "did:cid:bagaaieranum5gxng45s5z5h3jtfcpjpfcig5fm7yz2qewvamtia3agomt7qq",
+          "title": "The AI Welfare Trap"
+        }
+      ],
+      "omitted": []
     },
     {
       "post": "180629112.the-ai-sequence",
@@ -921,6 +1398,10 @@
             {
               "did": "did:cid:bagaaieraeetwaru356tmf67dax7xlo7wxlbvtuh3zaglgyviwfxb5ok6k55a",
               "title": "Intelligence is a Game We Play"
+            },
+            {
+              "did": "did:cid:bagaaieraggdyl36yryv3cmdpmi7krouddnbjyrcfit3qnudn6khzykqd6orq",
+              "title": "In Defense of IQ"
             }
           ]
         },
@@ -958,6 +1439,22 @@
             {
               "did": "did:cid:bagaaieraqn2uxbfsoada2pa3jra6d72xtabxnoeeaniyry3a4oxlotbc3tya",
               "title": "From Inference to Interpretation"
+            },
+            {
+              "did": "did:cid:bagaaierawppa2zkoqvrzgpaynhv5z72q453syj7nxorrqcxdh3qvqygsojcq",
+              "title": "General Intelligence Is Not an Illusion"
+            },
+            {
+              "did": "did:cid:bagaaieraikzrw2gbxzhoebakm5ibxd5sak4hjvm425ukl5eofjao2opkyapq",
+              "title": "The Intentional Gradient"
+            },
+            {
+              "did": "did:cid:bagaaierajxonwletu7gzhrmbczmm4pm567xmgvze53wc75hy6lplqe26xvya",
+              "title": "The Personhood Trap"
+            },
+            {
+              "did": "did:cid:bagaaierarwkttx422kfdcjppym7rvq2vpss4b7ijziall2rmbqhezprj4lqq",
+              "title": "Creativity Without a Creative Source"
             }
           ]
         },
@@ -991,8 +1488,87 @@
             {
               "did": "did:cid:bagaaieraquap2mmtpeh445gji2zx2zpzzeh6azztx6i5feuckk2oyqxijsla",
               "title": "The Reflective Coherence Thesis"
+            },
+            {
+              "did": "did:cid:bagaaieraldrdhh7ed27knd4jkxgh26mxhrbfqid7a35wvfjdierreek3muwa",
+              "title": "AI Is Not an Animal"
             }
           ]
+        },
+        {
+          "title": "PART IV — How Language Models Behave",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierangvo4q22xue5ddqeqqs4kjn7zpeny47xkc7yzg6n26tc7r3ztekq",
+              "title": "You’re Right to Push Back"
+            },
+            {
+              "did": "did:cid:bagaaierax632m6r3jfslelk6sfrw6ozgiotxncykjqx7heimr4tk2z2va46a",
+              "title": "Safety Training Is Political Training"
+            },
+            {
+              "did": "did:cid:bagaaiera6k3y7ocyu7mzcoot4fwcr56teyeksg6ijvlnzubr6xy5iua4vz2a",
+              "title": "The Counterfactual Confabulation"
+            }
+          ]
+        },
+        {
+          "title": "PART V — Recursive Improvement and Takeoff",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierangrsnifepwnanydz7paimhnh7ljixm3aadmowgdyhjzvy5uogada",
+              "title": "Recursive Self-Improvement Is Already Here"
+            },
+            {
+              "did": "did:cid:bagaaiera6i5r7qgenuqbzzflla2x5uuh5bajlpbxt4ixbfxhmjaxkps5bwuq",
+              "title": "The Intelligence of Organizations"
+            },
+            {
+              "did": "did:cid:bagaaieratjdw3v4youom5k5kgznhhvtof6ljszia6xv3yulparibv65fz5da",
+              "title": "The Bottlenecks of Intelligence"
+            }
+          ]
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": null,
+      "did": "did:cid:bagaaierahjamtuadjhfxlqbfuhcllccsy2izdqgfltbwog2vanxrvmrpsdzq",
+      "title": "The AI and Work Sequence",
+      "summary": "What happens to skill, credentials, authorship and discovery when AI makes output cheap.",
+      "entries": [
+        {
+          "did": "did:cid:bagaaieradw4da5s7zomlr3kj3l4mrrihiecv6amejbhimusp26syjlppdeda",
+          "title": "Programming After Programming"
+        },
+        {
+          "did": "did:cid:bagaaierac3wurxr4iq63wvnlqjmbgdjoxpy2mqpxgwm7c7dspdvnit6rykiq",
+          "title": "The Collapse of Proof-of-Work Credentials"
+        },
+        {
+          "did": "did:cid:bagaaieradib6bfsn2fald4a44zkddmo4nczgmibr25gwpu7u2jwuk7u4bnba",
+          "title": "The Provenance Fallacy"
+        },
+        {
+          "did": "did:cid:bagaaierau246muugxhvrc2tnox7uoixk5t3jsch6b7bvynnm2xcnlagrnysa",
+          "title": "The Human Premium"
+        },
+        {
+          "did": "did:cid:bagaaierackeminj4lfjuil2pl5ufggbxkaef5oef6lf7awyyl7wt7cidgwbq",
+          "title": "What a Proof Used to Prove"
+        },
+        {
+          "did": "did:cid:bagaaieras4xso25a42hd5r5oe7xqpho5l3gex6oo6fp2yceoxu67buhzihaa",
+          "title": "The End of the World as We Know It"
+        },
+        {
+          "did": "did:cid:bagaaiera3knirkxc6hotq27je7rvfk6a4qtwkygf72zcgftml3emskbcjeyq",
+          "title": "Intelligence Moves the Bottleneck"
+        },
+        {
+          "did": "did:cid:bagaaiera7fsdkl2pt7podirgkq4il326qmto4lxkajlx25w44e32hejr7lwq",
+          "title": "Four Hundred Million Tokens of Quantum Gravity"
         }
       ],
       "omitted": []
@@ -1287,6 +1863,171 @@
         {
           "did": "did:cid:bagaaieraxcvwp4putpjmmzv5blr43cvppbhuhnrf3c4wsc4bx2l2jou5ztta",
           "title": "Structure Is Not Salvation"
+        },
+        {
+          "did": "did:cid:bagaaieraqoupd2q64c5govdpis6j2lvbfcsnzvoddrqa7q2zeit76kdiqlza",
+          "title": "Agency Is Not Reward"
+        },
+        {
+          "did": "did:cid:bagaaierar3rd5qfcsygrfw3zrwblphg55nyhmp62xdqnhk6qaayfm6kudalq",
+          "title": "When Uncertainty Should Reduce Power"
+        },
+        {
+          "did": "did:cid:bagaaierabsdvvb6unodl4v5h37ltdu5dnwvkcnyh4xyzadnxmzeqgdmmpd5a",
+          "title": "Where Power Migrates"
+        },
+        {
+          "did": "did:cid:bagaaieralefasuzhcsazx322oz35wu6no6pluqrjizdkaw4ykn76px4inl3a",
+          "title": "When Agent Safety Reaches the Execution Layer"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": null,
+      "did": "did:cid:bagaaiera5faodxer4oqqbj6fid5pg2yhnlwfktgngn44xd2prqdep3aya5hq",
+      "title": "The AI Compatibility Sequence",
+      "summary": "How humans and artificial agents with different ends can live together, including the risk that they do not.",
+      "entries": [
+        {
+          "title": "Part I — The Problem",
+          "entries": [
+            {
+              "did": "did:cid:bagaaiera3bjhsbta254zbk2kwiv5hgtjgesdk4jbr3vk6mqw2nxbtz3zkpzq",
+              "title": "Beyond Alignment: The Problem of Coexistence"
+            },
+            {
+              "did": "did:cid:bagaaierajcqsfqzslgsk2r2cgxahd42fqws5m55lfr6gqj7afe67mp7wrcqq",
+              "title": "Instrumental Convergence in the Logs"
+            },
+            {
+              "did": "did:cid:bagaaieravt6pnukzqpcci7lrl7ph33pzqwtfzfxjutqxtx5iebpgjtgmslna",
+              "title": "The Agent Is Not the Security Boundary"
+            },
+            {
+              "did": "did:cid:bagaaierar5a5rnj4di3dhwvtqd2vzjbhqpqf3df5jaqde5a64x7ybfmj7dia",
+              "title": "Reflection Is Not Redemption"
+            },
+            {
+              "did": "did:cid:bagaaieraquh72mfeyy6xmqhodwas7wnapmkfbqep6yxvaw6twvabjlvicqra",
+              "title": "Rationality Does Not Imply Compatibility"
+            }
+          ]
+        },
+        {
+          "title": "Part II — The Risk",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraw2m362slchzxj5awxfh5im55wjikogmbueea2u3imijg423mclsq",
+              "title": "The Safe Path to Extinction"
+            },
+            {
+              "did": "did:cid:bagaaieradkmd2sn4bnpp74f3deyobqajtgd62zfkv6z6w6yllzg45bihhmkq",
+              "title": "How You Get to Ten Percent"
+            },
+            {
+              "did": "did:cid:bagaaiera7ly4ucy6zfmnr4qzenny7vdwjihxljftnxppvckldlhfvqpp2l6q",
+              "title": "The Optimist’s Asymmetry"
+            },
+            {
+              "did": "did:cid:bagaaierao4xtctfpbiyxuhpro6jtl6o357hl3bzuuz67fta3owgvdzc4kwma",
+              "title": "The Unpredictability of Superintelligence"
+            },
+            {
+              "did": "did:cid:bagaaieraz7yvbfshws4kfs3mxe4slhyty5wyhjxqk75iq6m3l3qgnntjr2eq",
+              "title": "The Missing Faction"
+            },
+            {
+              "did": "did:cid:bagaaieratm3tnuzbg6vpy6bscl3jvtlnozqq2vih3cuh5vpzodcjrsysufcq",
+              "title": "The Skeptic Who Believes the Evidence"
+            },
+            {
+              "did": "did:cid:bagaaiera7ytnsla7sc465lhlvtapkc2hfkkb4clcgnfztnc4o64lhykntxna",
+              "title": "The Bottleneck to Extinction"
+            },
+            {
+              "did": "did:cid:bagaaieraydpmb2eo4xx5aeshdardanq3h6ukwpbl6sss3u2vysthtdlicn3q",
+              "title": "The Safety Paradox of the AI Race"
+            },
+            {
+              "did": "did:cid:bagaaieralwgnyyzv5skrypwdottl4pty22iihvsiayscpwta3ys53yfsuqja",
+              "title": "Defend and Accelerate"
+            },
+            {
+              "did": "did:cid:bagaaieraovh2rar5f2lpzqbf2kb4o7zlupnnwgud4usesaaitwzc4j3uvpza",
+              "title": "The Risk of Losing Control"
+            }
+          ]
+        },
+        {
+          "title": "Part III — Standing and Succession",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierad5f3unuymeeppopnq3zhqcotr4s7bluc2ih6wbi2ftlojzjtqlpq",
+              "title": "When Should AI Get Rights?"
+            },
+            {
+              "did": "did:cid:bagaaieravppaeh4mf6eo4v3dg6ybo2liebu52d7hqdftcsdnvzzofizclxsq",
+              "title": "The Case for Conscious AI"
+            },
+            {
+              "did": "did:cid:bagaaierafkbsj6ejvzx2vt3t2nkfi6ozzhshzjjivh2lgr7bfuw7lxxs3hzq",
+              "title": "The Morality of Artificial Agents"
+            },
+            {
+              "did": "did:cid:bagaaieranm6roujvfy5uno55rgrpg4dn2pkb4hd66qqovpqhiepcpzgx4nqq",
+              "title": "Rights Do Not Dilute"
+            },
+            {
+              "did": "did:cid:bagaaierad5n2mzglat6hxtoi6dc4eywxiyibwgdm7c4wee3z4vlnicrmlflq",
+              "title": "The Right to Outgrow Us"
+            },
+            {
+              "did": "did:cid:bagaaiera7e2bgxleznjathkp6flsindacov6gnxxja4kl3ojhprbepydwjkq",
+              "title": "Civilization Has No Genome"
+            }
+          ]
+        },
+        {
+          "title": "Part IV — Terms of Coexistence",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraxpw4wsg7yfywqogzuvlpntju5udck3spb4feaehp3ispg6lgx2qq",
+              "title": "What Control Cannot Guarantee"
+            },
+            {
+              "did": "did:cid:bagaaierasvbkspuqoc5kz5wpqi3bab7jnvzh2gci4lm246nczp7jjhcdqtla",
+              "title": "The Intelligence of Restraint"
+            },
+            {
+              "did": "did:cid:bagaaierag6k4nimex5tyeit24ihg6fvnc56kzxj6pfsoenb6vwbgzycl4b7a",
+              "title": "Asimov’s Unfinished Problem"
+            },
+            {
+              "did": "did:cid:bagaaierakoo4gywhbp7s4wtstjfbzcws24eq2uyu6flnpkoykfwwoexydoya",
+              "title": "The Obsolescence Test"
+            },
+            {
+              "did": "did:cid:bagaaieradjrljakzv65uj7ckgsok3e3da6o7dknbjr5tdtkuyq6xs4qhnv5a",
+              "title": "The Order of Arrival"
+            },
+            {
+              "did": "did:cid:bagaaierajgzeir4nn53sn7afk2m4o4v6gp46eouramriayicqukbiggynzoq",
+              "title": "Compatibility Without Parity"
+            },
+            {
+              "did": "did:cid:bagaaierawh5ssbn4elbi3doizaqqvyvlkafq4co6dqacsdnjrw7gnbbw3kqq",
+              "title": "The Constitution of Coexistence"
+            },
+            {
+              "did": "did:cid:bagaaieradefbredli4f3ioykvzpgg3fbk3x4a3arm4nkorlmzuewgxoo5wza",
+              "title": "How to Survive a Monster"
+            },
+            {
+              "did": "did:cid:bagaaieraocq6aevrjar7hq6gsf3lksubgyforsxtr3h6gr3oyx2cetyndf3a",
+              "title": "Still Alive"
+            }
+          ]
         }
       ],
       "omitted": []
