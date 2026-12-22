@@ -14,9 +14,9 @@ Files:
 Usage:
     python3 memeplex-sequences.py build             # regenerate the manifest
     python3 memeplex-sequences.py check             # fail if it is out of date
-    python3 memeplex-sequences.py publish [--live]  # create missing collections
+    python3 memeplex-sequences.py publish [--live]  # create or update collections
     python3 memeplex-sequences.py link [--live] [--limit N]
-                                                    # add part-of to member posts
+                                                    # add part-of to the members
 
 publish and link only print what they would do unless --live is given. Both skip
 what is already done, so they can be rerun. If publish dies while creating a
@@ -50,20 +50,20 @@ PARENT_TITLE = 'Axio Blog Sequences'
 PARENT_SUMMARY = ('The reading sequences of the Axio blog, each one a collection '
                   'of posts in reading order.')
 
-# Reading order of the sequences in the parent collection.
+# The order of The Axio Index (posts/180343052.the-axio-index.html).
 SEQUENCES = [
-    'the-axionic-alignment-sequence',
-    'the-axiocracy-sequence',
-    'the-value-sequence',
-    'the-ai-sequence',
-    'the-quantum-sequence',
     'the-chaos-sequence',
-    'the-conditionalism-sequence',
-    'the-dialectic-catalyst-sequence',
+    'the-quantum-sequence',
     'the-physics-of-agency-sequence',
-    'the-defending-bayes-sequence',
     'the-cybernetics-sequence',
+    'the-conditionalism-sequence',
+    'the-defending-bayes-sequence',
+    'the-dialectic-catalyst-sequence',
     'the-metagame-sequence',
+    'the-value-sequence',
+    'the-axiocracy-sequence',
+    'the-ai-sequence',
+    'the-axionic-alignment-sequence',
 ]
 
 # Links in the index posts whose slug never existed on the blog and whose text
@@ -258,19 +258,36 @@ def require_lab_identity():
         sys.exit(f'current identity is {current!r}, not {LAB_NAME!r}')
 
 
-def create_collection(collection, entries):
-    # The keymaster's memeplex route refuses collections: the document is
-    # stored first, then the object that refers to it is created as an asset.
+def save_collection(collection, entries, write):
+    """Create the collection, or update it if it differs. Returns what was done,
+    or without `write` what would be."""
+    live = resolve_did(collection['did'])['didDocumentData']['memeplex'] if collection['did'] else {}
     text = json.dumps({'collection': 1, 'entries': entries}, ensure_ascii=False)
+    fields = {k: collection[k] for k in ('title', 'subtitle', 'summary') if collection.get(k)}
+    if live and all(live.get(k) == v for k, v in fields.items()):
+        if json.loads(request('GET', f"{GATEKEEPER}/ipfs/text/{live['content']['cid']}"))['entries'] == entries:
+            return 'published'
+    if not write:
+        return 'to update' if live else 'to create'
+
+    # The keymaster's memeplex route refuses collections: the document is
+    # stored first, then the object that refers to it is written as an asset.
     cid = request('POST', f'{GATEKEEPER}/ipfs/text', text=text).strip()
-    memeplex = {'v': 1, 'kind': 'collection', 'author': LAB_DID, 'title': collection['title']}
-    if collection.get('subtitle'):
-        memeplex['subtitle'] = collection['subtitle']
-    memeplex['summary'] = collection['summary']
-    memeplex['content'] = {'cid': cid, 'type': 'application/json', 'bytes': len(text.encode())}
+    memeplex = {'v': 1, 'kind': 'collection', 'author': LAB_DID, **live, **fields,
+                'content': {'cid': cid, 'type': 'application/json', 'bytes': len(text.encode())}}
+    if live:
+        write_asset(collection['did'], memeplex)
+        return 'updated'
     created = json.loads(request('POST', f'{KEYMASTER}/assets',
                                  {'data': {'memeplex': memeplex}, 'options': {'registry': REGISTRY}}))
-    return created['did'] if isinstance(created, dict) else created
+    collection['did'] = created['did'] if isinstance(created, dict) else created
+    return 'created'
+
+
+def write_asset(did, memeplex):
+    result = json.loads(request('PUT', f'{KEYMASTER}/assets/{did}', {'data': {'memeplex': memeplex}}))
+    if not result.get('ok'):
+        sys.exit(f'{did}: update was not accepted: {result}')
 
 
 def cmd_build(args):
@@ -295,14 +312,10 @@ def cmd_publish(args):
         require_lab_identity()
 
     def publish(collection, entries):
-        if collection['did']:
-            print(f"published  {collection['title']}  {collection['did']}")
-        elif not args.live:
-            print(f"to create  {collection['title']} ({len(list(member_dids(entries)))} members)")
-        else:
-            collection['did'] = create_collection(collection, entries)
+        done = save_collection(collection, entries, args.live)
+        if args.live:
             MANIFEST_PATH.write_text(dump_manifest(manifest), encoding='utf-8')
-            print(f"created    {collection['title']}  {collection['did']}", flush=True)
+        print(f"{done:10} {collection['title']}  {collection['did'] or ''}", flush=True)
 
     for seq in manifest['sequences']:
         publish(seq, seq['entries'])
@@ -312,18 +325,19 @@ def cmd_publish(args):
 
 def cmd_link(args):
     manifest = load_manifest()
-    if not all(seq['did'] for seq in manifest['sequences']):
+    parent = manifest['parent']['did']
+    if not parent or not all(seq['did'] for seq in manifest['sequences']):
         sys.exit('publish the collections first')
     if args.live:
         require_lab_identity()
 
     # One edit per post, even for a post in several sequences.
-    collections_of = {}
+    collections_of = {seq['did']: [parent] for seq in manifest['sequences']}
     for seq in manifest['sequences']:
         for did in member_dids(seq['entries']):
             collections_of.setdefault(did, []).append(seq['did'])
-    versions = {seq['did']: resolve_did(seq['did'])['didDocumentMetadata']['versionId']
-                for seq in manifest['sequences']}
+    versions = {did: resolve_did(did)['didDocumentMetadata']['versionId']
+                for did in {c for cs in collections_of.values() for c in cs}}
 
     pending = 0
     for did, collections in collections_of.items():
@@ -338,14 +352,18 @@ def cmd_link(args):
             return
         pending += 1
         if args.live:
-            body = request('GET', f"{GATEKEEPER}/ipfs/text/{memeplex['content']['cid']}")
-            obj = {k: v for k, v in memeplex.items() if k not in ('v', 'author', 'content', 'grant')}
-            obj['relations'] = relations + [
+            relations = relations + [
                 {'relation': 'part-of', 'target': c, 'targetVersion': versions[c]} for c in missing]
-            request('PUT', f'{KEYMASTER}/memeplex/objects/{did}',
-                    {'object': obj, 'options': {'body': body}})
+            if memeplex['kind'] == 'collection':
+                write_asset(did, {**memeplex, 'relations': relations})
+            else:
+                body = request('GET', f"{GATEKEEPER}/ipfs/text/{memeplex['content']['cid']}")
+                obj = {k: v for k, v in memeplex.items() if k not in ('v', 'author', 'content', 'grant')}
+                obj['relations'] = relations
+                request('PUT', f'{KEYMASTER}/memeplex/objects/{did}',
+                        {'object': obj, 'options': {'body': body}})
         print(f"{'linked' if args.live else 'to link'}  {memeplex['title']} (+{len(missing)})", flush=True)
-    print(f"{pending} post(s) {'linked' if args.live else 'to link'}")
+    print(f"{pending} member(s) {'linked' if args.live else 'to link'}")
 
 
 def main():
