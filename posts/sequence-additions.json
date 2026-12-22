@@ -1,0 +1,380 @@
+{
+  "the-axiocracy-sequence": {
+    "parts": [
+      {
+        "part": "PART I — COERCION THEORY",
+        "posts": [
+          "the-national-interest-fallacy",
+          "the-price-of-agency",
+          "the-grey-zone-of-coercion"
+        ]
+      },
+      {
+        "part": "PART II — RIGHTS & LIBERTARIAN STRUCTURES",
+        "posts": [
+          "the-thought-police",
+          "when-speech-becomes-violence",
+          "free-speech-is-civilizational-infrastructure",
+          "rights-are-reciprocal"
+        ]
+      },
+      {
+        "part": "PART III — ECONOMICS & POLICY",
+        "posts": [
+          "regret-is-not-a-policy-metric",
+          "against-moralizing-distributions",
+          "when-the-protector-becomes-the-ruler",
+          "against-envy",
+          "against-communism",
+          "against-socialism",
+          "the-permission-layer",
+          "inequality-is-not-a-problem",
+          "the-error-correction-market",
+          "you-cant-skip-the-economy"
+        ]
+      },
+      {
+        "part": "PART IV — CIVILIZATION & COORDINATION",
+        "posts": [
+          "in-defense-of-centrism",
+          "politics-as-phase-space",
+          "axiocracy-governance-by-value-discovery",
+          "the-price-of-breath",
+          "the-prosperity-paradox-has-a-social",
+          "coercion-beats-intelligence",
+          "mars-needs-axiocracy",
+          "crime-without-the-state",
+          "who-should-rule-is-the-wrong-question",
+          "the-error-correction-gap",
+          "the-filter-that-doesnt-kill-us",
+          "the-right-to-outgrow-the-founders",
+          "the-right-to-outgrow-the-purpose",
+          "government-is-a-technology-of-cognitive"
+        ]
+      }
+    ]
+  },
+  "the-value-sequence": {
+    "parts": [
+      {
+        "part": "Part I — Breaking Objective Value",
+        "posts": [
+          "flourishing-and-obligation",
+          "the-epstein-fallacy",
+          "which-way-is-up"
+        ]
+      },
+      {
+        "part": "Part II — Preference, Price, and Exchange",
+        "posts": [
+          "the-discipline-of-value",
+          "the-coat-and-the-ticket"
+        ]
+      },
+      {
+        "part": "Part III — Ethics as Coherent Coordination",
+        "posts": [
+          "against-utilitarianism",
+          "death-does-not-command-service",
+          "sapient-agency-realism",
+          "what-makes-a-morality"
+        ]
+      },
+      {
+        "part": "Part IV — Phosphorism and the Highest Good",
+        "posts": [
+          "the-aesthetics-of-agency"
+        ]
+      },
+      {
+        "part": "Part V — Edge Cases and Applied Value Theory",
+        "posts": [
+          "against-button-morality",
+          "insect-ethics",
+          "the-case-for-continuing-life",
+          "the-dignity-of-transcendence"
+        ]
+      },
+      {
+        "part": "Part VI — Viability Ethics",
+        "posts": [
+          "the-ethics-of-viability",
+          "viability-ethics-under-fire",
+          "risk-is-harm",
+          "the-physics-of-harm",
+          "the-coexistence-protocol",
+          "innocence-is-not-armor",
+          "against-pacifism"
+        ]
+      }
+    ]
+  },
+  "the-ai-sequence": {
+    "parts": [
+      {
+        "part": "PART I — The Structure of Predictive Cognition",
+        "posts": [
+          "in-defense-of-iq"
+        ]
+      },
+      {
+        "part": "PART II — The Cognitive Architecture Gap",
+        "posts": [
+          "general-intelligence-is-not-an-illusion",
+          "the-intentional-gradient",
+          "the-personhood-trap",
+          "creativity-without-a-creative-source"
+        ]
+      },
+      {
+        "part": "PART III — The Threshold of Artificial Agency",
+        "posts": [
+          "ai-is-not-an-animal"
+        ]
+      },
+      {
+        "part": "PART IV — How Language Models Behave",
+        "posts": [
+          "youre-right-to-push-back",
+          "safety-training-is-political-training",
+          "the-counterfactual-confabulation"
+        ]
+      },
+      {
+        "part": "PART V — Recursive Improvement and Takeoff",
+        "posts": [
+          "recursive-self-improvement-is-already",
+          "the-intelligence-of-organizations",
+          "the-bottlenecks-of-intelligence"
+        ]
+      }
+    ]
+  },
+  "the-quantum-sequence": {
+    "parts": [
+      {
+        "posts": [
+          "youre-not-a-random-branch",
+          "the-observer-joins-the-branch",
+          "the-lazy-rendering-myth",
+          "the-probability-of-an-alternate-history",
+          "causality-without-intervention",
+          "where-choice-branches",
+          "the-identity-horizon"
+        ]
+      }
+    ]
+  },
+  "the-chaos-sequence": {
+    "parts": [
+      {
+        "posts": [
+          "the-shape-of-coherence",
+          "the-universe-in-a-bitstring",
+          "why-there-is-something-rather-than",
+          "reality-without-selection",
+          "mathematics-has-no-upstairs"
+        ]
+      }
+    ]
+  },
+  "the-conditionalism-sequence": {
+    "parts": [
+      {
+        "posts": [
+          "what-is-philosophy",
+          "constraint-formalism-and-empiricism",
+          "only-conditional-values-can-be-true",
+          "every-assertion-hides-an-if",
+          "metaphysics-is-concept-engineering"
+        ]
+      }
+    ]
+  },
+  "the-axionic-alignment-sequence": {
+    "parts": [
+      {
+        "posts": [
+          "agency-is-not-reward",
+          "when-uncertainty-should-reduce-power",
+          "where-power-migrates",
+          "when-agent-safety-reaches-the-execution"
+        ]
+      }
+    ]
+  },
+  "the-dialectic-catalyst-sequence": {
+    "parts": [
+      {
+        "posts": [
+          "the-ai-fork-is-about-agency",
+          "the-provenance-fallacy"
+        ]
+      }
+    ]
+  },
+  "the-cybernetics-sequence": {
+    "parts": [
+      {
+        "posts": [
+          "where-properties-live",
+          "a-ghost-without-a-will"
+        ]
+      }
+    ]
+  },
+  "the-ai-compatibility-sequence": {
+    "title": "The AI Compatibility Sequence",
+    "summary": "How humans and artificial agents with different ends can live together, including the risk that they do not.",
+    "parts": [
+      {
+        "part": "Part I — The Problem",
+        "posts": [
+          "beyond-alignment-the-problem-of-coexistence",
+          "instrumental-convergence-in-the-logs",
+          "the-agent-is-not-the-security-boundary",
+          "reflection-is-not-redemption",
+          "rationality-does-not-imply-compatibility"
+        ]
+      },
+      {
+        "part": "Part II — The Risk",
+        "posts": [
+          "the-safe-path-to-extinction",
+          "how-you-get-to-ten-percent",
+          "the-optimists-asymmetry",
+          "the-unpredictability-of-superintelligence",
+          "the-missing-faction",
+          "the-skeptic-who-believes-the-evidence",
+          "the-bottleneck-to-extinction",
+          "the-safety-paradox-of-the-ai-race",
+          "defend-and-accelerate",
+          "the-risk-of-losing-control"
+        ]
+      },
+      {
+        "part": "Part III — Standing and Succession",
+        "posts": [
+          "when-should-ai-get-rights",
+          "the-case-for-conscious-ai",
+          "the-morality-of-artificial-agents",
+          "rights-do-not-dilute",
+          "the-right-to-outgrow-us",
+          "civilization-has-no-genome"
+        ]
+      },
+      {
+        "part": "Part IV — Terms of Coexistence",
+        "posts": [
+          "what-control-cannot-guarantee",
+          "the-intelligence-of-restraint",
+          "asimovs-unfinished-problem",
+          "the-obsolescence-test",
+          "the-order-of-arrival",
+          "compatibility-without-parity",
+          "the-constitution-of-coexistence",
+          "how-to-survive-a-monster",
+          "still-alive"
+        ]
+      }
+    ]
+  },
+  "the-rationality-sequence": {
+    "title": "The Rationality Sequence",
+    "summary": "What it means to reason well: probability, choice, criticism and the limits of explanation.",
+    "parts": [
+      {
+        "part": "Part 0 — Orientation",
+        "posts": [
+          "the-beginning-of-wisdom"
+        ]
+      },
+      {
+        "part": "Part I — Probability and Its Limits",
+        "posts": [
+          "probability-after-probabilism",
+          "fallibilist-bayesianism",
+          "the-probability-tribes",
+          "the-bias-before-bayes",
+          "the-bayesian-trapdoor",
+          "the-number-is-a-model",
+          "epistemology-as-self-location"
+        ]
+      },
+      {
+        "part": "Part II — Choice and Self-Location",
+        "posts": [
+          "the-unit-of-rational-choice",
+          "the-devil-is-in-the-assumptions",
+          "youre-not-a-random-sample",
+          "youre-not-a-random-branch",
+          "youre-not-a-random-copy"
+        ]
+      },
+      {
+        "part": "Part III — What Rationality Is",
+        "posts": [
+          "faith-is-a-frozen-update-rule",
+          "meta-rationality-is-just-rationality",
+          "evolutionary-rationality",
+          "the-rationality-tribes",
+          "the-randomness-beneath-thought"
+        ]
+      },
+      {
+        "part": "Part IV — How Reasoning Fails",
+        "posts": [
+          "einstein-didnt-say-it-and-it-isnt",
+          "the-reductio-problem",
+          "the-worst-memes-are-seductive",
+          "when-consensus-stops-being-evidence"
+        ]
+      },
+      {
+        "part": "Part V — The Reach of Explanation",
+        "posts": [
+          "no-one-has-shown-we-are-universal",
+          "explicable-but-not-to-us"
+        ]
+      }
+    ]
+  },
+  "the-consciousness-sequence": {
+    "title": "The Consciousness Sequence",
+    "summary": "What experience is, why it evolved, and what would show it in a machine.",
+    "parts": [
+      {
+        "posts": [
+          "consciousness-explained",
+          "beyond-consciousness-explained",
+          "why-zombies-dont-evolve",
+          "hard-to-explain-is-not-free-to-vary",
+          "the-consciousness-detector-we-dont",
+          "consciousness-inside-the-level",
+          "the-substrate-of-experience",
+          "the-biology-before-consciousness",
+          "the-second-evolution-of-consciousness",
+          "the-ai-welfare-trap"
+        ]
+      }
+    ]
+  },
+  "the-ai-and-work-sequence": {
+    "title": "The AI and Work Sequence",
+    "summary": "What happens to skill, credentials, authorship and discovery when AI makes output cheap.",
+    "parts": [
+      {
+        "posts": [
+          "programming-after-programming",
+          "the-collapse-of-proof-of-work-credentials",
+          "the-provenance-fallacy",
+          "the-human-premium",
+          "what-a-proof-used-to-prove",
+          "the-end-of-the-world-as-we-know-it",
+          "intelligence-moves-the-bottleneck",
+          "four-hundred-million-tokens-of-quantum"
+        ]
+      }
+    ]
+  }
+}
