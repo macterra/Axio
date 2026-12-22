@@ -28,7 +28,7 @@ b=1/n^2+\frac{225}{32s_0^3},\qquad
 Q(v)=\frac{9}{40}(b-v^2)^{-3/2}.
 $$
 
-Choose M nearest Q at the base speed. Invert Q at M + 1/64 on its positive branch and round the speed up to a multiple of the inverse fourteenth power of n, taking the first grid value whose period ratio reaches the target, obtaining vₒ. Launch R along the positive horizontal ray at s₀ with V vertical upward at speed vₒ. Denote initial outer angular momentum by H = s₀vₒ.
+Choose M nearest Q at the base speed. Invert Q at M + 1/64 on its positive branch and round the speed to a multiple of the inverse fourteenth power of n, obtaining vₒ. Break ties downward. Launch R along the positive horizontal ray at s₀ with V vertical upward at speed vₒ. Denote initial outer angular momentum by H = s₀vₒ.
 
 Let q = L+2Hᵦ be the unsigned tape value, with L the first cell and Hᵦ the second. Let J denote a positive quarter turn in this paragraph. Round √2−1 to a multiple of the inverse tenth power of n to obtain t. Put
 
