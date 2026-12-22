@@ -454,6 +454,7 @@ def generate_papers_index(papers_metadata):
             'GUC-Specification.html',
             'Rational-Finite-Excursions.html',
             'Gravitational-XOR.html',
+            'Gravitational-NAND.html',
             'WGUC-3P-Specification.html',
             'Angular-Two-Bit.html',
             'Escape-Period-Bound.html',
