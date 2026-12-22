@@ -451,6 +451,8 @@ def generate_papers_index(papers_metadata):
             'Permanent-Restoration.html',
             'Escape-Reversals.html',
             'CWGUC-3P-Proof.html',
+            'CGUC-3P-Fixed-Orbit.html',
+            'CGUC-3P-Detector-Density.html',
         ]),
         ('noetherian', 'The Noetherian Series', [
             'Noetherian-Stack-Reversal.html',
