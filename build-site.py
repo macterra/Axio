@@ -240,6 +240,14 @@ def process_post_file(src_path, dest_path, slug_to_id, post_metadata, localized_
         if title_html:
             title_html = f'<header class="post-header">\n{title_html}</header>\n\n'
 
+    # Link a sequence index post to its Memeplex collection, if published
+    footer_html = ""
+    did = get_sequence_did(src_path.stem)
+    if did:
+        footer_html = (f'\n<p class="memeplex-did">Memeplex collection: '
+                       f'<a href="{MEMEPOOL_BASE}{escape(did)}">'
+                       f'<code>{escape(did)}</code></a></p>')
+
     # Wrap content in proper HTML structure with CSS
     wrapped_content = f"""<!DOCTYPE html>
 <html lang="en">
@@ -263,7 +271,7 @@ def process_post_file(src_path, dest_path, slug_to_id, post_metadata, localized_
         <div class="back-link"><a href="../publications.html">← Back to Publications</a></div>
     </div>
     <article>
-{title_html}{content}
+{title_html}{content}{footer_html}
     </article>
 
     <!-- KaTeX JavaScript -->
@@ -330,6 +338,7 @@ def convert_markdown_to_html(markdown_content):
 MEMEPOOL_BASE = 'https://4tress.org/memepool/p/'
 
 _memeplex_dids = None
+_sequence_dids = None
 
 def plain_subtitle(text):
     """Flatten markdown in a subtitle line (links, bold) to plain text for index and search display."""
@@ -344,6 +353,15 @@ def get_memeplex_did(stem):
         did_path = Path('papers/memeplex-dids.json')
         _memeplex_dids = json.loads(did_path.read_text(encoding='utf-8')) if did_path.exists() else {}
     return _memeplex_dids.get(stem)
+
+def get_sequence_did(post_id):
+    """DID of the Memeplex collection of a sequence index post, from posts/memeplex-sequences.json."""
+    global _sequence_dids
+    if _sequence_dids is None:
+        manifest_path = Path('posts/memeplex-sequences.json')
+        sequences = json.loads(manifest_path.read_text(encoding='utf-8'))['sequences'] if manifest_path.exists() else []
+        _sequence_dids = {seq['post']: seq['did'] for seq in sequences}
+    return _sequence_dids.get(post_id)
 
 def process_paper_file(src_path, dest_path):
     """Convert a markdown paper to HTML with proper styling (dark theme)"""

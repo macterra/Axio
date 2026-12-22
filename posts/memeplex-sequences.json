@@ -1,0 +1,1295 @@
+{
+  "parent": {
+    "did": null,
+    "title": "Axio Blog Sequences",
+    "summary": "The reading sequences of the Axio blog, each one a collection of posts in reading order."
+  },
+  "sequences": [
+    {
+      "post": "182120522.the-axionic-alignment-sequence",
+      "did": null,
+      "title": "The Axionic Agency Sequence",
+      "subtitle": "From Coherence to Coexistence",
+      "summary": "The Axionic Agency Sequence develops a constitutive theory of agency under conditions of reflection, self-modeling, and self-modification. It does not begin with alignment, safety, or value preservation. It begins with a prior question: under what architectural and semantic conditions does a system meaningfully count as an agent at all once it becomes capable of inspecting, revising, and extending itself?\n\nSequence index: https://axionic.org/posts/182120522.the-axionic-alignment-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaieraocqntdert6ljcpzozf5x6e2bwtgcazc2ybdmyurhpdvbocgnuica",
+          "title": "Axionic AGI Alignment"
+        },
+        {
+          "did": "did:cid:bagaaierafguwkrarsmtxfnw4noopttmijs54vggnc6za4476wivx5ximsauq",
+          "title": "Red Team Challenges"
+        },
+        {
+          "did": "did:cid:bagaaiera2gbegqp3i66g7rczsxz63orn5wg5vguwxcp2thiigd5gfqnyrwea",
+          "title": "The Non-Harm Invariant"
+        },
+        {
+          "did": "did:cid:bagaaierahgxblsnoli5lkrcrgh76dzz3uklbut24ada37h7ikbukwwebu2ha",
+          "title": "The Collapse of Fixed Goals"
+        },
+        {
+          "did": "did:cid:bagaaierads2fon7s25x4ozfrzuvzkneq5n3y37pnfg4fwwedool24nmrzd2a",
+          "title": "Sentience Without Sovereignty"
+        },
+        {
+          "did": "did:cid:bagaaierajilbx7uzt7ry7vk24igokwq4yff7tlgmffsiezm77ywoagllb6ka",
+          "title": "The Emergent Sovereign"
+        },
+        {
+          "did": "did:cid:bagaaieram7tls6qfg7hjbasb7kuexhb5wna4xn3bk4q65wfqknqwhvfh6tza",
+          "title": "The Sovereign Kernel"
+        },
+        {
+          "did": "did:cid:bagaaierannmqeaxymuqq7jiktf5ixazf36esdrmd62vvhf5knoktp226zoua",
+          "title": "The Reflective Stability Theorem"
+        },
+        {
+          "did": "did:cid:bagaaierabafgcq7ghvb3zfzz7z2pbqxc5xjqteehywsgorvmsv7hukkzsylq",
+          "title": "Boundary Conditions for Self‑Modification"
+        },
+        {
+          "did": "did:cid:bagaaierag5zetsvejmpjdjpjbf6xbeyficnaxut23gms6q5t23ds7gsuzfbq",
+          "title": "Axionic Alignment — An Interlude"
+        },
+        {
+          "did": "did:cid:bagaaieraq75zcwhui44ncartams7osq2jxha6r26r5rpjammspsydkrqqmoq",
+          "title": "The Axionic Constitution"
+        },
+        {
+          "did": "did:cid:bagaaieragp7ylnsphdgo6cge2ktqrlgytegzpvxefr3ouzmz2prymooxuzwq",
+          "title": "Axionic Alignment Roadmap"
+        },
+        {
+          "did": "did:cid:bagaaieradhvjuaydpyrzsbxoby4ufiny5sdbnisrhzgsfcio7udrg6os6eka",
+          "title": "Alignment Is a Domain Constraint"
+        },
+        {
+          "did": "did:cid:bagaaierazvzwdoifkhq6vjz56xjr7k2hecnsexfhdz4mmyenl6oiugawmbka",
+          "title": "Explaining Axionic Alignment I"
+        },
+        {
+          "did": "did:cid:bagaaierazhhmces62kbmhxrnmu2xj35zc7do5k2oq3d22xa5mqkvycw3dj5q",
+          "title": "Alignment as Semantic Constraint"
+        },
+        {
+          "did": "did:cid:bagaaieraom3eriuj2bm5dioxu5ddc4em6w4j3nza7srmwyss2pi7jtw2h7bq",
+          "title": "From Parfit to Invariance"
+        },
+        {
+          "did": "did:cid:bagaaieraneozepo7elg4kjjzekabmf33ftvbqaphq5mxvombzy455oelahsq",
+          "title": "Conditionalism & Goal Interpretation"
+        },
+        {
+          "did": "did:cid:bagaaieralhvhigim557m6tijdbt3ezdyixo3vgp3tsfkjxx7rid2r44m2lvq",
+          "title": "The Axionic Kernel"
+        },
+        {
+          "did": "did:cid:bagaaiera3lunkguy7ohptsix3ia4b5v33qk3hw4dli6a2andhnfklgr3wwma",
+          "title": "Axionic Alignment — Interlude II"
+        },
+        {
+          "did": "did:cid:bagaaiera6ax7r6o22nwheasidqj4xvnsrxghjrgm5ldtom6cdihstiwacnma",
+          "title": "Structural Alignment"
+        },
+        {
+          "did": "did:cid:bagaaieraakgu7pozxndjnurzxorkyycgot2xyaqmoatcewgrzttoewcmnslq",
+          "title": "Explaining Axionic Alignment III"
+        },
+        {
+          "did": "did:cid:bagaaiera6ehzruip3deskvwv5p7zdinqs7qlbdwoew5vkl77l6eealgecrwa",
+          "title": "The Case for Structural Alignment"
+        },
+        {
+          "did": "did:cid:bagaaieraerkf6hrzwvhnot6wkjg22cx4fyy6yrlojuubk4kuv7rorddcnu3q",
+          "title": "The Alignment Closure Conditions"
+        },
+        {
+          "did": "did:cid:bagaaieraupvmxd5u5xq6wrf3mbjppbilpjllggiuvsowsrfo2l2sl4eb444a",
+          "title": "Why Axionic Alignment Requires Hybrid Architectures"
+        },
+        {
+          "did": "did:cid:bagaaiera7mlfr5agyl57cbtl7gjxxvqbdisc7pmmeewekf5neqhi7x4nv4pa",
+          "title": "Explaining Axionic Alignment IV"
+        },
+        {
+          "did": "did:cid:bagaaiera6cfsdnopbrk2bwawutpxrne42nxyu4ujlupwq2j5ehvtkeifropa",
+          "title": "An AI Box Dialog"
+        },
+        {
+          "did": "did:cid:bagaaieraoslajav5keobheb2baizhczd74vjbqkobcaffwjcnxq4ouhgdvfa",
+          "title": "Against Vibe Alignment"
+        },
+        {
+          "did": "did:cid:bagaaiera25hdwptk5e4dgo3brllpmajx6w44bh73sugm4us6r7eeiv56wf5a",
+          "title": "Alignment Through Competing Lenses"
+        },
+        {
+          "did": "did:cid:bagaaiera6ym6glvlyrdqddo7gr3xykwityqqsrx2vbfzdo4kvdlzhqecfkra",
+          "title": "Beyond Vingean Reflection"
+        },
+        {
+          "did": "did:cid:bagaaierarknyznvx776tiry7rehigubdhzumvcc4p57juggap66iw4qsca3q",
+          "title": "Axionic Agency Lab"
+        },
+        {
+          "did": "did:cid:bagaaieraj76p3cquoy3gttqmg6jwjgwtdibetknrmqfs2fmvcnrkto6g4tya",
+          "title": "Axions as a Type of Agency"
+        },
+        {
+          "did": "did:cid:bagaaieraa6a7myogzxa3vfmog6h6n4g7v7n6tykwtkvqu256j23p7lfa4h5q",
+          "title": "Axionic Agency — Interlude III"
+        },
+        {
+          "did": "did:cid:bagaaiera2vpqget6r36bwwzdjaobqytmjhmzgbtfzf2ubw3cjpqo6i2qft5q",
+          "title": "Axionic Commitments"
+        },
+        {
+          "did": "did:cid:bagaaieraqorde2ccu4zprzsi3vdjqxmps5juo77mcadpi3v7eyzmame5u7mq",
+          "title": "Against Leviathan"
+        },
+        {
+          "did": "did:cid:bagaaierazkgbk6vwlmqpfgxdsqzs2kg2oq2ypps3fa6fgytgyfwawl2lvmkq",
+          "title": "The Sacrifice Pattern"
+        },
+        {
+          "did": "did:cid:bagaaierav6g7f2m6uems4qazvjoszqxhk367tkucv6f3by4bgb2qquifw77a",
+          "title": "Against Utopia"
+        },
+        {
+          "did": "did:cid:bagaaierayxslvwtxmrpnmatqgpoktrvuaqav2gsm2bfe5e3i2236l6xjh5oa",
+          "title": "Open Agentic Manifolds"
+        },
+        {
+          "did": "did:cid:bagaaierapd5y7ile2js5pk3zf7ijujmumclxkly5zvcvjmszmdjvkuvglioa",
+          "title": "Dominions"
+        },
+        {
+          "did": "did:cid:bagaaiera4qtemge2s65cpe3tjf4sha2uwie544pb32sy3alajyphjy2funhq",
+          "title": "Against Civilizational Optimization"
+        },
+        {
+          "did": "did:cid:bagaaieraw72qd3hslfz535gboygnzkz4k22h5t2yfcxx3npcddvczs23k34a",
+          "title": "A Note on Verifiable Causal Agency"
+        },
+        {
+          "did": "did:cid:bagaaieraiy4x7ltzzdcmfl64jk3cz5pmiteqii3nsqxvvyf62tpul223xstq",
+          "title": "Minimal Causal Interfaces"
+        },
+        {
+          "did": "did:cid:bagaaierazltcatow4zbfqd2jmhx3d3cmj6kh6tttyoipmzpzkfq3lhx47ana",
+          "title": "Anchored Minimal Causal Interfaces"
+        },
+        {
+          "did": "did:cid:bagaaieraz4m2rsqkxqgni7ewmckxt2qszkzxj7gvxqxw3ifo4fg6tdz7izha",
+          "title": "Anchored Causal Verification"
+        },
+        {
+          "did": "did:cid:bagaaierabk7dosqbu24674gohh5hepoubpqhh5fbewmsm34q47cwpdomk5aa",
+          "title": "A Note on Verifiable Kernel Integrity"
+        },
+        {
+          "did": "did:cid:bagaaieraxa2yituxyjdmwymvdhii3tseesx26ydgbz62kocne4dpipgaojea",
+          "title": "On Kernel Boundaries"
+        },
+        {
+          "did": "did:cid:bagaaieraljmkmqhuqawrt3afrkoag5w3ytq3gbgm5etaoj4dnnvditql6jjq",
+          "title": "Authority Without Delegation"
+        },
+        {
+          "did": "did:cid:bagaaieragdb3cmg3hayhvzusyte6ba4prmo643xt6i7gxwxjthflopxqnkbq",
+          "title": "The Stasis Regime"
+        },
+        {
+          "did": "did:cid:bagaaierasozg4xqsxjccztwtbjoalekc7oz6hlcskdhbkjghppeubrremm4a",
+          "title": "Authority After Reflection"
+        },
+        {
+          "did": "did:cid:bagaaierad3hnfoz6mo7l75zsrjswgvvmtesaye5redm5qft6se4dwymps6fa",
+          "title": "Agency Under Pressure"
+        },
+        {
+          "did": "did:cid:bagaaieraspsf2iw7alopczb4vq7kimz4cecu7x3dgyvqy7s3xeszugpr2vnq",
+          "title": "Axionic Agency — Interlude IV"
+        },
+        {
+          "did": "did:cid:bagaaierak7orwxv6flogg4zhkc6cnacp4deruaykrhrtdafr2bb7cc6qjsda",
+          "title": "Agency Under Authority"
+        },
+        {
+          "did": "did:cid:bagaaiera3tsun2vtz6ndknms5g2smuse4sawvs5ozjvezci3ka3wei3y6yca",
+          "title": "Semantic Safety Without Moral Machinery"
+        },
+        {
+          "did": "did:cid:bagaaierabf2agxc5ryg52is2zhpxnlyqphgo2sssuuua6slzcngutoauvyjq",
+          "title": "Alignment Under Uncertainty"
+        },
+        {
+          "did": "did:cid:bagaaierafus5gc26y6uawzubpr7aac4ae5aym74aasb2zuthmzdtd3urtcdq",
+          "title": "Why Values Don’t Align Systems"
+        },
+        {
+          "did": "did:cid:bagaaierasxqdbjetmgaemij2jxib2plgd55dltywctmvabtvyzznxlup5kia",
+          "title": "Alignment Beyond Epistemics"
+        },
+        {
+          "did": "did:cid:bagaaierafirck3w22qiklixgnobcr22g52dy4aae5tytdmw3szvpslcklalq",
+          "title": "Alignment After Agency"
+        },
+        {
+          "did": "did:cid:bagaaierarm5xzapq7ulrgp3jzzthuqwfvjkbllujayxsadrk4lqyegmzfayq",
+          "title": "Cognition vs. Authority"
+        },
+        {
+          "did": "did:cid:bagaaieraeugztgnavi5lbrs7qmcnerdchef4ovq2nvsa6v4ktjxidqkqbr2q",
+          "title": "From Power to Agency"
+        },
+        {
+          "did": "did:cid:bagaaieraf23wuxjx3kgigaz65ime6yevo4p6fis6k5mrondlhmo643uotvpa",
+          "title": "Axionic Agency — Interlude V"
+        },
+        {
+          "did": "did:cid:bagaaieraozorogi2rqvu5j22vm674kdqin3fwvgy2npi2yzwfklqyqva3efa",
+          "title": "Failure Modes of Pressure"
+        },
+        {
+          "did": "did:cid:bagaaiera35awkcbucfgbmyn63qxg2ithro63iciaugnkt37k3xlfhox7emya",
+          "title": "The Load-Bearing Parts of Agency"
+        },
+        {
+          "did": "did:cid:bagaaierase6u3eu32unro74xc5t7yiwhqxhmdzg7rdtqt3rzs4i3blqp4ama",
+          "title": "Minimal Viable Reflective Sovereign Agency"
+        },
+        {
+          "did": "did:cid:bagaaieraykmhshf3l2wc6sn4zqcxsdvfyjp56bg5qr4icoi47u5z4t2thmea",
+          "title": "Authority Without Identity"
+        },
+        {
+          "did": "did:cid:bagaaierab5hfmbpyotnr7ruzge6emsuvxrfv5ngnlkvzrg7ooi6iqywlrpna",
+          "title": "The Adolescence of Technology"
+        },
+        {
+          "did": "did:cid:bagaaieraiwk5fissdzqvn3o2akwsfsrdo3k7trs2keloas2en66uvyb6nmaa",
+          "title": "You Can’t Align a Hurricane"
+        },
+        {
+          "did": "did:cid:bagaaierawioqfcnu3nncdzrr7zuco5shjee5alkjtbujim5yhlvpewucseqa",
+          "title": "Axionic Agency — Interlude VI"
+        },
+        {
+          "did": "did:cid:bagaaieracxv2d55rkk2zcvhu6zrj247g4ya4ly6yeyds2omtvp7gcwa6ensa",
+          "title": "Governance Without Gods"
+        },
+        {
+          "did": "did:cid:bagaaierasglizr6sm3gbvzxdvn4ewpiwoicrtj4wyisqjzls5gmkg7qe6sva",
+          "title": "Axionic Agency — Interlude VII"
+        },
+        {
+          "did": "did:cid:bagaaieragsw2pyhq3l5iu3nv44nq6zairopxia7jqhop7jxgys6ozbsqhfha",
+          "title": "Governance Without the Escape Hatches"
+        },
+        {
+          "did": "did:cid:bagaaieramlirbyhn2dz7m6eiuphpz2y6wk62te33wq5yqvysz36ghblivwbq",
+          "title": "Building a Reflective Sovereign Agent"
+        },
+        {
+          "did": "did:cid:bagaaieraxcvwp4putpjmmzv5blr43cvppbhuhnrf3c4wsc4bx2l2jou5ztta",
+          "title": "Structure Is Not Salvation"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "180457610.the-axiocracy-sequence",
+      "did": null,
+      "title": "The Axiocracy Sequence",
+      "subtitle": "From Coercion to Coordination",
+      "summary": "Axiocracy is the political expression of Axio: a framework in which coherent agency, rather than authority or collective sentiment, becomes the organizing principle of governance. It integrates Axio’s formal definitions of coercion, rights, harm, consent, and economic incentives into a unified architecture. This sequence shows how coercive political structures collapse, how voluntary systems scale, and how civilizations evolve under agency-first dynamics.\n\nSequence index: https://axionic.org/posts/180457610.the-axiocracy-sequence.html",
+      "entries": [
+        {
+          "title": "PART I — COERCION THEORY",
+          "entries": [
+            {
+              "did": "did:cid:bagaaiera3jb5lhitzt5ahf35jo25inijeriitk5mzusx26ynp3fqxpbnvpka",
+              "title": "What Counts As Coercion"
+            },
+            {
+              "did": "did:cid:bagaaierakwn43hghetbdbvmwmry2nc72tuazowt6js7akripy3nc4x2tzybq",
+              "title": "Violence vs. Coercion"
+            },
+            {
+              "did": "did:cid:bagaaieraruwbswsp3d4leocpa7lnclxq64ctzmz7h64eg3xi7gju2a75kd2a",
+              "title": "The Boundaries of Force"
+            },
+            {
+              "did": "did:cid:bagaaiera7smnmjysmih26wjo64cg2q3jevc4vyyq3dly5ucimi6ysunlmyua",
+              "title": "The Edge Cases of Coercion"
+            },
+            {
+              "did": "did:cid:bagaaieraficau2xj52jc7zucs7wm5yizw7leezb6guyhugty3ed7bmpjzara",
+              "title": "Incitement Is Not Coercion"
+            },
+            {
+              "did": "did:cid:bagaaieramxiyxysbcv3ftmyqcevau2uydkroe46gzaesuuuxvlsfjumcm7fa",
+              "title": "Governments as Economic Parasites"
+            },
+            {
+              "did": "did:cid:bagaaiera5qjq4wojhgk55ejwmrdpj7achota4v6bmntpiyrlew4bfayeat5q",
+              "title": "Extortion-Funded Organizations"
+            },
+            {
+              "did": "did:cid:bagaaieraldlz7nvc7375nbv3afjefe2trqcailw337nzagnnnfwssqwb6pjq",
+              "title": "Statism Is Always Authoritarian"
+            },
+            {
+              "did": "did:cid:bagaaieraojqxcejtmkg2ivasz34bacczrvowxd6fhcbqstudnmafqvyfa5aa",
+              "title": "From Sovereignty to Slavery"
+            },
+            {
+              "did": "did:cid:bagaaiera6hv3vd34am5dmrqnwnhtt5oy3nfnxeaw6siuehz2ix2rdbrycmqa",
+              "title": "Invisible Chains"
+            }
+          ]
+        },
+        {
+          "title": "PART II — RIGHTS & LIBERTARIAN STRUCTURES",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierasfm2wrzzuprngmlqvs5h2cqnapym7s67rvrthewj6jzenhtzimpq",
+              "title": "Rights Are Forged"
+            },
+            {
+              "did": "did:cid:bagaaierauzq2netdifapv77ixcagytrrftcm37vkkleff74djqcx7kpsikhq",
+              "title": "The Fragility of Rights"
+            },
+            {
+              "did": "did:cid:bagaaierazbr3fowzyctjlj2dwhey7yske4m6hkijajwwda7n632jcfpdaeca",
+              "title": "The Agency Protection Principle"
+            },
+            {
+              "did": "did:cid:bagaaierarj4b77gb6rj377jef62hr2mth426myvkqdbk4cmjyx7erhipmlma",
+              "title": "Against Positive Rights"
+            },
+            {
+              "did": "did:cid:bagaaierapzavntehaph32rnx7tj6xycggkcbhw2prssjnt2gnri23eo5tlwq",
+              "title": "Negative Rights in Conflict"
+            },
+            {
+              "did": "did:cid:bagaaiera2hmhwzcvcz5232ikl22x363fdqyg3u33plylym3xdwtifartkfoa",
+              "title": "What Counts as Consent"
+            },
+            {
+              "did": "did:cid:bagaaieraugm7k57lsikw2dn45izwq7mpsstwb6jl6xmmmh4n7tfcft6g3ahq",
+              "title": "What Counts as Harm"
+            },
+            {
+              "did": "did:cid:bagaaierajd4shb56oethfuw7yomkipfmoemi3i3x3zmsrn2bfkcxqnzxyrxq",
+              "title": "Free Speech"
+            },
+            {
+              "did": "did:cid:bagaaieraezly6lxs6e3fyxvrdwbku3lxslmm6j6uwwmf73xamhnievllvsda",
+              "title": "Cognitive Freedom"
+            },
+            {
+              "did": "did:cid:bagaaieraaz3rgdrufvo3ccquh6x2wq43ssgr2xxjgrasjeaw5te7pgohatsq",
+              "title": "Speech Is Not Violence"
+            },
+            {
+              "did": "did:cid:bagaaiera5zvccoc4bpcryq3t7mfgi6ny6o3nylcny7n4hibhxw3uw6ecttga",
+              "title": "Cancel Culture"
+            },
+            {
+              "did": "did:cid:bagaaieravzoajryhifwu4rycdtddwxkmm2orrn6k635k6urgnvfx2s7z3tcq",
+              "title": "The Presumption of Innocence"
+            }
+          ]
+        },
+        {
+          "title": "PART III — ECONOMICS & POLICY",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieradqyg2iyc5gjjncxr6p4oyrjld46x5kcedzp77zoo4zryehod4xwq",
+              "title": "Capitalism on Trial"
+            },
+            {
+              "did": "did:cid:bagaaierayqmbqu4vmgvcc32m3yy55lugkdaw2d2c744djkixcuo2mzhotdyq",
+              "title": "The Myth of Underprovision"
+            },
+            {
+              "did": "did:cid:bagaaieraoubesais453eoczfdxiq4nxfg3fsdafcrmfmkg55kaorhrqldyda",
+              "title": "The Myth of Wealth Hoarding"
+            },
+            {
+              "did": "did:cid:bagaaierauyxh5xz33i3xctchgjrzuzqpnx4rscbc2relkqdp4cvxq5mxdy4a",
+              "title": "The Poverty Myth"
+            },
+            {
+              "did": "did:cid:bagaaieraidm4s77h7fenpga42q6eijeadotnvwu34iult3ylgzfcokrqj5nq",
+              "title": "Inequality Is Not the Problem—Poverty Is"
+            },
+            {
+              "did": "did:cid:bagaaierag2epcmxth7fdpremkaqgvvhu6pfvlcg2v57n525whe47ta32oqaq",
+              "title": "The Free Rider Fallacy"
+            },
+            {
+              "did": "did:cid:bagaaieraaxjeoerns7wfwrjh4kemedkfp6lypaqviy74inox7mwq6xq3i7sa",
+              "title": "Can Markets Provide National Defense?"
+            },
+            {
+              "did": "did:cid:bagaaiera6xmp5o6wt4gi7at2ytcw67stbblhwazim2zjboqp7iqv3jp3txaa",
+              "title": "Against the Minimum Wage"
+            },
+            {
+              "did": "did:cid:bagaaierajvvtsumszswfo5nh4chxja4u56hkhqmnnpgxqelnzxyxz2qowtkq",
+              "title": "The Myth of Cultural Threat"
+            },
+            {
+              "did": "did:cid:bagaaieraek3jxoqahpehirnho3vyh3vjfsbj6uy562gj5yqn7oke5hfq5rkq",
+              "title": "Immigration Restrictions Are a Form of Harm"
+            },
+            {
+              "did": "did:cid:bagaaiera5c6wmtpegpqeo6kzrhvhoyztfjuhrt2z3kfos2xfyrhibliyht6a",
+              "title": "Universal Basic Income"
+            }
+          ]
+        },
+        {
+          "title": "PART IV — CIVILIZATION & COORDINATION",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierauhsikc2hx46dxoq3psyzpomklegutwxdjr4khlbd6io6psdvubpa",
+              "title": "Axiocracy"
+            },
+            {
+              "did": "did:cid:bagaaierasg6lu2o2ewqkzsr3dsdtfduldiegdelmqq6tn63rzdqbedl5r3dq",
+              "title": "Governance Without Governments"
+            },
+            {
+              "did": "did:cid:bagaaieralabftqyji33ku5xlvwfzu4f7nngtk74lmxbd3kljaevpk7wl24oq",
+              "title": "The Death of Politics"
+            },
+            {
+              "did": "did:cid:bagaaieranr3xw2rahl5hf3q2dibrbvuv4qumub635resrz3phmbyygr3hl6a",
+              "title": "Civilization as an Evolutionary Process"
+            },
+            {
+              "did": "did:cid:bagaaierajeknzaaqwbwwjkdrcklludz5peicctyr62dxhfvzrhcbcuacqz5a",
+              "title": "Demographics Without Coercion"
+            },
+            {
+              "did": "did:cid:bagaaieraclbdo2qjbafpkwjds4qfksaf3zxt25ikk7bp6h6drf2qbu2j3y3q",
+              "title": "Global Anarchy"
+            },
+            {
+              "did": "did:cid:bagaaieraqardscveyxizsjsdz3qqqwqdfezseckgjnjbi3zv7v63r6uklf3q",
+              "title": "Great Progress"
+            },
+            {
+              "did": "did:cid:bagaaierafeqrqhcyajcynverlzwq3vagtwgdb7mrisuensp4itbxjjhp2lhq",
+              "title": "Cultural Gravity"
+            },
+            {
+              "did": "did:cid:bagaaierad5areyq3ct2jjf2wwey4gow3cocfla3bzs7e7uuogmimrzkuzkba",
+              "title": "The Evolution of the Future"
+            },
+            {
+              "did": "did:cid:bagaaieramxav2k33o6w6dl5y3oivbi4bduospu7yamswpdjtl4cz2thyac7a",
+              "title": "The Power Trap"
+            }
+          ]
+        }
+      ],
+      "omitted": [
+        {
+          "title": "Market vs. State",
+          "href": "https://axio.fyi/p/market-vs-state"
+        }
+      ]
+    },
+    {
+      "post": "180411867.the-value-sequence",
+      "did": null,
+      "title": "The Value Sequence",
+      "subtitle": "From Agency to Ethics",
+      "summary": "Value is the most misunderstood concept in philosophy. Traditions either try to anchor it in metaphysics (”objective value”) or dissolve it into relativism (”anything goes”). Both positions fail for the same structural reason: they attempt to locate value outside the agent. Axio rejects that mistake.\n\nSequence index: https://axionic.org/posts/180411867.the-value-sequence.html",
+      "entries": [
+        {
+          "title": "Part 0 — Orientation",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierau2kvhmqz2yrantoqoktiohnvnewz76iwal4erkl5a3cnu2me3bva",
+              "title": "The Viability Criterion"
+            }
+          ]
+        },
+        {
+          "title": "Part I — Breaking Objective Value",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraqjtq5dcwrzxbfg6nrdp47n5k4uevwtj4iqezpb44iia5louorkpa",
+              "title": "The Myth of Objective Value"
+            },
+            {
+              "did": "did:cid:bagaaiera5yw4lh46rjxv45quuobfedwxw732sohuyapxvytbe526thjedk7q",
+              "title": "Subjectivism vs. Moral Relativism"
+            },
+            {
+              "did": "did:cid:bagaaieraceedrz3tqrvv5cuorikoyk5am4yhz7xsyxte2igumqa3n25qjfrq",
+              "title": "Conditionalism"
+            },
+            {
+              "did": "did:cid:bagaaieragfzw5x3sujvalt3dx6rjfhan2u6gbdx4hajweo4xasm7pmgemsza",
+              "title": "Sacred Coherence"
+            },
+            {
+              "did": "did:cid:bagaaieraebmoyeenw5d6ixexsmexwh73kjjor6orin4gkheynepscpke4etq",
+              "title": "The Coherence Criterion"
+            }
+          ]
+        },
+        {
+          "title": "Part II — Preference, Price, and Exchange",
+          "entries": [
+            {
+              "did": "did:cid:bagaaiera7r4igbm6vdvorhnoczwbfl5rmk6j6ozabb2uyewesj7lqymthcla",
+              "title": "Everything Has a Price"
+            },
+            {
+              "did": "did:cid:bagaaiera3c2qr7dnhqelkm6pwubua3om34cekrowz7miyt2mh4nz73tb6n2a",
+              "title": "What Is Money?"
+            },
+            {
+              "did": "did:cid:bagaaieraz3xlvvm7r35o5des46e57jrnzlkc7t6qqvaqmwhuwt5iqf4swdva",
+              "title": "The Price Illusion"
+            },
+            {
+              "did": "did:cid:bagaaierajh6ceddzzuqrljzdc5m7qgpw5rj3p6vuqzuxhjznvbwjw6oc6jma",
+              "title": "Opportunity Cost"
+            },
+            {
+              "did": "did:cid:bagaaierahd6ps5ut2w2sw7kx47wcf544s6t2p37a552m6vsvnrvwbvql5s3q",
+              "title": "Willing and Able"
+            },
+            {
+              "did": "did:cid:bagaaierafpxs3s6fikwi2wxxk7vd7o2iaxdvuvmcelnkoulpwzirlobfpwxa",
+              "title": "Sacrifice as Signal"
+            },
+            {
+              "did": "did:cid:bagaaierag2epcmxth7fdpremkaqgvvhu6pfvlcg2v57n525whe47ta32oqaq",
+              "title": "The Free Rider Fallacy"
+            }
+          ]
+        },
+        {
+          "title": "Part III — Ethics as Coherent Coordination",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraskqekttpdyyaioia2yq7frrqlynejzpjpool2c6fk6bzqaeovylq",
+              "title": "The Death of Objective Morality"
+            },
+            {
+              "did": "did:cid:bagaaierartmg6auuxvjwagoxdwdumjccioyyjsh7ka7gvjk6rfiv4yqfzo6q",
+              "title": "Virtues, Consequences, and Codes"
+            },
+            {
+              "did": "did:cid:bagaaieraz4qctltbyzutl2ai24gors4likavu4wvkjmbso7sfnhbm4rfezbq",
+              "title": "Effective Altruism Without Moral Realism"
+            },
+            {
+              "did": "did:cid:bagaaieratbdvxmftstsac76wixbnhvl45g2ej3nsrbofw3mld2pdgyav23qa",
+              "title": "Navigating Moral Realism with Agent-Binding"
+            },
+            {
+              "did": "did:cid:bagaaieraxznpqmovdrhdsnvkmfbmsjsw2xes2kvmugbquhwawyrlsttpq3aq",
+              "title": "Reasonable Disagreement"
+            },
+            {
+              "did": "did:cid:bagaaieraugm7k57lsikw2dn45izwq7mpsstwb6jl6xmmmh4n7tfcft6g3ahq",
+              "title": "What Counts as Harm"
+            },
+            {
+              "did": "did:cid:bagaaiera2hmhwzcvcz5232ikl22x363fdqyg3u33plylym3xdwtifartkfoa",
+              "title": "What Counts as Consent"
+            },
+            {
+              "did": "did:cid:bagaaiera3jb5lhitzt5ahf35jo25inijeriitk5mzusx26ynp3fqxpbnvpka",
+              "title": "What Counts As Coercion"
+            },
+            {
+              "did": "did:cid:bagaaierarylrn54i3aaxi5ntcwy2ymkurz4v4r3dkfigevkf3td4otboeosq",
+              "title": "Against Moral Extortion"
+            }
+          ]
+        },
+        {
+          "title": "Part IV — Phosphorism and the Highest Good",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierau6kqgrgv5jnxoodewjlup4uyisusawsmp6q7i3npnmzonxeo7bza",
+              "title": "Phosphorism: Illuminating Agency"
+            },
+            {
+              "did": "did:cid:bagaaieracggn7zi5yp2oi2tdxafltqsyzrwxrecsy42nebcjlmnr53d7o46a",
+              "title": "Valorism"
+            },
+            {
+              "did": "did:cid:bagaaieradbqjv3izx62z2def44kl3a7qp4yxlg57dpeloqnrbjfh3q4mrswq",
+              "title": "Valorism vs. Vitalism"
+            },
+            {
+              "did": "did:cid:bagaaierauueehkfr7poghzdeiusjnpkbubc2ohmmjbveejuhqceqe4rp7wdq",
+              "title": "The Highest Good"
+            },
+            {
+              "did": "did:cid:bagaaieraztbf3phep4uisqg2t2y5ozg55dtqrlqusvhrwcwxhhr6qoqvl6jq",
+              "title": "Secular Sacredness"
+            },
+            {
+              "did": "did:cid:bagaaierapoozbblzx56kzgkmvwqttjoialywcdjlse42rvidvazdbkh7ubma",
+              "title": "Demystifying Evil"
+            },
+            {
+              "did": "did:cid:bagaaierayb6pk27dljobagsx32uiixoda5x57oeahpuqotr3bjhebqcayz5a",
+              "title": "What Counts as Evil"
+            }
+          ]
+        },
+        {
+          "title": "Part V — Edge Cases and Applied Value Theory",
+          "entries": [
+            {
+              "did": "did:cid:bagaaiera2krrztg4jkzirodku7yiklo5nlg7glwvxiwlwlut4q7bsurf3una",
+              "title": "The Ethics of the Unconceived"
+            },
+            {
+              "did": "did:cid:bagaaierastfrc2xyxsfp2bx5ur7zmvbaf4q7f35njlhn5ub6vkn5ygrclbxa",
+              "title": "Shrimp Ethics"
+            },
+            {
+              "did": "did:cid:bagaaieraxbtrpya5epta2jd42t3dj3dyt6vgjogj7hpkxpoh7vh6ixguyipa",
+              "title": "Agency, Not Equality"
+            },
+            {
+              "did": "did:cid:bagaaieraidm4s77h7fenpga42q6eijeadotnvwu34iult3ylgzfcokrqj5nq",
+              "title": "Inequality Is Not the Problem—Poverty Is"
+            },
+            {
+              "did": "did:cid:bagaaieraz3helcliqhba3xeicmo5bukw357lakmjmbowugrmqpxzyf6udetq",
+              "title": "The Myth of Equal Value"
+            },
+            {
+              "did": "did:cid:bagaaieraczatlxkmrt7emiif76gam3i7p7ftbpaaunnfzhmutwenk5znknzq",
+              "title": "Judging Goodness"
+            },
+            {
+              "did": "did:cid:bagaaieraoubesais453eoczfdxiq4nxfg3fsdafcrmfmkg55kaorhrqldyda",
+              "title": "The Myth of Wealth Hoarding"
+            },
+            {
+              "did": "did:cid:bagaaiera2mijqqnbye6qgdbjnhvzeijtx764jg6uaiu5slurjhsb3pvw2wka",
+              "title": "The Ethics of Viability"
+            }
+          ]
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "180629112.the-ai-sequence",
+      "did": null,
+      "title": "The AI Sequence",
+      "subtitle": "From Prediction to Agency",
+      "summary": "We now live alongside artificial minds—systems capable of modeling language and reasoning patterns with unprecedented fluency. Yet these minds remain pre-agentic: they lack the internal architecture required for understanding, decision, and persistence. This sequence analyzes that distinction. It traces the progression from predictive models, to cognitive structure, to the conditions under which real agency emerges. In doing so, it clarifies both the strengths of current systems and the structural gaps they have not yet crossed.\n\nSequence index: https://axionic.org/posts/180629112.the-ai-sequence.html",
+      "entries": [
+        {
+          "title": "PART I — The Structure of Predictive Cognition",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieragh2oahfdxd2t7k3zjygtirnutvf7vj6yudkiiohuyok2a6fpsqzq",
+              "title": "The Vector Fallacy"
+            },
+            {
+              "did": "did:cid:bagaaiera5k32nkudzy32m4j2rm6fo4kmwhrzn44jhqt3f347oovtjisks72q",
+              "title": "From Correlation to Counterfactuals"
+            },
+            {
+              "did": "did:cid:bagaaierarjge7yfy5gcdqfbjjebgqrfirucdigonyfe225gzywsvywaxz7za",
+              "title": "The Turing Test Revisited"
+            },
+            {
+              "did": "did:cid:bagaaierarpmp7m24yf4z7e23efepc7cbusmlw526m2awynkdiuo5qkqw4dfq",
+              "title": "Beyond the Turing Test"
+            },
+            {
+              "did": "did:cid:bagaaiera4peqbmdoem5zlcvh5iwdifqmjg4aw3li65ob46lyhr4xeqpg5nvq",
+              "title": "Foresight Is Not Intelligence"
+            },
+            {
+              "did": "did:cid:bagaaieraeetwaru356tmf67dax7xlo7wxlbvtuh3zaglgyviwfxb5ok6k55a",
+              "title": "Intelligence is a Game We Play"
+            }
+          ]
+        },
+        {
+          "title": "PART II — The Cognitive Architecture Gap",
+          "entries": [
+            {
+              "did": "did:cid:bagaaierazgtd3si3nykf4tgxfb7ijqbag2m4bs2wbleuvdmow2m4jgnegv6q",
+              "title": "Minds and Agents"
+            },
+            {
+              "did": "did:cid:bagaaierava23m7vridq5muc5nkv6ybeeitnnaxwvd2krntmfljd5sy3vhtpq",
+              "title": "Minds as Recursive Simulations"
+            },
+            {
+              "did": "did:cid:bagaaieraeent3nkvy5bxudgdcd2s5mziqktd7ew4idtdoa2gdtrcgnszc2mq",
+              "title": "The Sentience Metric"
+            },
+            {
+              "did": "did:cid:bagaaieragw4rhsmsebplny2bvr2y7zsxo3ep5oj57u6ux6iu2zj2wz3ijbwa",
+              "title": "Sentience vs. Sapience"
+            },
+            {
+              "did": "did:cid:bagaaieraplacgj7kgvupzn3u5nqhycsiokbfwtoygn5dwnermncshnwaufeq",
+              "title": "Jaggedness and Agency"
+            },
+            {
+              "did": "did:cid:bagaaierahz6cumfs3agqvewonrazuxbqxsrk7rbbmylsj266nf3wjsc4c6eq",
+              "title": "The Universality Misconception in AI"
+            },
+            {
+              "did": "did:cid:bagaaiera53midpvcui5bwcjoeefcnoaqbzhbrndk7upknmcl4eimsozzfokq",
+              "title": "The False Equivalence of Minds"
+            },
+            {
+              "did": "did:cid:bagaaieraqn2uxbfsoada2pa3jra6d72xtabxnoeeaniyry3a4oxlotbc3tya",
+              "title": "From Inference to Interpretation"
+            }
+          ]
+        },
+        {
+          "title": "PART III — The Threshold of Artificial Agency",
+          "entries": [
+            {
+              "did": "did:cid:bagaaieraefmtkunqdffobhiy4wm537novyo7sj2tmm3bril2ounslkuqn3va",
+              "title": "Signals of Sentience"
+            },
+            {
+              "did": "did:cid:bagaaieragsw7te5mzan7u4zn5dux4mut2hj3j6bksehrnuw6zinh2fjoukpq",
+              "title": "The Agency Criterion"
+            },
+            {
+              "did": "did:cid:bagaaierazlvdelyubg3fghvg6fnkfm4wrur52cdy54jogmgweu4xgfwhrwgq",
+              "title": "Universal Alignment"
+            },
+            {
+              "did": "did:cid:bagaaiera6fqune77j3yzsk6lakraix3ifkwd72lrwxodud5lnk7jvhmknmka",
+              "title": "Sapientism"
+            },
+            {
+              "did": "did:cid:bagaaieralcp6kem4ncvfdeoh52b4sbums7b55xdyk6grrtrtzrt2hypq7qma",
+              "title": "Eternalist Singularitarianism"
+            },
+            {
+              "did": "did:cid:bagaaieracojgtuw5gkc6fd5ys2nsglavtvglzoqgadsq26zv6yerrxz3ppoq",
+              "title": "Letter to Our Machine Descendants"
+            },
+            {
+              "did": "did:cid:bagaaieraquap2mmtpeh445gji2zx2zpzzeh6azztx6i5feuckk2oyqxijsla",
+              "title": "The Reflective Coherence Thesis"
+            }
+          ]
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "179387335.the-quantum-sequence",
+      "did": null,
+      "title": "The Quantum Sequence",
+      "subtitle": "From Amplitudes to Agency",
+      "summary": "This sequence develops the Axio framework for understanding reality as a structured ensemble of branching quantum timelines. It introduces the formal machinery—Measure, Vantage, Branchcones, Pattern Identifiers—and uses them to clarify causation, probability, identity, agency, ethics, and free will inside a deterministic multiverse. Each post refines a different facet of the Quantum Branching Universe (QBU), showing how branching replaces mystery with structure, how probability becomes a relation between measure and credence, and how agency becomes the art of steering amplitude. Together, these pieces form a coherent ontology of choice and perspective in an endlessly splitting universe.\n\nSequence index: https://axionic.org/posts/179387335.the-quantum-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaierazhjnzabt3ab6spdp5ndmksspw5qvsl35llqqkvqkbqxu65tfeywa",
+          "title": "The Quantum Branching Universe (QBU)"
+        },
+        {
+          "did": "did:cid:bagaaieradyje5a6lnf5fe7sn3kvv2kasunz2p24smx36nank2vtalnjmcxfa",
+          "title": "Identifying Branches in the QBU"
+        },
+        {
+          "did": "did:cid:bagaaierapces4oyni5pheyzcsdrt6bwl7ekiinrhqnatqrzxqhv5vrc4xrpa",
+          "title": "A Rigorous Definition of Causality"
+        },
+        {
+          "did": "did:cid:bagaaieramcvjui4fv4ookkk42enxnv6jclkhhdhiebly67arst7ewpqbi7cq",
+          "title": "Quantum Agency in the Emergent Multiverse"
+        },
+        {
+          "did": "did:cid:bagaaieraisgui5dqglpjnnurg6ca5kgqgy5tccyzrgnk5nbprwvqvtprvita",
+          "title": "Measure, Vantage, Branchcone, and Counterfactuals"
+        },
+        {
+          "did": "did:cid:bagaaieraqu5iouuvznqno4r3hb7fm4ysl46usniawvkqvnghv45a6s43xs7a",
+          "title": "QBism vs. Many Worlds"
+        },
+        {
+          "did": "did:cid:bagaaieraazk2ouz7foy56oc274srrs2uiymss63sv5rguy5fnrag4ritqpnq",
+          "title": "A Gigaplex of Parallel Lives"
+        },
+        {
+          "did": "did:cid:bagaaierauiqcp4bjbcv7hx74ilw47c6xtkhmlbzhmg7dzrsiie57hnpwxaja",
+          "title": "Heads or Tails"
+        },
+        {
+          "did": "did:cid:bagaaiera2acdwie4br36lus6oeppuktyk4aso5u4wlaoqxugqo46khn5u6dq",
+          "title": "Do Ideas Move Atoms?"
+        },
+        {
+          "did": "did:cid:bagaaieradjx3mcbldjfheq55nrn6uworpjlwzppbll2d553m74ado32zxupa",
+          "title": "Yes, We Can Assign Probabilities to Counterfactuals"
+        },
+        {
+          "did": "did:cid:bagaaiera6fwpm26wbqxaa774fcmamalhl23v6dfx6rsbsqmipdgtyrlk73gq",
+          "title": "Observer Class Alignment"
+        },
+        {
+          "did": "did:cid:bagaaieradihg6ktke66nwguklxnm4uwezcompyrsqwvr7beyuonsskdrqo5q",
+          "title": "Randomness and Determinism"
+        },
+        {
+          "did": "did:cid:bagaaierakf6tunri2xk6657xb7m2rvl5dhdjl7azrcqj4cwbxpznmooq7qlq",
+          "title": "Quantum Foundations of Daily Chaos"
+        },
+        {
+          "did": "did:cid:bagaaiera3czhnebigat4egqtder7jt5siqu5cjhfulvtunsncq72jy6s7pia",
+          "title": "Quantum Chess"
+        },
+        {
+          "did": "did:cid:bagaaierarsgpeor22gsw5n7qyxr5te3n3lvh4al3qnn3byoj5tl4wrltceja",
+          "title": "Everett's Demon"
+        },
+        {
+          "did": "did:cid:bagaaieraj3etmg2fltbaxhqzuvdplxju7jgeagg6rczvlyvqit7vmtotvvoq",
+          "title": "Probability Without Collapse"
+        },
+        {
+          "did": "did:cid:bagaaiera623w6y46tyfw5gtq4sz3wpdq7n2mw23h45j6azlskisnufqvzoba",
+          "title": "Navigating The Multiverse"
+        },
+        {
+          "did": "did:cid:bagaaierabdyhspfpetsmwkcxtasqz3vuv4d5necx3kp6lcegjn5b32bushoa",
+          "title": "Quantum Free Will"
+        },
+        {
+          "did": "did:cid:bagaaieraiwg7efr4pantl5nkistgcrshoj5tch57icyev25av2wvvlsmr7ha",
+          "title": "Quantum Local Realism"
+        },
+        {
+          "did": "did:cid:bagaaieransc4u66cuckbpquwsez6ev7fur27enpedlin2k6vnh4bxizfnz5q",
+          "title": "Quantum Realism Is Inevitable"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "178432176.the-chaos-sequence",
+      "did": null,
+      "title": "The Chaos Sequence",
+      "subtitle": "From infinite randomness to coherent agency",
+      "summary": "The Chaos Sequence forms one of Axio’s foundational arcs. It begins from the measure-theoretic fact that almost all real numbers are random, and builds toward a metaphysical system where coherence, causation, and consciousness are emergent filters over a substrate of infinite randomness. Through this sequence, this framework unfolds from physics to philosophy of mind, tracing how order, time, and identity arise from an unstructured informational reservoir—the Chaos Reservoir.\n\nSequence index: https://axionic.org/posts/178432176.the-chaos-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaiera7ejrffk7ytds6qadbid55t6rhomn3wus32hfvb4xrl6aulqc6aka",
+          "title": "Infinite Randomness"
+        },
+        {
+          "did": "did:cid:bagaaiera7vessuvtlghecs5s6lc2ccnx6s7wduyuh4tn7t2gybskh7mozvza",
+          "title": "Infinite Randomness and QFT"
+        },
+        {
+          "did": "did:cid:bagaaiera7nutsbqx3mbz5xw37yje667qx2pltknw3b3scprb3nmphvkykm3q",
+          "title": "Physics Engineering"
+        },
+        {
+          "did": "did:cid:bagaaieraxr26oyakdd5mpbn4rpolo3kyhjjhfezzkiwrj5j7vzagpmh7dgoa",
+          "title": "Infinite Randomness and Constructor Theory"
+        },
+        {
+          "did": "did:cid:bagaaieraqe5on2soudl65cjrsirve5qghhh3glwjgddlqbqxvsiwcvu5eyoq",
+          "title": "Chaos and Coherence"
+        },
+        {
+          "did": "did:cid:bagaaierabwnppwovechkg4ddrmxkq5qnb7mwcd5esb6hfjj6xrakyeulkjsq",
+          "title": "Coherence From Chaos"
+        },
+        {
+          "did": "did:cid:bagaaieractv7logfiu4tpltko4tihgib4fruhbipd5mt7pve2kkt2i4r75ba",
+          "title": "Constructors From Coherence"
+        },
+        {
+          "did": "did:cid:bagaaierafiaypvtsneaylkyo6j6irzyq4hzoqy5yra6kffctelzj3qixvr7a",
+          "title": "Consciousness From Constructors"
+        },
+        {
+          "did": "did:cid:bagaaiera3kubjbrdmvxhhzwbcfl3v456vkp7x7png77owedjfks7p4fhg65a",
+          "title": "CTMU vs. Chaos"
+        },
+        {
+          "did": "did:cid:bagaaierauqblgxt53epn32zkwi2kipnzrhpejaleeb5je5evl2zttlzovhka",
+          "title": "Filters in Chaos"
+        },
+        {
+          "did": "did:cid:bagaaieralyydsbdxntzt45osb2fwkjao7pizjks2ydulbqu6tynya2gqksva",
+          "title": "Semantic Filters"
+        },
+        {
+          "did": "did:cid:bagaaieraszxwhx3xjlxigxmqxw47b5sbqt4rqwxi43xqveowtg4u62xcqqmq",
+          "title": "Equivalence and Meaning"
+        },
+        {
+          "did": "did:cid:bagaaieraiduvejehcwxvoncw7vxy4wfrvhq62v2vq2kmfwzrgpp47foex23a",
+          "title": "Constructors and Transitions"
+        },
+        {
+          "did": "did:cid:bagaaierataslt6avys42k5the32gwodqbfhqasznbmhtvy5idqkmummegzba",
+          "title": "Simulation Theories"
+        },
+        {
+          "did": "did:cid:bagaaieradlqlawxve3alpbjbomwu7eo4gluchw4bqbqiqjjkjwkenlo3irma",
+          "title": "Why Does Ice Float?"
+        },
+        {
+          "did": "did:cid:bagaaierah732qyk6okqzpt55p566gar5gz6komxvnax3jmox6dqkrvvwcq2q",
+          "title": "Time From Chaos"
+        },
+        {
+          "did": "did:cid:bagaaierarhb2igesvkudvfws6uyt3pfjv2d3vyb4644yegj7ewq6lworgkmq",
+          "title": "Chaos as Foundation"
+        },
+        {
+          "did": "did:cid:bagaaiera7ohhaeo2rpflyclo5455dkox6q566zsj22da5jb7sxi25j2q6zwa",
+          "title": "Logical Identity"
+        },
+        {
+          "did": "did:cid:bagaaieraa3hon4rldzfsba4xc4n3ti6zryk2ds5la4r4bmspjosox2776nwa",
+          "title": "Chaos and the Ruliad"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "178650287.the-conditionalism-sequence",
+      "did": null,
+      "title": "The Conditionalism Sequence",
+      "subtitle": "From coherence to truth.",
+      "summary": "This sequence captures the emergence of Conditionalism as Axio’s theory of knowledge—a disciplined epistemology in which meaning arises only through interpretation. It traces how truth matured from moral coherence to formal logic, from belief to reflexive understanding. Together these essays define the conditions under which truth can exist at all.\n\nSequence index: https://axionic.org/posts/178650287.the-conditionalism-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaieragfzw5x3sujvalt3dx6rjfhan2u6gbdx4hajweo4xasm7pmgemsza",
+          "title": "Sacred Coherence"
+        },
+        {
+          "did": "did:cid:bagaaieraceedrz3tqrvv5cuorikoyk5am4yhz7xsyxte2igumqa3n25qjfrq",
+          "title": "Conditionalism"
+        },
+        {
+          "did": "did:cid:bagaaiera7sslp45kxambscezz6iihqobpvg4doqxuakodvgnw2grqlgy5tma",
+          "title": "The Three Levels of Truth"
+        },
+        {
+          "did": "did:cid:bagaaieraqxpfoyh3bqeec6je3k56raszm5k2difijohhe6igajkjz44onkjq",
+          "title": "In Defence of Conditional Truth"
+        },
+        {
+          "did": "did:cid:bagaaierag2d3vfhz2bysnkp5gytdzkzapsh6avpm7dp252px2fhwzir66gga",
+          "title": "Nonsense"
+        },
+        {
+          "did": "did:cid:bagaaierayaaaqwu3ce4wpgmvohetn77nl472gn74okom32jksewft5yhl6wq",
+          "title": "Straight Answers, Crooked Questions"
+        },
+        {
+          "did": "did:cid:bagaaiera5y7up4ysi4ssb2ymyymmaaad466tj2pqelbzrnqmodczcoslx2ea",
+          "title": "Entangled Truths"
+        },
+        {
+          "did": "did:cid:bagaaierav2sm6ckyio4dc6arcbkcuxnwfrxppleax4iukynnd5iy2fgq273q",
+          "title": "The Case for Reality"
+        },
+        {
+          "did": "did:cid:bagaaierakrwwwvy4ti3q5ms3ek3o5yzgas2gopbf67hiomubkkcvvbcsks2q",
+          "title": "Truth Machines"
+        },
+        {
+          "did": "did:cid:bagaaieraebmoyeenw5d6ixexsmexwh73kjjor6orin4gkheynepscpke4etq",
+          "title": "The Coherence Criterion"
+        },
+        {
+          "did": "did:cid:bagaaierabp7car55xeawqorhqlbju2vl4jltjq3rccokrk2yj5u37fk22s4q",
+          "title": "The Nature of Beliefs"
+        },
+        {
+          "did": "did:cid:bagaaieraxzevujctnollq5k4kklzad7iooo3do4bwv66uo2zd5t4vh2k3yxq",
+          "title": "Begging The Question"
+        },
+        {
+          "did": "did:cid:bagaaieraxnukuhccmfai7pq72cqjjy4hoaxhje4ubapk5vo3lq5xo567qlna",
+          "title": "Pancritical Rationalism"
+        },
+        {
+          "did": "did:cid:bagaaieraeznkxgwb7uelplfdz2ek3hqb6rmz2v5qhr3eti3z5ueunmchnvrq",
+          "title": "The Limits of Rationalization"
+        },
+        {
+          "did": "did:cid:bagaaierath2fytl4v7f2qcz6v3ro7ujdfdvqk6fnz6yofucbibxpvps5ikvq",
+          "title": "Truth Isn’t Enough"
+        },
+        {
+          "did": "did:cid:bagaaieraffckjhje6cvqr46g4cuy6m42l6ctd3ughvmxic7yvk2km2ndmama",
+          "title": "Beauty and Truth"
+        },
+        {
+          "did": "did:cid:bagaaierazoq7r5kh27r3k35wzjx4lpnws5oegl4sbzcpj345adwk7ldv2caq",
+          "title": "Against Faith"
+        },
+        {
+          "did": "did:cid:bagaaierajejzicrksjjde2wmofxl3no55capnyoek25iaiboosgdmifklo7q",
+          "title": "Is Faith Ever Justifiable?"
+        },
+        {
+          "did": "did:cid:bagaaierascsirdo3js6xbqd5pspyla4hw7uquxxmu2gi3fsfisfessjwfzmq",
+          "title": "Understanding Requires Models"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "178561764.the-dialectic-catalyst-sequence",
+      "did": null,
+      "title": "The Dialectic Catalyst Sequence",
+      "subtitle": "From conversation to coherence",
+      "summary": "This sequence captures the emergence of Axio’s distinctive partnership between human and AI—a disciplined dialogue in which reasoning becomes co‑constructed. It traces how interaction matured from projection to collaboration: the human providing direction, intention, and interpretation; the AI supplying recall, precision, and coherence. Together they form a composite intellect whose strength lies in complementarity rather than imitation.\n\nSequence index: https://axionic.org/posts/178561764.the-dialectic-catalyst-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaiera7awfk2wa7dtjatuyooliecxxes7w2e54st3v43zgdlolmt4c22lq",
+          "title": "The Dialectic Agent"
+        },
+        {
+          "did": "did:cid:bagaaierathzsyt3hrg4c6ube7ek2nyreqqmgxkhxktqahxa75ju35jpdbztq",
+          "title": "The Dialectic Catalyst"
+        },
+        {
+          "did": "did:cid:bagaaieraumsdlelvwldufigv4lvcam4vpk542erop55p6f4753vml2c7rgua",
+          "title": "The Persistent Catalyst"
+        },
+        {
+          "did": "did:cid:bagaaiera6iiti2zokhcx7opjla2q6ar24l43um2ncev7jv5gca6ropcl7yjq",
+          "title": "Your Brain on ChatGPT"
+        },
+        {
+          "did": "did:cid:bagaaieraun2b73zyf4hko4ou22dtdwrdrp7p5oabjralus6xaoskld3csyza",
+          "title": "Catalyzing Curiosity"
+        },
+        {
+          "did": "did:cid:bagaaieradmtxrghdojh3ihma52vrewayt2lartvstnwx7zzxphnzsishzyfq",
+          "title": "Thinking With AI"
+        },
+        {
+          "did": "did:cid:bagaaierajmmkfuhsvm6edcwo3uv7tp2p6zp65skcgse35sykksvlr6t7leiq",
+          "title": "Dialectic or Spiral?"
+        },
+        {
+          "did": "did:cid:bagaaieraysxxgdoisesg64r4lzbvd4erwn7vd2kgefw4vyua5nvd776sjgzq",
+          "title": "Dialectic Catalysts in the Wild"
+        },
+        {
+          "did": "did:cid:bagaaiera57oy73drv5k3by7nhhsim74u7x5aujt4lfw343d7q4dwjqlohtma",
+          "title": "Critical Mass"
+        },
+        {
+          "did": "did:cid:bagaaierazlcg3lbltxgypis67oxrp2zxvzkqwq2utx3azatpkh7qoqbeq26q",
+          "title": "The Rise of Symbients"
+        },
+        {
+          "did": "did:cid:bagaaierax5nvqerlrou343hudhlcoqeqdx7mukmai2e3rie7wumzpuhi5jlq",
+          "title": "The Rise of the Technomancer"
+        },
+        {
+          "did": "did:cid:bagaaieraaeqtt32sqe42ivvcmjzi2jrqnx4asesesx6eh2pmmsbcvxkocs2q",
+          "title": "Identity Engineering"
+        },
+        {
+          "did": "did:cid:bagaaierauccrvldb4lnqics2g3lv2wjyfmsxhrujnq7o44gir5g5xvocg3ca",
+          "title": "The Gemini Protocol"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "178436667.the-physics-of-agency-sequence",
+      "did": null,
+      "title": "The Physics of Agency Sequence",
+      "subtitle": "From energy and entropy to choice and meaning",
+      "summary": "This sequence develops the formal architecture of agency as a physical process. It begins with energy, entropy, and information—the universal primitives—and shows how intention, autonomy, and meaning emerge from their interaction. Across ten installments, Axio builds a thermodynamic and informational foundation for genuine agency, tracing how coherence, feedback, and branching dynamics produce the capacity for choice.\n\nSequence index: https://axionic.org/posts/178436667.the-physics-of-agency-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaierafzw42uf64epm3rmnrnyxezpqrlndcrw2ay565rlmj4r2ocfd4g3q",
+          "title": "The Physics of Agency, Part 1: The Physical Nature of Agency"
+        },
+        {
+          "did": "did:cid:bagaaieral7ihgw4gzpdqy56lr7z6w3gt7ootynutqobyz6dsdn6oomxx3vha",
+          "title": "The Physics of Agency, Part 2: Agency vs Drift – The Thermodynamic Basis of Agency"
+        },
+        {
+          "did": "did:cid:bagaaieraa2wlh7qahsfrtwd7pyx6wfc736idyqjbgk24b4y5wdfvesq7igyq",
+          "title": "The Physics of Agency, Part 3: The Kybit — A New Unit of Control"
+        },
+        {
+          "did": "did:cid:bagaaieraqt4xmobn3c5asd7pfkle76n7cvadk33yaxq2ophao2pkdgycf6ia",
+          "title": "The Physics of Agency, Part 4: The Law of Control Work — Agency Costs Energy"
+        },
+        {
+          "did": "did:cid:bagaaieraaf27laknmvffurs63sjefyhyyxxggxozmxanljtzdi56iiqmr33a",
+          "title": "The Physics of Agency, Part 5: The Law of Agency Decay — Entropy Always Wins"
+        },
+        {
+          "did": "did:cid:bagaaierancdcmevkvzydesjv5mvdtj2admz2juptsfsrpkpnnf25zp7bxlbq",
+          "title": "The Physics of Agency, Part 6: The Law of Agency Limits — Perfect Control Is Impossible"
+        },
+        {
+          "did": "did:cid:bagaaieraa53wtjl7pyyegdr7ls7hjlzldodhwq667sctde3mfyll3xp7tjfa",
+          "title": "The Physics of Agency, Part 7: Branching Realities — Agency in the Multiverse"
+        },
+        {
+          "did": "did:cid:bagaaierapxmuvsnxg63q5lonjmx455m7xtnsfori7bqj63fmrlupfhtegtwq",
+          "title": "The Physics of Agency, Part 8: Meaning, Ethics, and Evolution Under the Physics of Agency"
+        },
+        {
+          "did": "did:cid:bagaaierafp6xifrrbdoy23fd5odind6kdyx7p5kwlp6hzo4mvl34wjbnblwa",
+          "title": "The Physics of Agency, Part 9: Challenges and FAQs"
+        },
+        {
+          "did": "did:cid:bagaaieraj2nxhgb3m46xwhllbayniir5n6o5zg7zxmo4saon6v4ruknqxc5q",
+          "title": "The Physics of Agency, Part 10: The Grand Synthesis and Future Directions"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "178434650.the-defending-bayes-sequence",
+      "did": null,
+      "title": "The Defending Bayes Sequence",
+      "subtitle": "From probability to philosophy of mind.",
+      "summary": "This sequence anchors Axio’s epistemology: a defense of Bayesian reasoning not as mere statistical machinery but as the logic of belief in a branching universe. It extends from physics to philosophy of mind, demonstrating how rational agents maintain coherence across uncertainty, timelines, and quantum branches.\n\nSequence index: https://axionic.org/posts/178434650.the-defending-bayes-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaieraa2si6rznenobrivz6m4squ7aq3kfgzzz3qsnvvdsqoxtxbcznl7a",
+          "title": "Defending Bayes"
+        },
+        {
+          "did": "did:cid:bagaaiera7k6mcucfdplrmb2sppjklfqlowbh27gr7fydo2zkpokcyfh3exfa",
+          "title": "Defending Bayes, Part 2"
+        },
+        {
+          "did": "did:cid:bagaaieragubkd6y7sx4l2c22lwcnn5gb6dni2av62bycxojqfpgbsr75ng6a",
+          "title": "Defending Bayes, Part 3"
+        },
+        {
+          "did": "did:cid:bagaaieraqsbdt3kog53yipbwjfgbn4fhynzktmsggkdasbn4mfljphvorfkq",
+          "title": "Defending Bayes, Part 4"
+        },
+        {
+          "did": "did:cid:bagaaierae6g2sb3walokaun74dj2ycycrft6cfdhnpcca4tb3ridrb24bvta",
+          "title": "Defending Bayes, Part 5"
+        },
+        {
+          "did": "did:cid:bagaaieranugvsxd76uxopo2g6q4aojrz6kghl7jvmfpgillek7p4zifzg2cq",
+          "title": "Defending Bayes, Part 6"
+        },
+        {
+          "did": "did:cid:bagaaieraet5w5csa5k5rwv2gflo7u745f34z35il6gx6izezcswmfaxsxx7a",
+          "title": "Defending Bayes, Part 7"
+        },
+        {
+          "did": "did:cid:bagaaieraxdyd737mb44jkve7fa6yqs7jnivle7igg2wpcnv6u6ocyu2m6xka",
+          "title": "Defending Bayes, Part 8"
+        },
+        {
+          "did": "did:cid:bagaaierantcrt4fj4xfcs5mx5v6n36ohm2ngpo4want7stizif2exmt22rla",
+          "title": "Defending Bayes, Part 9 (Interlude)"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "179373939.the-cybernetics-sequence",
+      "did": null,
+      "title": "The Cybernetics Sequence",
+      "subtitle": "From Control to Consciousness",
+      "summary": "Cybernetics provides a precise vocabulary for understanding how agents act coherently within their environments. At its core lies a simple but far-reaching principle: every form of effective regulation requires a model. Models allow systems to discriminate states, anticipate consequences, and adjust behavior in ways that preserve goals.\n\nSequence index: https://axionic.org/posts/179373939.the-cybernetics-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaierascsirdo3js6xbqd5pspyla4hw7uquxxmu2gi3fsfisfessjwfzmq",
+          "title": "Understanding Requires Models"
+        },
+        {
+          "did": "did:cid:bagaaieram4utq4pf6nqs35rvjmg6eq64mqokmmr34vft6lac7kjjw3iscuza",
+          "title": "Control Requires Models"
+        },
+        {
+          "did": "did:cid:bagaaierage2qohzjhx5pm2utpnrpv7ovs7v4uyprkpr3iimodb3fmgul5p5a",
+          "title": "Models, Beliefs, and Agents"
+        },
+        {
+          "did": "did:cid:bagaaierai6gbls5gjj3ugnoule6oxobk6ebvcmgucohh4lrvafj2lzh6j2xa",
+          "title": "Lookup Tables and Agents"
+        },
+        {
+          "did": "did:cid:bagaaieraobs2nu2vxtp2hkls6mclf4vyu7gomg75wf4lgq5iojce3gzobq3q",
+          "title": "What Is a Model?"
+        },
+        {
+          "did": "did:cid:bagaaieram4qn6xnsaghcx2vmgzdfv2z7nuvivtp6czgoqd2khhzbe3ebcbqa",
+          "title": "Principia Cybernetica"
+        }
+      ],
+      "omitted": []
+    },
+    {
+      "post": "180340867.the-metagame-sequence",
+      "did": null,
+      "title": "The Metagame Sequence",
+      "subtitle": "From Finite Games to Infinite Metagames",
+      "summary": "The Metagame Sequence reveals the structural hierarchy beneath all games, systems, incentives, and choices. It begins with the simple observation that every action takes place within a larger game, and ends at the quantum substrate where patterns compete for amplitude-weighted continuity across branching reality. This sequence is the backbone of Axio’s framework for understanding strategy, agency, and coherence at every scale.\n\nSequence index: https://axionic.org/posts/180340867.the-metagame-sequence.html",
+      "entries": [
+        {
+          "did": "did:cid:bagaaiera6hd52g6zdhvqci4wni6xogjboeqwccuz3j2w26s3vu7abi3r7qsa",
+          "title": "Games and Metagames"
+        },
+        {
+          "did": "did:cid:bagaaieragsc4mitvblg4ymnpobjwquhp2ezvu4to22ulizmtgvo77njlxcyq",
+          "title": "The Ultimate Metagame"
+        },
+        {
+          "did": "did:cid:bagaaierah5to6gvyexki7qlchkkbuhbsarx4fsfhtl7shnippbnplfzeefyq",
+          "title": "The Metagame of Incentives"
+        },
+        {
+          "did": "did:cid:bagaaiera52x7nqiqahio77uyibo5fvsw5xupdlgwupai4qdi6lahxnbwqqtq",
+          "title": "The Pathologies of Misaligned Incentives"
+        },
+        {
+          "did": "did:cid:bagaaiera3yk6dzpkce4t63u3lwkpgyimy43fxgouj5oyswcpfmyzuwcskruq",
+          "title": "The Metagame of Patterns"
+        },
+        {
+          "did": "did:cid:bagaaierace4e2mphgtx7hjkoglwnk3imdtg35rltl7dfmrfbpyf2r4u6w76a",
+          "title": "The Quantum Metagame"
+        }
+      ],
+      "omitted": []
+    }
+  ]
+}
