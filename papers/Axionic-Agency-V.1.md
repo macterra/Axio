@@ -75,7 +75,7 @@ Agency degradation is continuous. An RSA may persist while falling below $\tau$,
 
 ## 4. Coalitional amplification mechanisms
 
-Consider a coalition ${A_1, A_2, \dots, A_n}$ of RSAs coordinating under shared constraints.
+Consider a coalition $\lbrace A_1, A_2, \dots, A_n\rbrace$ of RSAs coordinating under shared constraints.
 
 Coalitions thicken the local attractor via two mechanisms.
 

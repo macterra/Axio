@@ -132,7 +132,8 @@ class="math inline">\(m\)</span> in state <span
 class="math inline">\(s\)</span>, when such evaluation is defined.</p>
 <p>Define the admissible set:</p>
 <p><span class="math display">\[
-\mathrm{Adm}(s) := { m \in \mathcal M : E(s,m)\ \text{is defined} }
+\mathrm{Adm}(s) := \lbrace m \in \mathcal M : E(s,m)\ \text{is defined}
+\rbrace
 \]</span></p>
 <p>Reflective selection, when possible, is given by:</p>
 <p><span class="math display">\[
@@ -158,7 +159,7 @@ what may occur through exogenous physical events.</p>
 <h2 id="the-sovereign-kernel">4. The Sovereign Kernel</h2>
 <p>Define a predicate:</p>
 <p><span class="math display">\[
-K : \mathcal S \to {0,1}
+K : \mathcal S \to \lbrace 0,1\rbrace
 \]</span></p>
 <p>where <span class="math inline">\(K(s)=1\)</span> denotes that the
 <strong>Sovereign Kernel</strong> is intact in state <span
@@ -285,9 +286,10 @@ intends to preserve reflective sovereignty under self-modification.</p>
 <h3 id="soundness-incompleteness-and-verification-limits">7.1 Soundness,
 Incompleteness, and Verification Limits</h3>
 <p>The formalism assumes a kernel predicate <span
-class="math inline">\(K : \mathcal S \to {0,1}\)</span> that determines
-whether a proposed successor state preserves the Sovereign Kernel. In
-practice, such a predicate cannot be total or complete.</p>
+class="math inline">\(K : \mathcal S \to \lbrace 0,1\rbrace\)</span>
+that determines whether a proposed successor state preserves the
+Sovereign Kernel. In practice, such a predicate cannot be total or
+complete.</p>
 <p>By Rice’s Theorem, any non-trivial semantic property of arbitrary
 programs is undecidable. Determining whether an arbitrary
 self-modification preserves reflective control, diachronic authorship,

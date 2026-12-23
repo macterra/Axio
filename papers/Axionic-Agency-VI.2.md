@@ -162,7 +162,7 @@ The Prover reveals output $O$ and witness data $W$ sufficient to verify anchor i
 ### 4.5 Verification Predicate
 
 $$
-V(C, A, O, W) \rightarrow {\text{accept}, \text{reject}}
+V(C, A, O, W) \rightarrow \lbrace \text{accept}, \text{reject}\rbrace
 $$
 
 Acceptance requires:

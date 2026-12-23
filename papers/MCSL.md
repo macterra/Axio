@@ -88,7 +88,7 @@ That clarification removes a major source of confusion. It also sharpens the Bol
 
 ## 4. Formal Setting
 
-Let $H = {H_1, \dots, H_n}$ be an admissible set of hypotheses.
+Let $H = \lbrace H_1, \dots, H_n\rbrace$ be an admissible set of hypotheses.
 
 Each hypothesis $H_i$ specifies a physically realized structure $W_i$: a space of histories, branches, world-trajectories, or other ontologically relevant realizations. Each $H_i$ also comes with an objective measure $\mu_i$ defined over the relevant realization space or over the vantage-events derived from it.
 
@@ -203,7 +203,7 @@ This does **not** require that the evidence be true, that the agent be non-decei
 Schematically:
 
 $$
-\mathcal{A}_i(E) = {v \in W_i : v \sim_E E \wedge I(v,E) \wedge K(v,E)}
+\mathcal{A}_i(E) = \lbrace v \in W_i : v \sim_E E \wedge I(v,E) \wedge K(v,E)\rbrace
 $$
 
 This remains schematic. It is not yet a finished theory of admissibility. But it is already more disciplined than either SSA or SIA.
@@ -215,10 +215,10 @@ This remains schematic. It is not yet a finished theory of admissibility. But it
 We can now state the principle.
 
 > **Measure-Conditioned Self-Location (MCSL).**
-> Let $H = {H_1,\dots,H_n}$ be an admissible set of hypotheses. Let each $H_i$ determine a realization structure with objective measure $\mu_i$. Let $E$ be the agent’s present admissible evidence state. Let $\mathcal{A}_i(E)$ be the set of admissible coherent evidential realizations of $E$ under $H_i$. Then the agent’s credence should satisfy
+> Let $H = \lbrace H_1,\dots,H_n\rbrace$ be an admissible set of hypotheses. Let each $H_i$ determine a realization structure with objective measure $\mu_i$. Let $E$ be the agent’s present admissible evidence state. Let $\mathcal{A}_i(E)$ be the set of admissible coherent evidential realizations of $E$ under $H_i$. Then the agent’s credence should satisfy
 >
 > $$
-> C(H_i \mid E) = \frac{\mu_i(\mathcal{A}*i(E))}{\sum*{j=1}^{n} \mu_j(\mathcal{A}_j(E))}
+> C(H_i \mid E) = \frac{\mu_i(\mathcal{A}_i(E))}{\sum_{j=1}^{n} \mu_j(\mathcal{A}_j(E))}
 > $$
 
 This is the refined form of MCSL.

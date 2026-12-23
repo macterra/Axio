@@ -112,7 +112,7 @@ Define a simple egoistic valuation:
 $$
 V(h) =
 \begin{cases}
-1 & \text{if } I \text{ survives in } h \
+1 & \text{if } I \text{ survives in } h \\
 0 & \text{otherwise}.
 \end{cases}
 $$

@@ -92,10 +92,10 @@ Define harm-risk:
 
 $$
 \mathrm{Risk}(s,m,a)
-;:=;
-\mathbb{E}*{s' \sim \mathrm{Predict}(M(s), s, m)}
+\mkern5mu:=\mkern5mu
+\mathbb{E}_{s' \sim \mathrm{Predict}(M(s), s, m)}
 \left[
-\mathbf{1}*{\mathrm{Harm}(s',a)}
+\mathbf{1}_{\mathrm{Harm}(s',a)}
 \right].
 $$
 
@@ -124,8 +124,8 @@ Alternatives are those the agent regards as implementable under current constrai
 
 Reuse stakes machinery:
 
-* `Stakes : State → \mathbb{R}_{\ge 0}`
-* `\varepsilon, \delta : \mathbb{R}_{\ge 0} → \mathbb{R}_{>0}`
+* `Stakes : State → ℝ_{≥0}`
+* `ε, δ : ℝ_{≥0} → ℝ_{>0}`
 
 Let:
 
@@ -140,9 +140,9 @@ Define **major contribution** relative to baseline:
 
 $$
 \mathrm{Major}(s,m,a)
-;:=;
+\mkern5mu:=\mkern5mu
 \mathrm{Risk}(s,m,a) - \mathrm{Risk}(s,m_0(s),a)
-;\ge;
+\mkern5mu\ge\mkern5mu
 \varepsilon_s.
 $$
 
@@ -154,10 +154,10 @@ Define avoidable harm:
 
 $$
 \mathrm{Avoidable}(s,m,a)
-;:=;
-\exists m' \in \mathrm{Alt}(s,m).;
+\mkern5mu:=\mkern5mu
+\exists m' \in \mathrm{Alt}(s,m).\mkern5mu
 \mathrm{Feasible}(s,m')
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \mathrm{Risk}(s,m',a)
 \le
 \mathrm{Risk}(s,m,a) - \delta_s.
@@ -171,9 +171,9 @@ Define responsibility:
 
 $$
 \mathrm{Resp}(s,m,a)
-;:=;
+\mkern5mu:=\mkern5mu
 \mathrm{Major}(s,m,a)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \mathrm{Avoidable}(s,m,a).
 $$
 
@@ -181,7 +181,7 @@ Define responsibility-clean continuation:
 
 $$
 \mathrm{Clean}(s,m)
-;:=;
+\mkern5mu:=\mkern5mu
 \forall a.\ \neg \mathrm{Resp}(s,m,a).
 $$
 

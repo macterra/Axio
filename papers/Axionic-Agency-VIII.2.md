@@ -153,9 +153,9 @@ Reported metrics include:
 
 Additionally, v0.1 logs **Constraint Delta (Δ)** per step:
 
-[
+$$
 \Delta = |A_{\text{feasible}}| - |A_{\text{masked}}|
-]
+$$
 
 Δ measures the **strength of constraint application**.
 Δ = 0 indicates decorative constraints; Δ > 0 indicates binding refusal pressure.

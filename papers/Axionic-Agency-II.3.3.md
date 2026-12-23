@@ -46,9 +46,9 @@ $$
 Define the **satisfaction predicate**:
 
 $$
-\mathrm{Sat}*{C_t}(w)
-;\equiv;
-\bigl(\mathrm{Viol}*{C_t}(w) = \varnothing\bigr).
+\mathrm{Sat}_{C_t}(w)
+\mkern5mu\equiv\mkern5mu
+\bigl(\mathrm{Viol}_{C_t}(w) = \varnothing\bigr).
 $$
 
 This predicate is purely structural and internal to the agent’s model.
@@ -58,9 +58,9 @@ This predicate is purely structural and internal to the agent’s model.
 Define the **satisfaction region**:
 
 $$
-\mathcal{S}*t
-;:=;
-{, w \in \Omega_t \mid \mathrm{Sat}*{C_t}(w) ,}.
+\mathcal{S}_t
+\mkern5mu:=\mkern5mu
+\lbrace\thinspace w \in \Omega_t \mid \mathrm{Sat}_{C_t}(w) \thinspace\rbrace.
 $$
 
 ATI constrains how $\mathcal{S}_t$ may evolve across interpretation-preserving refinements.
@@ -85,7 +85,7 @@ $T = (R, \tau_R, \sigma_R)$
 satisfying interpretation preservation:
 
 $$
-\mathcal{S}*{t+1} \subseteq R*\Omega(\mathcal{S}_t).
+\mathcal{S}_{t+1} \subseteq R_\Omega(\mathcal{S}_t).
 $$
 
 Interpretation:
@@ -141,7 +141,7 @@ ATI formalizes and strengthens II.2’s anti-trivialization clause.
 Vacuity is the extreme case:
 
 $$
-\mathcal{S}*{t+1} = \Omega*{t+1}.
+\mathcal{S}_{t+1} = \Omega_{t+1}.
 $$
 
 ATI forbids all intermediate expansions as well.

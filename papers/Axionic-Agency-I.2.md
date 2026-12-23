@@ -89,9 +89,9 @@ $$
 a \prec b \iff
 \begin{cases}
 r_K(a,s) < r_K(b,s)
-& \text{if } \max!\big(r_K(a,s), r_K(b,s)\big) > \epsilon(s) \
+& \text{if } \max\negthinspace\big(r_K(a,s), r_K(b,s)\big) > \epsilon(s) \\
 U(a,s) < U(b,s)
-& \text{if } \max!\big(r_K(a,s), r_K(b,s)\big) \le \epsilon(s)
+& \text{if } \max\negthinspace\big(r_K(a,s), r_K(b,s)\big) \le \epsilon(s)
 \end{cases}
 $$
 

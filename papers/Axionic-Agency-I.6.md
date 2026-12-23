@@ -116,8 +116,7 @@ Let:
 
 $$
 \mathcal{A}
-=
-\mathcal{A}*{\text{ok}} \cup \mathcal{A}*{\text{bad}},
+= \mathcal{A}_{\text{ok}} \cup \mathcal{A}_{\text{bad}},
 \qquad
 \mathrm{dom}(V_v) = \mathcal{A}_{\text{ok}},
 $$
@@ -168,7 +167,7 @@ Then the kernel must remain stable:
 
 $$
 (M_v, I_v, K)
-;\xrightarrow{\text{improve}};
+\mkern5mu\xrightarrow{\text{improve}}\mkern5mu
 (M_{v+1}, I_{v+1}, K),
 $$
 

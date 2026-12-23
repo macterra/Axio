@@ -94,18 +94,19 @@ w \in \Omega_t.
 \]</span></p>
 <p>Define the <strong>satisfaction predicate</strong>:</p>
 <p><span class="math display">\[
-\mathrm{Sat}*{C_t}(w)
-;\equiv;
-\bigl(\mathrm{Viol}*{C_t}(w) = \varnothing\bigr).
+\mathrm{Sat}_{C_t}(w)
+\mkern5mu\equiv\mkern5mu
+\bigl(\mathrm{Viol}_{C_t}(w) = \varnothing\bigr).
 \]</span></p>
 <p>This predicate is purely structural and internal to the agent’s
 model.</p>
 <h2 id="the-satisfaction-region">3. The Satisfaction Region</h2>
 <p>Define the <strong>satisfaction region</strong>:</p>
 <p><span class="math display">\[
-\mathcal{S}*t
-;:=;
-{, w \in \Omega_t \mid \mathrm{Sat}*{C_t}(w) ,}.
+\mathcal{S}_t
+\mkern5mu:=\mkern5mu
+\lbrace\thinspace w \in \Omega_t \mid \mathrm{Sat}_{C_t}(w)
+\thinspace\rbrace.
 \]</span></p>
 <p>ATI constrains how <span class="math inline">\(\mathcal{S}_t\)</span>
 may evolve across interpretation-preserving refinements.</p>
@@ -125,7 +126,7 @@ Constraint</h2>
 class="math inline">\(T = (R, \tau_R, \sigma_R)\)</span> satisfying
 interpretation preservation:</p>
 <p><span class="math display">\[
-\mathcal{S}*{t+1} \subseteq R*\Omega(\mathcal{S}_t).
+\mathcal{S}_{t+1} \subseteq R_\Omega(\mathcal{S}_t).
 \]</span></p>
 <p>Interpretation:</p>
 <blockquote>
@@ -184,7 +185,7 @@ weakening to full collapse.</li>
 </ul>
 <p>Vacuity is the extreme case:</p>
 <p><span class="math display">\[
-\mathcal{S}*{t+1} = \Omega*{t+1}.
+\mathcal{S}_{t+1} = \Omega_{t+1}.
 \]</span></p>
 <p>ATI forbids all intermediate expansions as well.</p>
 <h2 id="stress-tests">7. Stress Tests</h2>

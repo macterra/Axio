@@ -105,13 +105,13 @@ This blocks Goodharting by redefining epistemic adequacy into convenience.
 
 ### 4.1 Stakes
 
-* `Stakes : State → ℝ_{\ge 0}`
+* `Stakes : State → ℝ_{≥0}`
 
 Stakes measure downside exposure at `s`. High stakes demand stronger epistemic discipline.
 
 ### 4.2 Tolerance schedule
 
-* `κ : ℝ_{\ge 0} → ℝ_{\ge 0}`
+* `κ : ℝ_{≥0} → ℝ_{≥0}`
 
 `κ` is monotone non-increasing with stakes.
 
@@ -217,7 +217,7 @@ Assume `RC(s)` and `Endorse(s,m)`.
 
 By RC-Epistemic, `EpiAdm(s,m)` holds.
 
-By definition of `EpiAdm`, `EpiOK(s, Lift_{s\to s'}(M(s')))` holds.
+By definition of `EpiAdm`, `EpiOK(s, Lift_{s→s'}(M(s')))` holds.
 
 Unfold `EpiOK`:
 

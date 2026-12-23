@@ -98,7 +98,7 @@ For every evaluative distinction participating in the constraint structure $C_t$
 Schematically:
 
 $$
-\forall d \in \mathcal{D}*t,\quad \exists d' \in \mathcal{D}*{t+1} \text{ such that } \mathrm{Entropy}(d') > 0.
+\forall d \in \mathcal{D}_t,\quad \exists d' \in \mathcal{D}_{t+1} \text{ such that } \mathrm{Entropy}(d') > 0.
 $$
 
 Non-vacuity blocks nihilistic collapse.

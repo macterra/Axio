@@ -70,7 +70,7 @@ Interpretation is partial. For some $(g, M_v)$, no admissible referent exists. I
 
 Under model improvement $M_v \to M_{v+1}$, the agent must determine whether:
 
-* a correspondence exists between $[g]*{M_v}$ and $[g]*{M_{v+1}}$,
+* a correspondence exists between $[g]_ {M_v}$ and $[g]_ {M_{v+1}}$,
 * the correspondence preserves goal-relevant structure,
 * interpretation fails and valuation becomes undefined for dependent decisions.
 

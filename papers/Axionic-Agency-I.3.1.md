@@ -24,12 +24,12 @@ No new axioms are introduced. No claims are made about morality, governance, or 
 
 Every attempted rescue of egoism follows the same pattern.
 
-1. Introduce a predicate (P): causal continuity, originality, location, substrate, or resource allocation.
-2. Assert that exactly one entity uniquely satisfies (P).
+1. Introduce a predicate $P$: causal continuity, originality, location, substrate, or resource allocation.
+2. Assert that exactly one entity uniquely satisfies $P$.
 3. Privilege that entity as the sole object of terminal value.
 4. Treat failures of uniqueness as pathological, negligible, or irrelevant.
 
-I.3 invalidates step (4) for reflective agents. A reflectively coherent agent cannot ignore reachable refinements of its own model. If uniqueness of (P) is contingent under admissible model refinement, valuation grounded in (P) is unstable.
+I.3 invalidates step (4) for reflective agents. A reflectively coherent agent cannot ignore reachable refinements of its own model. If uniqueness of $P$ is contingent under admissible model refinement, valuation grounded in $P$ is unstable.
 
 The sections that follow examine each proposed predicate in its strongest available form.
 
@@ -47,7 +47,7 @@ Causal continuity is a genuine physical relation. Many intuitions about survival
 
 The failure occurs at the point where description is promoted into privilege. In any model that admits multiple continuations satisfying the agent’s own criteria for causal continuity—parallel forks, synchronized simulations, copy-and-continue systems—the move from “this chain is causally continuous” to “this chain is terminally privileged” requires an indexical injection.
 
-Causal continuity can define a class. Egoism requires selecting a unique member of that class as the sole object of terminal concern. In a branching event (A \to {B, C}) where both (A \to B) and (A \to C) satisfy the continuity predicate, privileging only (B) cannot be derived from continuity alone.
+Causal continuity can define a class. Egoism requires selecting a unique member of that class as the sole object of terminal concern. In a branching event $A \to \lbrace B, C\rbrace$ where both $A \to B$ and $A \to C$ satisfy the continuity predicate, privileging only $B$ cannot be derived from continuity alone.
 
 ### 2.4 Verdict
 
