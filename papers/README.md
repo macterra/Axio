@@ -248,11 +248,11 @@ This series develops the **Anchored Causal Verification (ACV)** protocol family:
 * **[VI.7 — Agency Survivability Under Structural Pressure](Axionic-Agency-VI.7.md)**
   Agency does not collapse under competition, scarcity, or forced turnover within moderate horizons.
 
-* **[VI.8 — Eligibility Without Optimization](Axionic-Agency-VI.8.md)**
-  Constitutional succession where semantics constrain authority only at transfer boundaries, not during operation.
+* **[VI.8 — Authority Without Semantics](Axionic-Agency-VI.8.md)**
+  Lease-based authority persists, renews, and passes on even when semantic obligations fail.
 
-* **[VI.9 — Experimental Validation of Constitutional Succession](Axionic-Agency-VI.9.md)**
-  Controlled experiments on eligibility-coupled authority transfer.
+* **[VI.9 — Eligibility Without Optimization](Axionic-Agency-VI.9.md)**
+  Constitutional succession where semantics constrain authority only at transfer boundaries, not during operation.
 
 This series establishes that at least one constitutive invariant—kernel integrity—can be enforced architecturally under adversarial pressure, providing the foundation for Reflective Sovereign Agents.
 
