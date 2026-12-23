@@ -25,7 +25,7 @@ Use one machine U with two entry modes. On a leading 1, erase the prefix, move r
 The initial word w occupies consecutive cells starting at position zero. The head starts at zero. At step k let the allocated interval be the smallest integer interval containing the origin, the initial input and all head positions through k. Its length is Sₖ. Thus
 
 $$
-S_0=\max(1,|w|),\qquad S_{k+1}\in\{S_k,S_k+1\}.
+S_0=\max(1,|w|),\qquad S_{k+1}\in\lbrace S_k,S_k+1\rbrace.
 $$
 
 Visited blanks count. Erasing a cell never refunds capacity. Neither elapsed time nor distance travelled back and forth consumes additional cells. A capacity B is admissible if it is an integer at least S₀. It bounds the simulated tape. U has no capacity sensor.

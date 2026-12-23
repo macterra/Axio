@@ -85,15 +85,15 @@ The launch angle is kπ/2 minus twice arctan(3/20), since the half-angle paramet
 The low and high bit signs, read at launch and all accepted events, are
 
 $$
-L=\mathbf 1\{10XY-X^2+Y^2>0\},\qquad
-H=\mathbf 1\{-10X-3Y>0\}.
+L=\mathbf 1\lbrace10XY-X^2+Y^2>0\rbrace,\qquad
+H=\mathbf 1\lbrace-10X-3Y>0\rbrace.
 $$
 
 When d < 1/20 report Dispatch, head zero and the word 0LH. When 1/20 < d < 1/5 report Check, head one and the word #LH. Here # is the left marker. For d > 1/5 the tape is #LH, and the remaining fields are
 
 $$
 \text{Carry if }U+W>1/2,\quad\text{Return otherwise},
-\qquad h=\mathbf1\{W>-2/5\}+\mathbf1\{W>2/5\}+\mathbf1\{W>17/20\}.
+\qquad h=\mathbf1\lbrace W>-2/5\rbrace+\mathbf1\lbrace W>2/5\rbrace+\mathbf1\lbrace W>17/20\rbrace.
 $$
 
 The head reads the symbol at position h, with a blank at position three. These Boolean comparisons on the current state are a fixed finite rational semialgebraic partition. Within each cell the head and bits can be read by constant rational registers with zero rounding error. No extra blank need be represented. Only position three when scanned requires its implicit blank. All comparisons have strict margins at the prescribed observations.

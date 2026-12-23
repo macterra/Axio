@@ -79,7 +79,7 @@ For the last estimate sum the angular and remaining O(u⁴) increments to infini
 Construct vector polynomials Pₘ in u, unrelated to the binary period, starting with P₀ = y*. Write the invariance residual as
 
 $$
-\mathcal R[P](u)=P(u)+u^3B(u,P(u))-P(u-u^4 a(u,P(u))).
+\mathcal R\lbrack P\rbrack(u)=P(u)+u^3B(u,P(u))-P(u-u^4 a(u,P(u))).
 $$
 
 The constant polynomial has residual O(u⁴). If the residual of Pₘ starts with c times the power m+4, adding a term d times the power m+1 changes that coefficient to

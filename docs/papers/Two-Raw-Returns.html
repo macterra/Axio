@@ -168,12 +168,11 @@ states can already differ at the first return.</p>
 <p>For binary relative position (X,Y) use</p>
 <p><span class="math display">\[
 c=X^2-Y^2,\qquad s=2XY,\qquad
-L&#39;=\mathbf1\{c&lt;0\},
+L&#39;=\mathbf1\lbrace c&lt;0\rbrace,
 \]</span></p>
 <p><span class="math display">\[
-H&#39;=\mathbf1\{\mathrm{Im}(c+is)^8&lt;0\}
-\ \mathsf{XOR}\
-\mathbf1\{5c&gt;3(X^2+Y^2),\ s&lt;0\}.
+H&#39;=\mathbf1\lbrace\mathrm{Im}(c+is)^8&lt;0\rbrace
+\ \mathsf{XOR}\ \mathbf1\lbrace5c&gt;3(X^2+Y^2),\ s&lt;0\rbrace.
 \]</span></p>
 <p>XOR here denotes a Boolean combination defining a fixed semialgebraic
 partition. The first high-bit sign reads H throughout the three

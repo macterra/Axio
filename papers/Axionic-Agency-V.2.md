@@ -58,9 +58,8 @@ Define hard loss between two feasible policies:
 
 $$
 H_i(\pi_1 \rightarrow \pi_2)
-=
-P_i^{\pi_1}\!\left(
-\Omega_i \setminus \operatorname{supp}\!\left(P_i^{\pi_2}\right)
+= P_i^{\pi_1}\negthinspace\left(
+\Omega_i \setminus \mathrm{supp}\negthinspace\left(P_i^{\pi_2}\right)
 \right)
 $$
 
@@ -68,9 +67,8 @@ Define soft deformation:
 
 $$
 K_i(\pi_1 \rightarrow \pi_2)
-=
-D_{\mathrm{KL}}\!\left(
-P_i^{\pi_1}(\cdot \mid s)\,\|\,P_i^{\pi_2}(\cdot \mid s)
+= D_{\mathrm{KL}}\negthinspace\left(
+P_i^{\pi_1}(\cdot \mid s)\thinspace\Vert\thinspace P_i^{\pi_2}(\cdot \mid s)
 \right)
 $$
 
@@ -80,10 +78,9 @@ Define individual agency loss as
 
 $$
 \Delta A_i(\pi_1 \rightarrow \pi_2)
-=
-\alpha\,H_i(\pi_1 \rightarrow \pi_2)
+= \alpha\thinspace H_i(\pi_1 \rightarrow \pi_2)
 +
-\beta\,K_i(\pi_1 \rightarrow \pi_2)
+\beta\thinspace K_i(\pi_1 \rightarrow \pi_2)
 $$
 
 with $\alpha,\beta>0$.
@@ -100,9 +97,8 @@ For a population $P$ with standing weights $w_i$,
 
 $$
 \mathcal{L}(\pi_1 \rightarrow \pi_2)
-=
-\sum_{i \in P}
-w_i\,\Delta A_i(\pi_1 \rightarrow \pi_2)
+= \sum_{i \in P}
+w_i\thinspace\Delta A_i(\pi_1 \rightarrow \pi_2)
 $$
 
 Non-uniform $w_i$ are permitted, but must be **explicit, justified, and owned**, as standing asymmetry is the enabling condition for sacrificial regimes.
@@ -115,10 +111,9 @@ Institutions operate under objectives of the form
 
 $$
 J(\pi)
-=
--\,G(\pi)
+= -\thinspace G(\pi)
 +
-\lambda\,C(\pi)
+\lambda\thinspace C(\pi)
 $$
 
 where $G(\pi)$ is goal attainment (stability, compliance, victory, growth), $C(\pi)$ is cost to decision-bearing actors (political, legal, reputational), and $\lambda$ is a tradeoff parameter.
@@ -131,8 +126,7 @@ Define **standing sensitivity** as
 
 $$
 S_i
-=
-\left|
+= \left|
 \frac{\partial C}{\partial \Delta A_i}
 \right|.
 $$

@@ -138,8 +138,8 @@ The following head and control cells use only Z. Endpoints are excluded. Rows de
 Use these inner-position tests for the tape in both scaled and unscaled units,
 
 $$
-L=\mathbf1\{X^2-Y^2+XY/5<0\},\qquad
-H_b=\mathbf1\{3X+4Y<0\}.
+L=\mathbf1\lbrace X^2-Y^2+XY/5<0\rbrace,\qquad
+H_b=\mathbf1\lbrace3X+4Y<0\rbrace.
 $$
 
 The tape is #LHᵦ with a blank to its right. The scanned symbol is selected by head position. The integer head and digits can use constant rational registers in each strict cell.

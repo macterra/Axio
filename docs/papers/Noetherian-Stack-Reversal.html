@@ -133,7 +133,7 @@ a with those indices satisfy</p>
 \begin{aligned}
 |f_j-a_j|&amp;\le\eta &amp;&amp;(-m\le j\le m),\\
 |a_{j+1}-ba_j|&amp;\le D &amp;&amp;(-m\le j&lt;0),\\
-|a_j-ba_{j+1}|&amp;\le D &amp;&amp;(0\le j&lt;m). \qquad (1)
+|a_j-ba_{j+1}|&amp;\le D &amp;&amp;(0\le j\lt m). \qquad (1)
 \end{aligned}
 \]</span></p>
 <p>Then</p>
@@ -207,8 +207,8 @@ H_{ij}(x)=G_{ij}(x)(f_j-b^{j-i}f_i). \qquad (2)
 <p>Both families shift their two indices together under T. Consider the
 ideals</p>
 <p><span class="math display">\[
-\mathcal I=\langle H_{ij}:i&lt;j\le0\rangle,\qquad
-\mathcal J=\langle G_{ij}:0\le i&lt;j\rangle.
+\mathcal I=\langle H_{ij}:i\lt j\le0\rangle,\qquad
+\mathcal J=\langle G_{ij}:0\le i\lt j\rangle.
 \]</span></p>
 <p>The first is mapped into itself by the backward shift. The second is
 mapped into itself by the forward shift. Lemma 3 gives invariance under
@@ -219,8 +219,8 @@ given pair, shift both indices until they are on the defining side and
 then use invariance.</p>
 <p>Choose nonempty finite generating subfamilies indexed by</p>
 <p><span class="math display">\[
-\mathcal P\subset\{(i,j):i&lt;j\le0\},\qquad
-\mathcal S\subset\{(i,j):0\le i&lt;j\}.
+\mathcal P\subset\lbrace(i,j):i\lt j\le0\rbrace,\qquad
+\mathcal S\subset\lbrace(i,j):0\le i\lt j\rbrace.
 \]</span></p>
 <p>If an ideal is zero, any one of its displayed zero generators
 suffices. If the denominator-product ideal is zero, no valid segment
@@ -251,7 +251,7 @@ decay bounds on f with D replaced by the enlarged constant. Iterating
 the push bound gives</p>
 <p><span class="math display">\[
 |f_j-b^{j-i}f_i|\le C_m
-\qquad(-m\le i&lt;j\le0).
+\qquad(-m\le i\lt j\le0).
 \]</span></p>
 <p>At the past pairs, (2) gives</p>
 <p><span class="math display">\[
@@ -323,7 +323,7 @@ x_t=b^t,\qquad y_t=b^{2N-t}.
 \]</span></p>
 <p>Use the following strict selection rule and readouts,</p>
 <p><span class="math display">\[
-x&lt;by:\quad f^{(1)}(x,y)=\frac{x-1}{b-1},\qquad
+x\lt by:\quad f^{(1)}(x,y)=\frac{x-1}{b-1},\qquad
 x&gt;by:\quad f^{(2)}(x,y)=\frac{y-1}{b-1}.
 \]</span></p>
 <p>The ratio of x to y is an even integer power of b, so neither strict

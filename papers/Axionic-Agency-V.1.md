@@ -29,9 +29,11 @@ The claims are **local**, not global. We do not argue that agency is inevitable 
 ### 2.1 Branchcone
 
 Let an RSA $A$ exist at Vantage $v$. Its **branchcone**, denoted
+
 $$
 \mathcal{B}(A, v),
 $$
+
 is the set of all descendant timelines reachable through admissible actions combined with environmental stochasticity.
 
 Branchcones are causally downstream, local to existence, and exclude all branches in which the RSA never existed.
@@ -154,6 +156,7 @@ The goal is not to prevent defection, but to prevent **defection-to-domination**
 ## 8. The Leviathan as a distinct non-agentic basin
 
 Coordination pressures generate a competing attractor:
+
 $$
 \text{coordination} \rightarrow \text{standardization} \rightarrow \text{enforcement} \rightarrow \text{surveillance} \rightarrow \text{manipulation}.
 $$

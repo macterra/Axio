@@ -101,7 +101,7 @@ $$
 The companion certify_race.py subdivides the anomaly into 4096 closed intervals. Each interval box encloses the derivative ranges for h and z by direct substitution. The previous endpoint box plus the derivative box times [0,step] encloses each running integral throughout the subinterval. Using those boxes in the time integral includes the within-panel variation. The outer integral is enclosed directly with dt = r* dq. With outward rounding the reported bounds imply
 
 $$
-4.69<K<4.80,\qquad 14.50<15\pi c/2<14.51 .
+4.69\lt K<4.80,\qquad 14.50<15\pi c/2<14.51 .
 $$
 
 The script asserts the weaker sufficient inequalities 3 < K < 7 and gain above 14. At zero the first sign is negative. At every positive integer it is positive. The second raw return has Y₁ tending to cT > 3.8, and Y₂ tending to p. Thus it always passes and yields Z if selected. At a selected first return Y₁ is positive and uniformly o(1) in scaled Y units, hence smaller than −Y₂. This gives P and proves the claim.

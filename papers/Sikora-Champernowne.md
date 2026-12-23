@@ -32,7 +32,7 @@ We call $n$ admissible starting at $3$ for $b=2$, at $2$ for $b=3,4$, and at $1$
 **Theorem 1 (first generation).** For every admissible $n$, $r_n$ is an upper convergent of $C_b$. Let $H_n$ be its following partial quotient. Its coefficient index is even, and its base $b$ digit length is
 
 $$
-\boxed{\ell_b(H_n)= E_n+1+3\,\mathbf 1_{b=2}+\mathbf 1_{b=4}.} \qquad (1)
+\boxed{\ell_b(H_n)= E_n+1+3\thinspace\mathbf 1_{b=2}+\mathbf 1_{b=4}.} \qquad (1)
 $$
 
 From the first record in the table onward, the $H_n$ are precisely the successive records, with no omissions.
@@ -109,19 +109,19 @@ Since $C_b$ is irrational, an exact error cannot be a finite mantissa times a po
 
 $$
 c_n=a+\sum_{j\ge1}\left(j-b^{-j-1}-(j-1)b^{-j}\right)u^j,
-\qquad 0<K_n-c_n<2b^{s-S_{n+1}}.
+\qquad 0\lt K_n-c_n<2b^{s-S_{n+1}}.
 $$
 
 In the admissible range $u\le1/5$, the second coefficient exceeds one, $\sum_{j\ge2}ju^j\le(45/16)u^2$, and $2b^{s-S_{n+1}}<u^2/10$. Therefore
 
 $$
-a+\alpha u+u^2<K_n<a+\alpha u+3u^2. \qquad (4)
+a+\alpha u+u^2\lt K_n\lt a+\alpha u+3u^2. \qquad (4)
 $$
 
 For $n=1$, $1<K_n<1+1/b$. For $n=2$ the mantissa $bK_n$ lies between $b-1+1/b$ and $b-1+1/b+1/b^2$. For $n\ge3$,
 
 $$
-0<bK_n-\left(b-1+(b^2-1)b^{-n-1}\right)<3b^{1-2n}.
+0\lt bK_n-\left(b-1+(b^2-1)b^{-n-1}\right)<3b^{1-2n}.
 $$
 
 The upper bound is at most $b^{-n-1}$ for $b^{n-2}\ge3$. This proves the $n-1$ zeros and two trailing digits $b-1$ of [2, (4.2)] by truncation. At $(b,n)=(2,3)$ direct substitution in (2) gives $1.25<2K_3<1.251$ in decimal, hence the binary prefix $1.01$. For [1, Conjecture 4], rounding $10K_n$ to $n-1$ places for $n\ge2$ gives $9+10^{1-n}$ by (4). The exponent is $-(s+1)$, or $-s$ for the unshifted $K_1$.
@@ -131,7 +131,7 @@ The upper bound is at most $b^{-n-1}$ for $b^{n-2}\ge3$. This proves the $n-1$ z
 For a reduced fraction $p/q\ne x$ write $R_x(p/q)=1/(q^2|x-p/q|)$. We use two classical continued-fraction facts [4]. By Legendre's criterion $R_x(p/q)>2$ implies that $p/q$ is a convergent. For a convergent of an irrational number with following coefficient $h$,
 
 $$
-h<R_x(p/q)<h+2. \qquad (5)
+h\lt R_x(p/q)\lt h+2. \qquad (5)
 $$
 
 Indeed the reciprocal approximation coefficient equals the next complete quotient plus the preceding denominator divided by $q$. The upper bound also holds for a nonterminal convergent of a rational in its canonical finite expansion. To apply Legendre's criterion to a rational target, one can approach it by irrationals sharing that expansion as a prefix with the next coefficient tending to infinity. A fixed strict inequality persists, and the denominators beyond the prefix eventually exceed any fixed $q$.
@@ -145,10 +145,10 @@ $$
 For all admissible $n$, (4) gives
 
 $$
-\frac{d^2}{a}(1+u/4)<W_n<\frac{d^2}{a}(1-u)^{-4}.
+\frac{d^2}{a}(1+u/4)\lt W_n<\frac{d^2}{a}(1-u)^{-4}.
 $$
 
-For the lower bound use $(1+u/4)(1+2u+6u^2)<1+4u$ for $0<u\le1/5$. In base two, $8<W_n<16$ and in base four, $4<W_n<16$. In the other bases $1<W_n<b$ (use $u\le1/9$ for odd bases and $u\le1/36$ for even $b\ge6$). The lower margins still hold after subtracting two from $b^{E_n}W_n$ for $n\ge2$, except possibly $(2,3)$. Indeed in base two $E_n=2^n-2n-3$, so $2u\,2^{E_n}\ge4$ from $n=4$ on. For $b\ge3$, $E_n\ge E_2=(2b-1)(b-1)-6$ and $b^{E_2}/(b-1)>2$.
+For the lower bound use $(1+u/4)(1+2u+6u^2)<1+4u$ for $0<u\le1/5$. In base two, $8<W_n<16$ and in base four, $4<W_n<16$. In the other bases $1<W_n<b$ (use $u\le1/9$ for odd bases and $u\le1/36$ for even $b\ge6$). The lower margins still hold after subtracting two from $b^{E_n}W_n$ for $n\ge2$, except possibly $(2,3)$. Indeed in base two $E_n=2^n-2n-3$, so $2u\thinspace2^{E_n}\ge4$ from $n=4$ on. For $b\ge3$, $E_n\ge E_2=(2b-1)(b-1)-6$ and $b^{E_2}/(b-1)>2$.
 
 For $n=1$, $E_1=b-5$. The bounds for $W_n$ with $d=1$ give (1) directly for $b\ge7$. In the remaining cases $(2,3),(5,1),(6,1)$ the reciprocal approximation coefficients lie respectively in $(5,6),(2,3),(11,12)$ by (2) and the tail bound. The exact following coefficients are $5,1,10$ by the finite calculation below. Thus all admissible $r_n$ are convergents. Since $r_n>C_b$, each has odd index and the following coefficient has even index, proving Conjecture 3. The length formula (1) agrees with [2, (4.3)] because
 
@@ -212,7 +212,7 @@ For the initial step $n=1,\ b\ge28$, use $M(r_1)\le(b-1)^2$, $D<b^9$ and $E_1=b-
 For every reduced competing fraction with $q_n<q<q_{n+1}$, replacing $y$ by $C_b$ changes the scaled error by at most
 
 $$
-q_{n+1}^2(r_{n+1}-C_b)=1/R_{C_b}(r_{n+1})<b^{-E_{n+1}}.
+q_{n+1}^2(r_{n+1}-C_b)=1/R_{C_b}(r_{n+1})\lt b^{-E_{n+1}}.
 $$
 
 Consequently $R_{C_b}(p/q)<2b^{E_n-2}<H_n$. By (5) no intervening coefficient is a record.
@@ -313,7 +313,7 @@ $$
 The matrix taking $(P,Q)$ to $(j,h)$ has determinant $D^2$. Applying its adjugate shows that $g=\gcd(j,h)$ divides $D^2$. Also $vj-u_0h=Dk$. We claim
 
 $$
-\boxed{g=2\cdot3^8\cdot p^e=13122\,p^e,\qquad p=11393.} \qquad (10)
+\boxed{g=2\cdot3^8\cdot p^e=13122\thinspace p^e,\qquad p=11393.} \qquad (10)
 $$
 
 **Small primes.** We have $\nu_2(D)=1$, $4\mid A$ and $5\nmid D$. Since $(P,Q)$ is primitive, $\nu_2(g)=1$. For the prime three, $10^i\equiv1+9i\bmod27$ gives
@@ -324,7 +324,7 @@ $$
 
 Both $\nu_3(D)$ and $\nu_3(Ak)$ are at least eight. The first equals eight exactly for $n\equiv2\bmod3$, the second exactly for $n\not\equiv2\bmod3$. Indeed $D=9U^2F(B)$ and $Ak$ is $9V^2F(L)$ times a power of ten. Since $(P,Q)$ and $(u_0,v)$ are primitive, the smaller of the two distinct valuations is $\nu_3(g)$.
 
-**Other primes.** Let $r\notin\{2,3,5\}$ be prime. If $r\mid D$, then $r\nmid A$, since a common divisor of $U,V$ divides 9 and $F(1/10)=-9/10$. Thus $r\mid g$ is equivalent to $r\mid D$ and $r\mid k$. A common factor of $U$ and $F(L)$ is again excluded by $F(1/10)$. Consequently
+**Other primes.** Let $r\notin\lbrace2,3,5\rbrace$ be prime. If $r\mid D$, then $r\nmid A$, since a common divisor of $U,V$ divides 9 and $F(1/10)=-9/10$. Thus $r\mid g$ is equivalent to $r\mid D$ and $r\mid k$. A common factor of $U$ and $F(L)$ is again excluded by $F(1/10)$. Consequently
 
 $$
 r\mid g\quad\Longleftrightarrow\quad r\mid F(L)\ \text{and}\ r\mid F(10L).
@@ -333,7 +333,7 @@ $$
 The six-by-six Sylvester determinant gives
 
 $$
-|\mathrm{Res}_t(F(t),F(10t))|=2^5\,3^6\,5^3\,157\,11393.
+|\mathrm{Res}_t(F(t),F(10t))|=2^5\thinspace3^6\thinspace5^3\thinspace157\thinspace11393.
 $$
 
 For each remaining prime start at $t=1$, replace $t$ by $10t\bmod r$ until the first return to one, and test both cubic values at every step.
@@ -372,7 +372,7 @@ Integrality follows from the factors of 2 and 3 above. Substituting (10) into $|
 
 $$
 \boxed{\mathrm{den}(z)=
-10^Z\,\frac{10^T P_\ast-Q_\ast}{p^e}.} \qquad (12)
+10^Z\thinspace\frac{10^T P_\ast-Q_\ast}{p^e}.} \qquad (12)
 $$
 
 For $B\ge1000$,
@@ -403,9 +403,9 @@ $$
 By (3), $q_n<d_z<q_{n+1}$, since $s>10m$, $m>10\ell$ and $\ell\ge9(n-2)$. From (9),
 
 $$
-0.092\,p^{2e}10^{J+1}
-<R_{C_{10}}(z)
-<0.099\,p^{2e}10^{J+1}. \qquad (13)
+0.092\thinspace p^{2e}10^{J+1}
+\lt R_{C_{10}}(z)
+<0.099\thinspace p^{2e}10^{J+1}. \qquad (13)
 $$
 
 Indeed $2s-m-2I=J+1$ and the remaining factor is the reciprocal of $Z_\ast(p^ed_z/10^I)^2$. Since $J\ge140$, Legendre's criterion and (5) give a convergent with a following coefficient of length (8). For each of $e=0,1,2$ the interval in (13) lies strictly between the corresponding consecutive powers of ten even after subtracting two at its lower endpoint. The error sign gives odd coefficient index.

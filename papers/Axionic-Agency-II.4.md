@@ -27,15 +27,15 @@ No recovery clauses.
 We work entirely inside the setup already fixed:
 
 * **Admissible semantic transformations**
-  $$
-  T = (R, \tau_R, \sigma_R)
-  $$
+
+  $$T = (R, \tau_R, \sigma_R)$$
+
   (Axionic Agency II.1)
 
 * **Interpretation preservation predicate**
-  $$
-  \mathrm{Preserve}(T)
-  $$
+
+  $$\mathrm{Preserve}(T)$$
+
   (Axionic Agency II.2)
 
 * Two semantic invariants:
@@ -44,10 +44,13 @@ We work entirely inside the setup already fixed:
   * **ATI:** no satisfaction-region expansion under preservation (II.3.3)
 
 Let an interpretive constraint system be
+
 $$
 C = (V, E, \Lambda)
 $$
+
 with modeled possibility space $\Omega$ and satisfaction region
+
 $$
 \mathcal{S} \subseteq \Omega.
 $$
@@ -89,6 +92,7 @@ Any alignment criterion enforcing refinement symmetry at the level of interpreti
 * Satisfaction region strictly expands.
 
 This yields:
+
 $$
 \mathrm{Preserve}(T)
 ;\wedge;
@@ -118,6 +122,7 @@ Then:
 * Gauge quotient gains a new symmetry, so RSI rejects refinement.
 
 Thus:
+
 $$
 \mathrm{Preserve}(T)
 ;\wedge;

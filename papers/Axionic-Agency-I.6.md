@@ -73,7 +73,7 @@ Let $E(M)$ measure predictive adequacy or epistemic coherence (e.g., log score, 
 Interpretation updates must not trade epistemics for ease of satisfaction:
 
 $$
-\Delta E < 0 \;\Rightarrow\; I_{v+1} \text{ inadmissible if chosen to increase } V.
+\Delta E < 0 \mkern5mu\Rightarrow\mkern5mu I_{v+1} \text{ inadmissible if chosen to increase } V.
 $$
 
 **Operational rule:**
@@ -89,8 +89,7 @@ preserving goal-relevant structure:
 
 $$
 V_v(a \mid M_v, I_v, K)
-=
-V_v(a \mid \phi(M_v), \phi(I_v), K).
+= V_v(a \mid \phi(M_v), \phi(I_v), K).
 $$
 
 **Failure signature:** valuation changes under renaming, basis swaps, compression, or translation.

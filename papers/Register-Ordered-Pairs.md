@@ -79,7 +79,7 @@ $$
 In particular the line is advanced by the first turn when computing the second. Substitution of Section 3 into the derivative and trimming the shifted endpoints costs O(η²+(1+C)δ) in the scaled integral. From the parent launch identity the initial scaled discrepancy is O((1+C)²δ). The multiplier (5l/4)³ differs from one by O((1+C)δ). Thus at turn j ≤ 2,
 
 $$
-F_j=(a,b)+\sum_{0\le m<j} I_m+O(\eta^2+(1+C)^2\delta).
+F_j=(a,b)+\sum_{0\le m\lt j} I_m+O(\eta^2+(1+C)^2\delta).
 $$
 
 The remainder tends uniformly to zero. This argument requires approximation of changes to orbital elements. Direct comparison of nearby positions followed by multiplication by S³ would not suffice.

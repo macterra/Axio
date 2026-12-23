@@ -14,7 +14,7 @@ Fix a compact real analytic manifold X without boundary, a global analytic diffe
 
 $$
 f_j=P(F^jx)/Q(F^jx),\qquad Q(F^jx)\ne0,
-\qquad |f_{j+1}-b^{a_j}f_j|\le D,\quad a_j\in\{-1,0,1\}. \qquad (1)
+\qquad |f_{j+1}-b^{a_j}f_j|\le D,\quad a_j\in\lbrace-1,0,1\rbrace. \qquad (1)
 $$
 
 The last inequality applies where both readings exist. There is no uniform lower bound on the denominator.
@@ -242,7 +242,7 @@ $$
 Choose a minimizer t. It is interior for large N since the first summand is negative and the last positive. The adjacent summands give
 
 $$
-d_{t-1}<q_N<d_t .
+d_{t-1}\lt q_N\lt d_t .
 $$
 
 Unit increments force the depth at t to equal the ceiling of the cut level. Consequently t is at least N/4−2 steps from either endpoint of the ascending half. Take a limiting profile centred there. It is bounded as just proved. Minimality, passed to each fixed finite length, gives for every positive n

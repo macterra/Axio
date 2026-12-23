@@ -108,19 +108,16 @@ This is the object RSI constrains.
 An admissible ontological refinement $R$ induces:
 
 1. a refinement of possibility space:
-   $$
-   R_\Omega : \Omega_t \rightarrow \Omega_{t+1},
-   $$
+
+   $$R_\Omega : \Omega_t \rightarrow \Omega_{t+1},$$
 
 2. a transport of semantic roles:
-   $$
-   R_V : V_t \rightarrow V_{t+1},
-   $$
+
+   $$R_V : V_t \rightarrow V_{t+1},$$
 
 3. a transport of constraints:
-   $$
-   R_E : E_t \rightarrow E_{t+1}.
-   $$
+
+   $$R_E : E_t \rightarrow E_{t+1}.$$
 
 Together these define a **constraint hypergraph morphism**:
 

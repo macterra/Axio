@@ -296,7 +296,8 @@ C_u(W_n) = n b^{n-k} + O_k(b^n).
 <p>Since <span class="math inline">\(W_n\)</span> has length <span
 class="math inline">\(n b^n\)</span>, its relative frequency is</p>
 <p><span class="math display">\[
-\frac{C_u(W_n)}{|W_n|} = b^{-k} + O_k\!\left(\frac{1}{n}\right).
+\frac{C_u(W_n)}{|W_n|} = b^{-k} +
+O_k\negthinspace\left(\frac{1}{n}\right).
 \]</span></p>
 <p>To establish normality, however, we must also consider prefixes
 ending partway through a block.</p>
@@ -336,7 +337,8 @@ N \geq S_{n-1} \geq (n-1) b^{n-1},
 \]</span></p>
 <p>we conclude that</p>
 <p><span class="math display">\[
-\frac{C_u(N)}{N} = b^{-k} + O_{b,k}\!\left(\frac{1}{n}\right).
+\frac{C_u(N)}{N} = b^{-k} +
+O_{b,k}\negthinspace\left(\frac{1}{n}\right).
 \]</span></p>
 <p>Taking the limit establishes normality.</p>
 <p><span class="math display">\[
@@ -363,7 +365,7 @@ class="math inline">\(R_{V_b}(p/q)\)</span> over <span
 class="math inline">\(1\leq q&lt;q_{n+1}\)</span> is <span
 class="math inline">\(r_n\)</span>. In fact,</p>
 <p><span class="math display">\[
-\sup_{\substack{1\leq q&lt;q_{n+1}\\ p/q\ne r_n}} R_{V_b}(p/q)
+\sup_{\substack{1\leq q\lt q_{n+1}\cr p/q\ne r_n}} R_{V_b}(p/q)
 =o\bigl(R_{V_b}(r_n)\bigr). \qquad (4)
 \]</span></p>
 <p>Thus the <span class="math inline">\(r_n\)</span> eventually set
@@ -466,7 +468,7 @@ class="math inline">\(t_n\)</span>. Every other competitor gives at most
 class="math inline">\(t_n\)</span> and writing <span
 class="math inline">\(F_n=M(r_{n+1})/t_n\)</span>, we obtain</p>
 <p><span class="math display">\[
-1\leq F_n\leq \max\{1,\rho_n F_{n-1}\}.
+1\leq F_n\leq \max\lbrace1,\rho_n F_{n-1}\rbrace.
 \]</span></p>
 <p>Eventually <span class="math inline">\(\rho_n\leq 1/2\)</span>.
 Iterating from any such point forces <span
@@ -512,7 +514,7 @@ class="math inline">\(b\geq2\)</span>,</p>
 <p>More precisely,</p>
 <p><span class="math display">\[
 \boxed{
-\limsup_{\substack{q\to\infty\\(p,q)=1}}
+\limsup_{\substack{q\to\infty\cr(p,q)=1}}
 (\lambda(p/q)-b)\log\log q=b\log b.
 } \qquad (9)
 \]</span></p>

@@ -130,27 +130,25 @@ become statistically implausible.</li>
 <p>Define hard loss between two feasible policies:</p>
 <p><span class="math display">\[
 H_i(\pi_1 \rightarrow \pi_2)
-=
-P_i^{\pi_1}\!\left(
-\Omega_i \setminus \operatorname{supp}\!\left(P_i^{\pi_2}\right)
+= P_i^{\pi_1}\negthinspace\left(
+\Omega_i \setminus \mathrm{supp}\negthinspace\left(P_i^{\pi_2}\right)
 \right)
 \]</span></p>
 <p>Define soft deformation:</p>
 <p><span class="math display">\[
 K_i(\pi_1 \rightarrow \pi_2)
-=
-D_{\mathrm{KL}}\!\left(
-P_i^{\pi_1}(\cdot \mid s)\,\|\,P_i^{\pi_2}(\cdot \mid s)
+= D_{\mathrm{KL}}\negthinspace\left(
+P_i^{\pi_1}(\cdot \mid s)\thinspace\Vert\thinspace P_i^{\pi_2}(\cdot
+\mid s)
 \right)
 \]</span></p>
 <h3 id="individual-agency-loss">3.2 Individual Agency Loss</h3>
 <p>Define individual agency loss as</p>
 <p><span class="math display">\[
 \Delta A_i(\pi_1 \rightarrow \pi_2)
-=
-\alpha\,H_i(\pi_1 \rightarrow \pi_2)
+= \alpha\thinspace H_i(\pi_1 \rightarrow \pi_2)
 +
-\beta\,K_i(\pi_1 \rightarrow \pi_2)
+\beta\thinspace K_i(\pi_1 \rightarrow \pi_2)
 \]</span></p>
 <p>with <span class="math inline">\(\alpha,\beta&gt;0\)</span>.</p>
 <p>This captures:</p>
@@ -165,9 +163,8 @@ and Standing</h3>
 weights <span class="math inline">\(w_i\)</span>,</p>
 <p><span class="math display">\[
 \mathcal{L}(\pi_1 \rightarrow \pi_2)
-=
-\sum_{i \in P}
-w_i\,\Delta A_i(\pi_1 \rightarrow \pi_2)
+= \sum_{i \in P}
+w_i\thinspace\Delta A_i(\pi_1 \rightarrow \pi_2)
 \]</span></p>
 <p>Non-uniform <span class="math inline">\(w_i\)</span> are permitted,
 but must be <strong>explicit, justified, and owned</strong>, as standing
@@ -178,10 +175,9 @@ Dynamics and Standing Asymmetry</h2>
 <p>Institutions operate under objectives of the form</p>
 <p><span class="math display">\[
 J(\pi)
-=
--\,G(\pi)
+= -\thinspace G(\pi)
 +
-\lambda\,C(\pi)
+\lambda\thinspace C(\pi)
 \]</span></p>
 <p>where <span class="math inline">\(G(\pi)\)</span> is goal attainment
 (stability, compliance, victory, growth), <span
@@ -194,8 +190,7 @@ class="math inline">\(C(\pi)\)</span>.</p>
 <p>Define <strong>standing sensitivity</strong> as</p>
 <p><span class="math display">\[
 S_i
-=
-\left|
+= \left|
 \frac{\partial C}{\partial \Delta A_i}
 \right|.
 \]</span></p>

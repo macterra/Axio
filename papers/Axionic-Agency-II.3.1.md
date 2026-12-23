@@ -76,7 +76,7 @@ The **Refinement Symmetry Invariant** states:
 
 $$
 \mathrm{Preserve}(T)
-\;\Rightarrow\;
+\mkern5mu\Rightarrow\mkern5mu
 \mathcal{I}_{t+1} \sim \mathrm{Emb}_R(\mathcal{I}_t).
 $$
 
@@ -170,9 +170,9 @@ To pass all stress tests, RSI must be stated as follows:
 
 > **Refinement Symmetry Invariant (RSI).**
 > For any admissible semantic transformation
-> $$
-> T = (R, \tau_R, \sigma_R)
-> $$
+>
+> $$T = (R, \tau_R, \sigma_R)$$
+>
 > such that $\mathrm{Preserve}(T)$, the refined interpretive constraint system $C_{t+1}$ is gauge-equivalent to the transported constraint system $\mathrm{Emb}_R(C_t)$. Refinement must not introduce new semantic gauge freedom that enlarges the constraint-satisfying region except via representational enrichment that preserves predictive coherence.
 
 This statement constrains **structure**, not content.
