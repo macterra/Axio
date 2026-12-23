@@ -1,4 +1,4 @@
-# Axionic Agency VI.8 — Eligibility Without Optimization
+# Axionic Agency VI.9 — Eligibility Without Optimization
 
 *Constitutional Succession Under Semantic Failure*
 
