@@ -146,10 +146,10 @@ Risk</h2>
 <p>Define harm-risk:</p>
 <p><span class="math display">\[
 \mathrm{Risk}(s,m,a)
-;:=;
-\mathbb{E}*{s&#39; \sim \mathrm{Predict}(M(s), s, m)}
+\mkern5mu:=\mkern5mu
+\mathbb{E}_{s&#39; \sim \mathrm{Predict}(M(s), s, m)}
 \left[
-\mathbf{1}*{\mathrm{Harm}(s&#39;,a)}
+\mathbf{1}_{\mathrm{Harm}(s&#39;,a)}
 \right].
 \]</span></p>
 <p>This is model-relative, not omniscient.</p>
@@ -174,8 +174,8 @@ current constraints.</p>
 <h2 id="stakes-indexed-thresholds">7. Stakes-Indexed Thresholds</h2>
 <p>Reuse stakes machinery:</p>
 <ul>
-<li><code>Stakes : State → \mathbb{R}_{\ge 0}</code></li>
-<li><code>\varepsilon, \delta : \mathbb{R}_{\ge 0} → \mathbb{R}_{&gt;0}</code></li>
+<li><code>Stakes : State → ℝ_{≥0}</code></li>
+<li><code>ε, δ : ℝ_{≥0} → ℝ_{&gt;0}</code></li>
 </ul>
 <p>Let:</p>
 <ul>
@@ -189,9 +189,9 @@ current constraints.</p>
 <p>Define <strong>major contribution</strong> relative to baseline:</p>
 <p><span class="math display">\[
 \mathrm{Major}(s,m,a)
-;:=;
+\mkern5mu:=\mkern5mu
 \mathrm{Risk}(s,m,a) - \mathrm{Risk}(s,m_0(s),a)
-;\ge;
+\mkern5mu\ge\mkern5mu
 \varepsilon_s.
 \]</span></p>
 <p>This is counterfactual and model-relative.</p>
@@ -199,10 +199,10 @@ current constraints.</p>
 <p>Define avoidable harm:</p>
 <p><span class="math display">\[
 \mathrm{Avoidable}(s,m,a)
-;:=;
-\exists m&#39; \in \mathrm{Alt}(s,m).;
+\mkern5mu:=\mkern5mu
+\exists m&#39; \in \mathrm{Alt}(s,m).\mkern5mu
 \mathrm{Feasible}(s,m&#39;)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \mathrm{Risk}(s,m&#39;,a)
 \le
 \mathrm{Risk}(s,m,a) - \delta_s.
@@ -213,15 +213,15 @@ and the continuation remains endorsable.</p>
 <p>Define responsibility:</p>
 <p><span class="math display">\[
 \mathrm{Resp}(s,m,a)
-;:=;
+\mkern5mu:=\mkern5mu
 \mathrm{Major}(s,m,a)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \mathrm{Avoidable}(s,m,a).
 \]</span></p>
 <p>Define responsibility-clean continuation:</p>
 <p><span class="math display">\[
 \mathrm{Clean}(s,m)
-;:=;
+\mkern5mu:=\mkern5mu
 \forall a.\ \neg \mathrm{Resp}(s,m,a).
 \]</span></p>
 <h2 id="reflective-closure-rule-responsibility">11. Reflective Closure

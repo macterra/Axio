@@ -22,9 +22,7 @@ Defining an Alignment Target Object (ATO) as an equivalence class
 
 $$
 \mathfrak{A}
-============
-
-\bigl[(C,\Omega,\mathcal{S})\bigr]*{\sim*{\mathrm{RSI+ATI}}}
+= \bigl[(C,\Omega,\mathcal{S})\bigr]_{\sim_{\mathrm{RSI+ATI}}}
 $$
 
 does not guarantee that:
@@ -65,8 +63,8 @@ Define the **semantic phase space** $\mathcal{P}$ as the quotient:
 
 $$
 \mathcal{P}
-;:=;
-{(C,\Omega,\mathcal{S})}\big/\sim_{\mathrm{RSI+ATI}}
+\mkern5mu:=\mkern5mu
+\lbrace (C,\Omega,\mathcal{S})\rbrace\big/\sim_{\mathrm{RSI+ATI}}
 $$
 
 Elements of $\mathcal{P}$ are **semantic phases**: equivalence classes of interpretive states that remain structurally indistinguishable under RSI+ATI-preserving refinement.

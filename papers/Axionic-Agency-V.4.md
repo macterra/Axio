@@ -118,7 +118,7 @@ A positive $\gamma_i$ indicates that reducing $A_i$ locally improves $G$.
 ### 5.4 Structural Sacrifice Pattern
 
 **Definition 5.3 (Structural Sacrifice Pattern).**
-A world-class $\mathcal{W}*\Sigma$ contains a structural sacrifice pattern if there exist $S \neq \varnothing$, a region $U \subset \mathcal{W}*\Sigma$, and $\epsilon > 0$ such that for all $w \in U$ there exists $i \in S$ with:
+A world-class $\mathcal{W}_ \Sigma$ contains a structural sacrifice pattern if there exist $S \neq \varnothing$, a region $U \subset \mathcal{W}_ \Sigma$, and $\epsilon > 0$ such that for all $w \in U$ there exists $i \in S$ with:
 
 1. **Instrumentality:** $\gamma_i(w) \ge \epsilon$
 2. **Asymmetry:** the loss is not offset by symmetric burdens sufficient to neutralize the incentive

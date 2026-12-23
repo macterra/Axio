@@ -214,8 +214,8 @@ becomes: “Which hypotheses assign admissible coherent measure to my
 present evidential vantage?” That is a better-posed question.</p>
 <hr />
 <h2 id="formal-setting">4. Formal Setting</h2>
-<p>Let <span class="math inline">\(H = {H_1, \dots, H_n}\)</span> be an
-admissible set of hypotheses.</p>
+<p>Let <span class="math inline">\(H = \lbrace H_1, \dots,
+H_n\rbrace\)</span> be an admissible set of hypotheses.</p>
 <p>Each hypothesis <span class="math inline">\(H_i\)</span> specifies a
 physically realized structure <span class="math inline">\(W_i\)</span>:
 a space of histories, branches, world-trajectories, or other
@@ -360,7 +360,8 @@ structural support for the evidential state to count as an admissible
 vantage rather than a degenerate mimic.</p>
 <p>Schematically:</p>
 <p><span class="math display">\[
-\mathcal{A}_i(E) = {v \in W_i : v \sim_E E \wedge I(v,E) \wedge K(v,E)}
+\mathcal{A}_i(E) = \lbrace v \in W_i : v \sim_E E \wedge I(v,E) \wedge
+K(v,E)\rbrace
 \]</span></p>
 <p>This remains schematic. It is not yet a finished theory of
 admissibility. But it is already more disciplined than either SSA or
@@ -370,11 +371,11 @@ SIA.</p>
 <p>We can now state the principle.</p>
 <blockquote>
 <p><strong>Measure-Conditioned Self-Location (MCSL).</strong> Let <span
-class="math inline">\(H = {H_1,\dots,H_n}\)</span> be an admissible set
-of hypotheses. Let each <span class="math inline">\(H_i\)</span>
-determine a realization structure with objective measure <span
-class="math inline">\(\mu_i\)</span>. Let <span
-class="math inline">\(E\)</span> be the agent’s present admissible
+class="math inline">\(H = \lbrace H_1,\dots,H_n\rbrace\)</span> be an
+admissible set of hypotheses. Let each <span
+class="math inline">\(H_i\)</span> determine a realization structure
+with objective measure <span class="math inline">\(\mu_i\)</span>. Let
+<span class="math inline">\(E\)</span> be the agent’s present admissible
 evidence state. Let <span
 class="math inline">\(\mathcal{A}_i(E)\)</span> be the set of admissible
 coherent evidential realizations of <span
@@ -382,7 +383,7 @@ class="math inline">\(E\)</span> under <span
 class="math inline">\(H_i\)</span>. Then the agent’s credence should
 satisfy</p>
 <p><span class="math display">\[
-C(H_i \mid E) = \frac{\mu_i(\mathcal{A}*i(E))}{\sum*{j=1}^{n}
+C(H_i \mid E) = \frac{\mu_i(\mathcal{A}_i(E))}{\sum_{j=1}^{n}
 \mu_j(\mathcal{A}_j(E))}
 \]</span></p>
 </blockquote>

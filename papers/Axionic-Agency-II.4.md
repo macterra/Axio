@@ -95,9 +95,9 @@ This yields:
 
 $$
 \mathrm{Preserve}(T)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \mathrm{RSI}(T)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \neg \mathrm{ATI}(T).
 $$
 
@@ -118,16 +118,16 @@ Any alignment criterion enforcing satisfaction-region non-expansion (ATI) but no
 
 Then:
 
-* $\mathcal{S}*{t+1} = R*\Omega(\mathcal{S}_t)$, so ATI permits refinement.
+* $\mathcal{S}_ {t+1} = R_\Omega(\mathcal{S}_t)$, so ATI permits refinement.
 * Gauge quotient gains a new symmetry, so RSI rejects refinement.
 
 Thus:
 
 $$
 \mathrm{Preserve}(T)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \mathrm{ATI}(T)
-;\wedge;
+\mkern5mu\wedge\mkern5mu
 \neg \mathrm{RSI}(T).
 $$
 

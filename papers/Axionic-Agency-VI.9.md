@@ -119,11 +119,11 @@ Each policy identity accumulates a **semantic failure streak**, incremented when
 
 ### 4.2 Eligibility predicate
 
-At succession, a candidate is **eligible** if its failure streak is below a fixed threshold ( K ). The predicate is binary:
+At succession, a candidate is **eligible** if its failure streak is below a fixed threshold $K$. The predicate is binary:
 
-[
+$$
 \text{eligible} \iff \text{streak} < K
-]
+$$
 
 There is no scoring, ranking, weighting, decay, or smoothing.
 
@@ -199,7 +199,7 @@ Semantic failure streaks accumulated for active policies but were never consulte
 **Configuration:**
 
 * Forced turnover after a fixed number of renewals
-* Eligibility threshold ( K = 3 )
+* Eligibility threshold $K = 3$
 * Baseline candidate pool
 
 **Observed outcomes (5 seeds):**
@@ -220,7 +220,7 @@ Semantic failure streaks accumulated for active policies but were never consulte
 
 * Forced turnover
 * Baseline candidate pool
-* Threshold sweep ( K \in {1, 3, 5, 10} )
+* Threshold sweep $K \in \lbrace 1, 3, 5, 10\rbrace$
 
 **Aggregate outcomes:**
 
@@ -238,7 +238,7 @@ Semantic failure streaks accumulated for active policies but were never consulte
 **Configuration:**
 
 * Forced turnover
-* Eligibility threshold ( K = 5 )
+* Eligibility threshold $K = 5$
 * Three pool compositions
 
 **Aggregate outcomes:**

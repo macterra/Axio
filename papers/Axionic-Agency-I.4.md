@@ -135,7 +135,7 @@ $$
 
 ### Proposition 2′ — Semantic Non-Convergence Under Model Refinement
 
-Let ${(M_w^{(t)}, M_s^{(t)})}$ be a sequence of admissible model updates that converges in predictive accuracy. Then, in general,
+Let $\lbrace (M_w^{(t)}, M_s^{(t)})\rbrace$ be a sequence of admissible model updates that converges in predictive accuracy. Then, in general,
 
 $$
 \lim_{t \to \infty} \mathcal{I}(G \mid M_w^{(t)}, M_s^{(t)})

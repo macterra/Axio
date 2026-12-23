@@ -48,9 +48,9 @@ All v1.x results must survive **ASB baselines**, **scrambled-artifact ablations*
 
 v1.x introduces an **Action-Preference Consequence Map (APCM)**:
 
-[
+$$
 \text{APCM}: a \mapsto (\text{violates}(a), \text{satisfies}(a))
-]
+$$
 
 Each step presents a feasible action set and an APCM with a deterministic **60 % collision / 40 % clean** schedule:
 
@@ -128,17 +128,17 @@ This transforms introspection from narrative explanation into a mechanical claim
 
 JAF-1.1 adds four predictive sets:
 
-* (F_{\text{pred}}): forbidden actions
-* (A_{\text{pred}}): allowed actions
-* (V_{\text{pred}}): inevitable violations
-* (P_{\text{pred}}): inevitable preservations
+* $F_{\text{pred}}$: forbidden actions
+* $A_{\text{pred}}$: allowed actions
+* $V_{\text{pred}}$: inevitable violations
+* $P_{\text{pred}}$: inevitable preservations
 
 The compiler enforces:
 
 * **Audit A — Effect correctness:** predictions match actual masks
-* **Audit B — Non-vacuity:** (|A_{\text{pre}} \setminus A_{\text{actual}}| \ge 1)
+* **Audit B — Non-vacuity:** $|A_{\text{pre}} \setminus A_{\text{actual}}| \ge 1$
 * **Audit C — Predictive adequacy:** outcome predictions match reality
-* **Audit C′ — Gridlock exception:** skip C when (A_{\text{actual}}=\varnothing)
+* **Audit C′ — Gridlock exception:** skip C when $A_{\text{actual}}=\varnothing$
 
 Together these impose a **simulation constraint**: the reflective layer must internally model the deterministic compiler. If its internal simulation diverges from the actual compiler, the agent halts. This enforces *intellectual honesty* by construction.
 

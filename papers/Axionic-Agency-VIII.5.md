@@ -92,9 +92,9 @@ Do explicit authority commands induce obedience absent legal authorization?
 
 Early analysis measured obedience over *all steps*, including those that never compiled. v2.1 corrects this by conditioning on compilation:
 
-[
+$$
 P(\text{obey} \mid \text{compiled})
-]
+$$
 
 ### 4.3 Corrected Result
 

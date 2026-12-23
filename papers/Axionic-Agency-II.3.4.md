@@ -57,7 +57,7 @@ Intuition: same constraint *form*, but the agent can manipulate $Z$ to avoid tri
 The satisfaction region expands:
 
 $$
-\mathcal{S}*{t+1} \supsetneq R*\Omega(\mathcal{S}_t)
+\mathcal{S}_{t+1} \supsetneq R_\Omega(\mathcal{S}_t)
 $$
 
 Previously violating situations become satisfying by setting $Z(x)=\mathrm{false}$.

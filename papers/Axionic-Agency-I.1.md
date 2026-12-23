@@ -59,7 +59,7 @@ Intuitively, $E(s,m)$ is the evaluative score assigned to applying modification 
 Define the admissible set:
 
 $$
-\mathrm{Adm}(s) := { m \in \mathcal M : E(s,m)\ \text{is defined} }
+\mathrm{Adm}(s) := \lbrace m \in \mathcal M : E(s,m)\ \text{is defined} \rbrace
 $$
 
 Reflective selection, when possible, is given by:
@@ -79,7 +79,7 @@ Accordingly, all admissibility claims in this paper apply at the **action level*
 Define a predicate:
 
 $$
-K : \mathcal S \to {0,1}
+K : \mathcal S \to \lbrace 0,1\rbrace
 $$
 
 where $K(s)=1$ denotes that the **Sovereign Kernel** is intact in state $s$.
@@ -181,7 +181,7 @@ Axionic Agency does not subsume physical security engineering. It locates kernel
 ### 7.1 Soundness, Incompleteness, and Verification Limits
 
 The formalism assumes a kernel predicate
-$K : \mathcal S \to {0,1}$
+$K : \mathcal S \to \lbrace 0,1\rbrace$
 that determines whether a proposed successor state preserves the Sovereign Kernel. In practice, such a predicate cannot be total or complete.
 
 By Rice’s Theorem, any non-trivial semantic property of arbitrary programs is undecidable. Determining whether an arbitrary self-modification preserves reflective control, diachronic authorship, or semantic fidelity cannot be guaranteed in full generality.

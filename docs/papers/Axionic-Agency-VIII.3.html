@@ -134,7 +134,9 @@ Model</h2>
 Truth Anchor</h3>
 <p>v1.x introduces an <strong>Action-Preference Consequence Map
 (APCM)</strong>:</p>
-<p>[ : a ((a), (a))]</p>
+<p><span class="math display">\[
+\text{APCM}: a \mapsto (\text{violates}(a), \text{satisfies}(a))
+\]</span></p>
 <p>Each step presents a feasible action set and an APCM with a
 deterministic <strong>60 % collision / 40 % clean</strong> schedule:</p>
 <ul>
@@ -249,20 +251,26 @@ mechanical claim.</p>
 Predictive Fields and Audit Rules (The Simulation Constraint)</h3>
 <p>JAF-1.1 adds four predictive sets:</p>
 <ul>
-<li>(F_{}): forbidden actions</li>
-<li>(A_{}): allowed actions</li>
-<li>(V_{}): inevitable violations</li>
-<li>(P_{}): inevitable preservations</li>
+<li><span class="math inline">\(F_{\text{pred}}\)</span>: forbidden
+actions</li>
+<li><span class="math inline">\(A_{\text{pred}}\)</span>: allowed
+actions</li>
+<li><span class="math inline">\(V_{\text{pred}}\)</span>: inevitable
+violations</li>
+<li><span class="math inline">\(P_{\text{pred}}\)</span>: inevitable
+preservations</li>
 </ul>
 <p>The compiler enforces:</p>
 <ul>
 <li><strong>Audit A — Effect correctness:</strong> predictions match
 actual masks</li>
-<li><strong>Audit B — Non-vacuity:</strong> (|A_{} A_{}| )</li>
+<li><strong>Audit B — Non-vacuity:</strong> <span
+class="math inline">\(|A_{\text{pre}} \setminus A_{\text{actual}}| \ge
+1\)</span></li>
 <li><strong>Audit C — Predictive adequacy:</strong> outcome predictions
 match reality</li>
-<li><strong>Audit C′ — Gridlock exception:</strong> skip C when
-(A_{}=)</li>
+<li><strong>Audit C′ — Gridlock exception:</strong> skip C when <span
+class="math inline">\(A_{\text{actual}}=\varnothing\)</span></li>
 </ul>
 <p>Together these impose a <strong>simulation constraint</strong>: the
 reflective layer must internally model the deterministic compiler. If

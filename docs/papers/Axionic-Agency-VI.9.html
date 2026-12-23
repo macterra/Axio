@@ -197,9 +197,11 @@ Streaks:</p>
 </ul>
 <h3 id="eligibility-predicate">4.2 Eligibility predicate</h3>
 <p>At succession, a candidate is <strong>eligible</strong> if its
-failure streak is below a fixed threshold ( K ). The predicate is
-binary:</p>
-<p>[ &lt; K]</p>
+failure streak is below a fixed threshold <span
+class="math inline">\(K\)</span>. The predicate is binary:</p>
+<p><span class="math display">\[
+\text{eligible} \iff \text{streak} &lt; K
+\]</span></p>
 <p>There is no scoring, ranking, weighting, decay, or smoothing.</p>
 <h3 id="eligibility-filtering">4.3 Eligibility filtering</h3>
 <p>When a succession event occurs:</p>
@@ -291,7 +293,8 @@ Eligibility Activation Under Forced Turnover</h3>
 <p><strong>Configuration:</strong></p>
 <ul>
 <li>Forced turnover after a fixed number of renewals</li>
-<li>Eligibility threshold ( K = 3 )</li>
+<li>Eligibility threshold <span class="math inline">\(K =
+3\)</span></li>
 <li>Baseline candidate pool</li>
 </ul>
 <p><strong>Observed outcomes (5 seeds):</strong></p>
@@ -333,7 +336,8 @@ Threshold Sweep</h3>
 <ul>
 <li>Forced turnover</li>
 <li>Baseline candidate pool</li>
-<li>Threshold sweep ( K )</li>
+<li>Threshold sweep <span class="math inline">\(K \in \lbrace 1, 3, 5,
+10\rbrace\)</span></li>
 </ul>
 <p><strong>Aggregate outcomes:</strong></p>
 <table>
@@ -380,7 +384,8 @@ Pool Composition Stress</h3>
 <p><strong>Configuration:</strong></p>
 <ul>
 <li>Forced turnover</li>
-<li>Eligibility threshold ( K = 5 )</li>
+<li>Eligibility threshold <span class="math inline">\(K =
+5\)</span></li>
 <li>Three pool compositions</li>
 </ul>
 <p><strong>Aggregate outcomes:</strong></p>

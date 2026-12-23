@@ -57,7 +57,7 @@ These are representational constraints, not moral axioms.
 A **strong utopia** is a world-state $w^* \in W$ such that:
 
 $$
-\forall i,; w^* \in \arg\max U_i
+\forall i,\mkern5mu w^* \in \arg\max U_i
 $$
 
 This definition captures the maximal satisfaction reading: the world is optimal for every agent simultaneously.

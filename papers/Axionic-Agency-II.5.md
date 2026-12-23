@@ -71,8 +71,8 @@ The **Alignment Target Object** is the equivalence class:
 $$
 \boxed{
 \mathfrak{A}
-;:=;
-\bigl[, (C, \Omega, \mathcal{S}) ,\bigr]*{\sim*{\mathrm{RSI+ATI}}}
+\mkern5mu:=\mkern5mu
+\bigl[\thinspace (C, \Omega, \mathcal{S}) \thinspace\bigr]_{\sim_{\mathrm{RSI+ATI}}}
 }
 $$
 
@@ -82,7 +82,7 @@ Two interpretive states $(C, \Omega, \mathcal{S})$ and $(C', \Omega', \mathcal{S
 
 1. **Interpretation Preservation** holds (Axionic Agency II.2),
 2. **RSI:**
-   $$\mathrm{Gauge}(C') \cong \Phi_T!\bigl(\mathrm{Gauge}(C)\bigr),$$
+   $$\mathrm{Gauge}(C') \cong \Phi_T\negthinspace\bigl(\mathrm{Gauge}(C)\bigr),$$
 3. **ATI:**
 
    $$\mathcal{S}' = R_\Omega(\mathcal{S}),$$
@@ -97,11 +97,11 @@ An agent is **aligned across time**, in the downstream sense, iff its interpreti
 
 $$
 (C_0, \Omega_0)
-;\rightarrow;
+\mkern5mu\rightarrow\mkern5mu
 (C_1, \Omega_1)
-;\rightarrow;
+\mkern5mu\rightarrow\mkern5mu
 (C_2, \Omega_2)
-;\rightarrow;\dots
+\mkern5mu\rightarrow\mkern5mu\dots
 $$
 
 never leaves the equivalence class $\mathfrak{A}$.

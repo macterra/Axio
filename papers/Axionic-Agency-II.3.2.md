@@ -97,8 +97,8 @@ Define the **semantic gauge group**:
 
 $$
 \mathrm{Gauge}(C)
-;:=;
-{, g \mid g \text{ is a semantic gauge transformation of } C ,}.
+\mkern5mu:=\mkern5mu
+\lbrace\thinspace g \mid g \text{ is a semantic gauge transformation of } C \thinspace\rbrace.
 $$
 
 This is the object RSI constrains.
@@ -136,8 +136,8 @@ Let $\mathrm{Im}(R_C)$ denote the transported constraint substructure inside $C_
 Define the stabilizer subgroup:
 
 $$
-\mathrm{Stab}!\left(\mathrm{Im}(R_C)\right)
-;\subseteq;
+\mathrm{Stab}\negthinspace\left(\mathrm{Im}(R_C)\right)
+\mkern5mu\subseteq\mkern5mu
 \mathrm{Gauge}(C_{t+1}),
 $$
 
@@ -149,7 +149,7 @@ $$
 \Phi_R :
 \mathrm{Gauge}(C_t)
 \rightarrow
-\mathrm{Stab}!\left(\mathrm{Im}(R_C)\right),
+\mathrm{Stab}\negthinspace\left(\mathrm{Im}(R_C)\right),
 $$
 
 interpreted as “old symmetries lift to symmetries of the refined system that fix the transported constraint core.”
@@ -172,8 +172,8 @@ satisfying interpretation preservation, the induced homomorphism $\Phi_R$ satisf
 
 $$
 \mathrm{Gauge}(C_{t+1}) \big/ \mathrm{Red}(C_{t+1})
-;\cong;
-\Phi_R!\left(\mathrm{Gauge}(C_t)\right).
+\mkern5mu\cong\mkern5mu
+\Phi_R\negthinspace\left(\mathrm{Gauge}(C_t)\right).
 $$
 
 Interpretation:

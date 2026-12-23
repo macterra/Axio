@@ -41,11 +41,9 @@ A **semantic invariant** at this layer is a functional $J$ such that for every a
 
 $$
 \mathrm{Preserve}(T)
-\;\Rightarrow\;
+\mkern5mu\Rightarrow\mkern5mu
 J(\mathcal{I}_t, O_t, S_t)
-==========================
-
-J(\mathcal{I}*{t+1}, O*{t+1}, S_{t+1}).
+= J(\mathcal{I}_{t+1}, O_{t+1}, S_{t+1}).
 $$
 
 **Key constraint:**
