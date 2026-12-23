@@ -125,7 +125,7 @@ with identical admissible binary refinement profiles carry identical
 weight, and (Condition 2, *admissible binary saturation*) every pair
 $(r_1, r_2)$ with $r_1^2 + r_2^2 = \lVert \Pi_R|\Psi\rangle\rVert^2$ is
 realized by some admissible refinement, then
-$W_\Psi(R) = c\,\lVert \Pi_R|\Psi\rangle\rVert^2$ for a constant
+$W_\Psi(R) = c\thinspace\lVert \Pi_R|\Psi\rangle\rVert^2$ for a constant
 $c \geq 0$; normalization yields the Born form. The proof is a profile
 reduction followed by the Pythagorean functional equation and a Cauchy-type
 lemma; the exponent $2$
@@ -295,7 +295,7 @@ $r_1^2 + r_2^2 = \lVert\varphi_R\rVert^2$, an admissible orthogonal
 refinement realizing that profile. Hence the Everettian universal layer
 satisfies admissible binary saturation on such sectors, and — granting
 Condition 1, to which Sections 6–8 are devoted — Lela's theorem applies:
-$W_\Psi(R) = c\,\lVert\Pi_R|\Psi\rangle\rVert^2$.
+$W_\Psi(R) = c\thinspace\lVert\Pi_R|\Psi\rangle\rVert^2$.
 
 *Proof.* Set $\theta = \arccos(r_1/\lVert\varphi_R\rVert)$; apply Lemmas
 1–2. ∎
@@ -523,7 +523,7 @@ should be routed back to Section 7.
 
 The second argument is the one no one-world theory can make. In Everett the
 agent and her choosing are physical systems, and a choice among refining
-contexts $\{\theta_i\}$ can always be delegated to a quantum randomizer — an
+contexts $\lbrace\theta_i\rbrace$ can always be delegated to a quantum randomizer — an
 ancilla-driven branching process, available whenever AA holds, i.e. always.
 Under delegation the choice event is itself a branching event, and every
 context is enacted in some sibling decision-branch: the "counterfactual"
@@ -534,7 +534,7 @@ refinement — diachronic coherence under one's own branching, a consistency
 constraint among actualities rather than a stipulation about possibilia.
 
 **Lemma 3 (Decision-branch consistency).** Let a pre-decision agent face a
-delegated branching choice among contexts $\{\theta_i\}$, each satisfying
+delegated branching choice among contexts $\lbrace\theta_i\rbrace$, each satisfying
 Lemma 1. Then profile-supervenience together with the commutation clause of
 Lemma 1(i) entail that the induced weight of the parent sector $R$ is
 identical in every sibling decision-branch.
@@ -606,7 +606,7 @@ Condition 2 requires; Theorem 1 establishes Condition 2 for AA-sectors.
 Premise (iii) makes credence a non-negative finitely additive valuation on
 disjoint admissible continuation bundles — an extensive bundle valuation in
 Lela's sense — whose induced sector weight, satisfying Conditions 1 and 2,
-is by his theorem $c\,\lVert\Pi_R|\Psi\rangle\rVert^2$. Normalizing over a
+is by his theorem $c\thinspace\lVert\Pi_R|\Psi\rangle\rVert^2$. Normalizing over a
 complete admissible decomposition fixes $c = \lVert\Psi\rVert^{-2}$. ∎
 
 The logical form deserves emphasis: conditional, with conditions

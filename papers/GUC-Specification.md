@@ -29,7 +29,7 @@ where g is a rational polynomial, X is the Newtonian vector field and V is an op
 For every defined machine configuration, including launch and the first halt if present, require
 
 $$
-D\!\left(\Phi_{t_k}(E(w))\right)=U^k(C(w)). \qquad (1)
+D\negthinspace\left(\Phi_{t_k}(E(w))\right)=U^k(C(w)). \qquad (1)
 $$
 
 In particular, a nonhalting computation requires the same launch to satisfy (1) for all k. A family indexed by a requested simulation length cannot be substituted. There is no uniform bound on physical time per logical step and no efficiency claim for the physical run.

@@ -57,7 +57,7 @@ $$
 \begin{aligned}
 |f_j-a_j|&\le\eta &&(-m\le j\le m),\\
 |a_{j+1}-ba_j|&\le D &&(-m\le j<0),\\
-|a_j-ba_{j+1}|&\le D &&(0\le j<m). \qquad (1)
+|a_j-ba_{j+1}|&\le D &&(0\le j\lt m). \qquad (1)
 \end{aligned}
 $$
 
@@ -129,8 +129,8 @@ $$
 Both families shift their two indices together under T. Consider the ideals
 
 $$
-\mathcal I=\langle H_{ij}:i<j\le0\rangle,\qquad
-\mathcal J=\langle G_{ij}:0\le i<j\rangle.
+\mathcal I=\langle H_{ij}:i\lt j\le0\rangle,\qquad
+\mathcal J=\langle G_{ij}:0\le i\lt j\rangle.
 $$
 
 The first is mapped into itself by the backward shift. The second is mapped into itself by the forward shift. Lemma 3 gives invariance under both shifts for each ideal. In particular every defect H with arbitrary ordered indices belongs to the first ideal, and every denominator product G with arbitrary ordered indices belongs to the second. For any given pair, shift both indices until they are on the defining side and then use invariance.
@@ -138,8 +138,8 @@ The first is mapped into itself by the backward shift. The second is mapped into
 Choose nonempty finite generating subfamilies indexed by
 
 $$
-\mathcal P\subset\{(i,j):i<j\le0\},\qquad
-\mathcal S\subset\{(i,j):0\le i<j\}.
+\mathcal P\subset\lbrace(i,j):i\lt j\le0\rbrace,\qquad
+\mathcal S\subset\lbrace(i,j):0\le i\lt j\rbrace.
 $$
 
 If an ideal is zero, any one of its displayed zero generators suffices. If the denominator-product ideal is zero, no valid segment exists because the product at indices zero and one would have to vanish. Take m large enough to contain all these indices in the window from −m through m. All choices are made before choosing the orbit segment.
@@ -170,7 +170,7 @@ The triangle inequality turns (1) into the same one-step growth and decay bounds
 
 $$
 |f_j-b^{j-i}f_i|\le C_m
-\qquad(-m\le i<j\le0).
+\qquad(-m\le i\lt j\le0).
 $$
 
 At the past pairs, (2) gives
@@ -258,7 +258,7 @@ $$
 Use the following strict selection rule and readouts,
 
 $$
-x<by:\quad f^{(1)}(x,y)=\frac{x-1}{b-1},\qquad
+x\lt by:\quad f^{(1)}(x,y)=\frac{x-1}{b-1},\qquad
 x>by:\quad f^{(2)}(x,y)=\frac{y-1}{b-1}.
 $$
 

@@ -154,8 +154,8 @@ O(log n). No orbital integration enters the encoder.</p>
 <p>The corrected energy at the base speed is asymptotic to −n⁻³.
 Differentiating gives</p>
 <p><span class="math display">\[
-q&#39;(v)=3c\,v(b-v^2)^{-5/2},\qquad
-q&#39;(v_b)\sim\frac{27}{40\,2^{5/2}}\,n^{13/2}.
+q&#39;(v)=3c\thinspace v(b-v^2)^{-5/2},\qquad
+q&#39;(v_b)\sim\frac{27}{40\thinspace2^{5/2}}\thinspace n^{13/2}.
 \]</span></p>
 <p>For arguments within one revolution of the base prediction, the
 positive inverse has the form</p>
@@ -177,7 +177,7 @@ q(v)=M+d/8+O(n^{-3/2}). \qquad (2)
 the power 3/2 is</p>
 <p><span class="math display">\[
 \limsup_{n\to\infty}n^{3/2}|q(v)-M-d/8|
-\le \frac{27}{80\,2^{5/2}} .
+\le \frac{27}{80\thinspace2^{5/2}} .
 \]</span></p>
 <p>Let θ and φ be the unwrapped outer and inner angles, with θ initially
 zero. Denote the first positive crossings of θ = 2πj by tⱼ for positive
@@ -202,7 +202,8 @@ applies to the scaled transfer from launch to that index with the error
 in (3). Conservation gives the readout</p>
 <p><span class="math display">\[
 \boxed{\quad \mathbf
-1\{\ell(t_1)&gt;5/2\}=x\mathbin{\mathrm{XOR}}y.\quad} \qquad (5)
+1\lbrace\ell(t_1)&gt;5/2\rbrace=x\mathbin{\mathrm{XOR}}y.\quad} \qquad
+(5)
 \]</span></p>
 <p>The detector uses the first positive crossing of the ray with outer
 vertical coordinate zero and horizontal coordinate positive. The bit
@@ -239,7 +240,7 @@ zero position component. Its velocity component is the difference of the
 third body’s fields at the two inner positions.</p>
 <p>Bootstrap until angle 2πJ on the open bounds</p>
 <p><span class="math display">\[
-2&lt;r&lt;10,\qquad R&gt;2n^2,\qquad h&gt;2n,\qquad |\mathbf V|&lt;2/n.
+2\lt r&lt;10,\qquad R&gt;2n^2,\qquad h&gt;2n,\qquad |\mathbf V|&lt;2/n.
 \]</span></p>
 <p>Using the angular time element and (2) gives</p>
 <p><span class="math display">\[
@@ -251,7 +252,7 @@ dt=R^2 d\theta/h,\qquad
 order Jn⁻⁶. Initially h is asymptotic to 9n/2 and ε to −n⁻³.
 Consequently h exceeds 4n, and</p>
 <p><span class="math display">\[
-\frac{32}{9}n^2&lt;R\le Cn^3,\qquad
+\frac{32}{9}n^2\lt R\le Cn^3,\qquad
 |\mathbf V|&lt;9/(8n)
 \]</span></p>
 <p>follow from negative energy and the radial energy identity. The two
@@ -271,8 +272,8 @@ on the shorter interval</h2>
 <p>For a smooth function b of z with the outer vector held fixed, define
 the inner Kepler time average and a primitive,</p>
 <p><span class="math display">\[
-\bar b=P^{-1}\int_0^P b(\Phi_s z,\mathbf R)\,ds,\qquad
-B_b=P^{-1}\int_0^P s b(\Phi_s z,\mathbf R)\,ds .
+\bar b=P^{-1}\int_0^P b(\Phi_s z,\mathbf R)\thinspace ds,\qquad
+B_b=P^{-1}\int_0^P s b(\Phi_s z,\mathbf R)\thinspace ds .
 \]</span></p>
 <p>Here Φ is the inner Kepler flow with period P depending smoothly on
 the negative inner energy. The inner states and their Kepler orbits lie
@@ -290,9 +291,9 @@ Q=\epsilon+\bar W-\mathbf V\cdot B_{\mathbf F}
 \]</span></p>
 <p>the force terms cancel and</p>
 <p><span class="math display">\[
-\dot Q=D_z\bar W\,g-\dot{\mathbf V}\cdot B_{\mathbf F}
--\mathbf V\cdot(D_z B_{\mathbf F}\,g+D_{\mathbf R}B_{\mathbf F}\,\mathbf
-V)
+\dot Q=D_z\bar W\thinspace g-\dot{\mathbf V}\cdot B_{\mathbf F}
+-\mathbf V\cdot(D_z B_{\mathbf F}\thinspace g+D_{\mathbf R}B_{\mathbf
+F}\thinspace\mathbf V)
 =O(R^{-6}).
 \]</span></p>
 <p>We used squared speed bounded by a constant over R. Integration costs
@@ -406,8 +407,8 @@ dt=\frac{H^3}{\mu^2D_{\ast}^2}
 \]</span></p>
 <p>The integrated absolute error over the turn is bounded by</p>
 <p><span class="math display">\[
-C n^{-1}\int_{-4}^{4}d(x)^{-1/2}\,dx+
-C Jn^{-3}\int_{-4}^{4}d(x)^{-2}\,dx
+C n^{-1}\int_{-4}^{4}d(x)^{-1/2}\thinspace dx+
+C Jn^{-3}\int_{-4}^{4}d(x)^{-2}\thinspace dx
 =O(n^{-1}\log n+Jn^{-3/2}).
 \]</span></p>
 <p>The integration interval differs in length from 2π by order n⁻⁴,
@@ -494,7 +495,7 @@ R^{-6}+|\mathbf V|R^{-4}+R^{-4}+R^{-3}|\mathbf e_i|.
 \]</span></p>
 <p>For every fixed power p ≥ 3 the angular time element gives</p>
 <p><span class="math display">\[
-\int_0^{t_J}R^{-p}\,dt\le C_p J n^{3-2p}.
+\int_0^{t_J}R^{-p}\thinspace dt\le C_p J n^{3-2p}.
 \]</span></p>
 <p>Thus the last term can be absorbed into the supremum bound, since
 Jn⁻³ tends to zero and the initial eccentricity vanishes. This gives</p>
@@ -597,7 +598,7 @@ establish irreversible secular transfer.</p>
 of the measured transfer. Write</p>
 <p><span class="math display">\[
 P_j=n^6(\ell(t_j)-5/2),\qquad K=\frac{500}{243},\qquad
-B_j=\mathbf 1\{P_j&gt;0\},\qquad t_0=0 .
+B_j=\mathbf 1\lbrace P_j&gt;0\rbrace,\qquad t_0=0 .
 \]</span></p>
 <p>In (1) replace the signed increment d/8 by a bounded rational number
 τ. Keep the base integer M, rounding grid and tie convention unchanged.
@@ -608,7 +609,7 @@ prediction. Use the launch vectors</p>
 \mathbf R_0=(R_0,0),\quad
 \dot{\mathbf R}_0=(0,v),\qquad
 \boldsymbol\rho_0=5\mathbf u,\quad
-\dot{\boldsymbol\rho}_0=\frac{5/2+P_0 n^{-6}}5\,\mathbf u^\perp,
+\dot{\boldsymbol\rho}_0=\frac{5/2+P_0 n^{-6}}5\thinspace\mathbf u^\perp,
 \]</span></p>
 <p>where the perpendicular is the positive quarter-turn. The initial
 rational unit vector u and bounded rational scalar P₀ depend only on the
@@ -794,7 +795,7 @@ main term retains a strictly positive margin after multiplication by its
 expected sign. The asymptotic bound guarantees a vanishing residual on
 the prescribed window. Thus, uniformly for all sufficiently large n,</p>
 <p><span class="math display">\[
-\boxed{B_0=x,\qquad B_{j+1}=B_j\oplus y,\qquad 0\le j&lt;J.}
+\boxed{B_0=x,\qquad B_{j+1}=B_j\oplus y,\qquad 0\le j\lt J.}
 \]</span></p>
 <p>In particular the scaled readout stays at least K/2 from threshold.
 The actual angular momentum margin decreases as n⁻⁶. The sign of the

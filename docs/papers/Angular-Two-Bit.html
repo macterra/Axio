@@ -183,8 +183,8 @@ crossings have strict decisions in their applicable cells.</p>
 <p>The low and high bit signs, read at launch and all accepted events,
 are</p>
 <p><span class="math display">\[
-L=\mathbf 1\{10XY-X^2+Y^2&gt;0\},\qquad
-H=\mathbf 1\{-10X-3Y&gt;0\}.
+L=\mathbf 1\lbrace10XY-X^2+Y^2&gt;0\rbrace,\qquad
+H=\mathbf 1\lbrace-10X-3Y&gt;0\rbrace.
 \]</span></p>
 <p>When d &lt; 1/20 report Dispatch, head zero and the word 0LH. When
 1/20 &lt; d &lt; 1/5 report Check, head one and the word #LH. Here # is
@@ -192,8 +192,8 @@ the left marker. For d &gt; 1/5 the tape is #LH, and the remaining
 fields are</p>
 <p><span class="math display">\[
 \text{Carry if }U+W&gt;1/2,\quad\text{Return otherwise},
-\qquad
-h=\mathbf1\{W&gt;-2/5\}+\mathbf1\{W&gt;2/5\}+\mathbf1\{W&gt;17/20\}.
+\qquad h=\mathbf1\lbrace W&gt;-2/5\rbrace+\mathbf1\lbrace
+W&gt;2/5\rbrace+\mathbf1\lbrace W&gt;17/20\rbrace.
 \]</span></p>
 <p>The head reads the symbol at position h, with a blank at position
 three. These Boolean comparisons on the current state are a fixed finite

@@ -15,7 +15,7 @@ Let K consist of the angular-momentum-one states obtained by placing marker zero
 Fix the detector O and rational dilations S(w) from Theorem B. For each input word w let
 
 $$
-A_w=\{z\in K:\ \exists t>0,\ \Phi_t(S(w)z)\in O\}.
+A_w=\lbrace z\in K:\ \exists t>0,\ \Phi_t(S(w)z)\in O\rbrace.
 $$
 
 **Claim.** Each A_w is relatively open and dense in K. Thus its complement is closed and nowhere dense in K. A dense countable intersection of relatively open sets consists of seeds for which every input reaches O. Seeds implementing the correct halting language form a nowhere dense subset of K.

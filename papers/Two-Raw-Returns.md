@@ -68,13 +68,12 @@ For binary relative position (X,Y) use
 
 $$
 c=X^2-Y^2,\qquad s=2XY,\qquad
-L'=\mathbf1\{c<0\},
+L'=\mathbf1\lbrace c<0\rbrace,
 $$
 
 $$
-H'=\mathbf1\{\mathrm{Im}(c+is)^8<0\}
-\ \mathsf{XOR}\ 
-\mathbf1\{5c>3(X^2+Y^2),\ s<0\}.
+H'=\mathbf1\lbrace\mathrm{Im}(c+is)^8<0\rbrace
+\ \mathsf{XOR}\ \mathbf1\lbrace5c>3(X^2+Y^2),\ s<0\rbrace.
 $$
 
 XOR here denotes a Boolean combination defining a fixed semialgebraic partition. The first high-bit sign reads H throughout the three observations, since eight times the ideal angle advances by an integer multiple of 2π each step and starts at 3π plus 8πL plus or minus 2π/5. The second test is true precisely at j = 2 with L = 1. Indeed for L = 0 the three angle ranges in degrees have centres 67.5, 112.5 and 157.5 with offsets ±9. For L = 1 add 180. The positive cosine in the fourth quadrant is below 0.6 at the middle observation and above 0.6 at the last. The low-bit sign flips once and keeps the new value. All needed comparisons are strict in the limit. Round-off of launch parameters and the return errors therefore preserve them for sufficiently large n.

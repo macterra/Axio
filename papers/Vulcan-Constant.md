@@ -240,7 +240,7 @@ $$
 Since $W_n$ has length $n b^n$, its relative frequency is
 
 $$
-\frac{C_u(W_n)}{|W_n|} = b^{-k} + O_k\!\left(\frac{1}{n}\right).
+\frac{C_u(W_n)}{|W_n|} = b^{-k} + O_k\negthinspace\left(\frac{1}{n}\right).
 $$
 
 To establish normality, however, we must also consider prefixes ending partway through a block.
@@ -282,7 +282,7 @@ $$
 we conclude that
 
 $$
-\frac{C_u(N)}{N} = b^{-k} + O_{b,k}\!\left(\frac{1}{n}\right).
+\frac{C_u(N)}{N} = b^{-k} + O_{b,k}\negthinspace\left(\frac{1}{n}\right).
 $$
 
 Taking the limit establishes normality.
@@ -308,7 +308,7 @@ We take fractions in lowest terms with $q>0$. A larger value of $R_x$ means a sm
 **Theorem 3.** For all sufficiently large $n$, the unique maximizer of $R_{V_b}(p/q)$ over $1\leq q<q_{n+1}$ is $r_n$. In fact,
 
 $$
-\sup_{\substack{1\leq q<q_{n+1}\\ p/q\ne r_n}} R_{V_b}(p/q)
+\sup_{\substack{1\leq q\lt q_{n+1}\cr p/q\ne r_n}} R_{V_b}(p/q)
 =o\bigl(R_{V_b}(r_n)\bigr). \qquad (4)
 $$
 
@@ -387,7 +387,7 @@ $$
 **Records for the rational targets.** Apply Lemma 2 with $x=r_n$ and $y=r_{n+1}$, so that $A/D=-t_n$. The fraction $r_n$ itself gives $t_n$. Every other competitor gives at most $(1+D_n^2)M(r_n)$. Dividing by $t_n$ and writing $F_n=M(r_{n+1})/t_n$, we obtain
 
 $$
-1\leq F_n\leq \max\{1,\rho_n F_{n-1}\}.
+1\leq F_n\leq \max\lbrace1,\rho_n F_{n-1}\rbrace.
 $$
 
 Eventually $\rho_n\leq 1/2$. Iterating from any such point forces $F_n=1$ after finitely many steps, and it stays equal to one. Applying (5) once more, we find that for all large $n$ and all $p/q\ne r_n,r_{n+1}$,
@@ -425,7 +425,7 @@ More precisely,
 
 $$
 \boxed{
-\limsup_{\substack{q\to\infty\\(p,q)=1}}
+\limsup_{\substack{q\to\infty\cr(p,q)=1}}
 (\lambda(p/q)-b)\log\log q=b\log b.
 } \qquad (9)
 $$

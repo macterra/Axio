@@ -69,7 +69,7 @@ where the other exponents are the preceding and following gaps. An absent neighb
 Mark block zero, with no markers before it. For target tolerance ε, choose gaps mⱼ ≥ G+j where G = O(1+log(1/ε)) is large enough that the sum of all these errors is below ε/4. For successive desired angles θⱼ choose the gaps so that
 
 $$
-\|m_j\beta+d-(\theta_{j+1}-\theta_j)\|_{\mathbb R/\mathbb Z}
+\Vert m_j\beta+d-(\theta_{j+1}-\theta_j)\Vert_{\mathbb R/\mathbb Z}
 <\epsilon 2^{-j-4}.
 $$
 
@@ -300,7 +300,7 @@ More explicitly, let τ be the common terminal time in the continued Kepler flig
 
 $$
 \frac{dm}{d\beta}
-=n^\perp\cdot\big(\partial_\beta Y+\dot Y\,\partial_\beta\tau\big)
+=n^\perp\cdot\big(\partial_\beta Y+\dot Y\thinspace\partial_\beta\tau\big)
 =n^\perp\cdot\partial_\beta Y .
 $$
 
@@ -317,14 +317,13 @@ Here the matrices are the scaled transfer derivatives from Section 9, since this
 To display the elimination, denote the outer arrival data by (m,H,A) as functions of (z,β), where H returns two coordinates and A the incoming angle. At zero parameter the residual at a link can be written
 
 $$
-\big(m(z_j,\beta_j),\ z_{j+1}-H(z_j,\beta_j),\
-\alpha_{j+1}-A(z_j,\beta_j)\big).
+\big(m(z_j,\beta_j),\ z_{j+1}-H(z_j,\beta_j),\ \alpha_{j+1}-A(z_j,\beta_j)\big).
 $$
 
 In these coordinates the transfer derivative is
 
 $$
-M_j=H_z-H_\beta\,m_\beta^{-1}m_z.
+M_j=H_z-H_\beta\thinspace m_\beta^{-1}m_z.
 $$
 
 This differentiates the same implicit collision branch as the two-constraint formula of Section 9, with the event time already eliminated. It also shows directly why no incoming-angle variation feeds back into the limiting recurrence.

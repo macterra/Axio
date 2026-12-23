@@ -113,8 +113,8 @@ class="math inline">\(H_n\)</span> be its following partial quotient.
 Its coefficient index is even, and its base <span
 class="math inline">\(b\)</span> digit length is</p>
 <p><span class="math display">\[
-\boxed{\ell_b(H_n)= E_n+1+3\,\mathbf 1_{b=2}+\mathbf 1_{b=4}.} \qquad
-(1)
+\boxed{\ell_b(H_n)= E_n+1+3\thinspace\mathbf 1_{b=2}+\mathbf 1_{b=4}.}
+\qquad (1)
 \]</span></p>
 <p>From the first record in the table onward, the <span
 class="math inline">\(H_n\)</span> are precisely the successive records,
@@ -283,14 +283,14 @@ class="math inline">\(\alpha=1-b^{-2}\)</span> and <span
 class="math inline">\(K_n=b^s(r_n-C_b)\)</span>. From (2),</p>
 <p><span class="math display">\[
 c_n=a+\sum_{j\ge1}\left(j-b^{-j-1}-(j-1)b^{-j}\right)u^j,
-\qquad 0&lt;K_n-c_n&lt;2b^{s-S_{n+1}}.
+\qquad 0\lt K_n-c_n&lt;2b^{s-S_{n+1}}.
 \]</span></p>
 <p>In the admissible range <span class="math inline">\(u\le1/5\)</span>,
 the second coefficient exceeds one, <span
 class="math inline">\(\sum_{j\ge2}ju^j\le(45/16)u^2\)</span>, and <span
 class="math inline">\(2b^{s-S_{n+1}}&lt;u^2/10\)</span>. Therefore</p>
 <p><span class="math display">\[
-a+\alpha u+u^2&lt;K_n&lt;a+\alpha u+3u^2. \qquad (4)
+a+\alpha u+u^2\lt K_n\lt a+\alpha u+3u^2. \qquad (4)
 \]</span></p>
 <p>For <span class="math inline">\(n=1\)</span>, <span
 class="math inline">\(1&lt;K_n&lt;1+1/b\)</span>. For <span
@@ -300,7 +300,7 @@ class="math inline">\(b-1+1/b\)</span> and <span
 class="math inline">\(b-1+1/b+1/b^2\)</span>. For <span
 class="math inline">\(n\ge3\)</span>,</p>
 <p><span class="math display">\[
-0&lt;bK_n-\left(b-1+(b^2-1)b^{-n-1}\right)&lt;3b^{1-2n}.
+0\lt bK_n-\left(b-1+(b^2-1)b^{-n-1}\right)&lt;3b^{1-2n}.
 \]</span></p>
 <p>The upper bound is at most <span
 class="math inline">\(b^{-n-1}\)</span> for <span
@@ -328,7 +328,7 @@ class="math inline">\(p/q\)</span> is a convergent. For a convergent of
 an irrational number with following coefficient <span
 class="math inline">\(h\)</span>,</p>
 <p><span class="math display">\[
-h&lt;R_x(p/q)&lt;h+2. \qquad (5)
+h\lt R_x(p/q)\lt h+2. \qquad (5)
 \]</span></p>
 <p>Indeed the reciprocal approximation coefficient equals the next
 complete quotient plus the preceding denominator divided by <span
@@ -347,7 +347,7 @@ R_{C_b}(r_n)=b^{E_n}W_n,\qquad W_n=\frac{d^2}{(1-u)^4K_n}.
 <p>For all admissible <span class="math inline">\(n\)</span>, (4)
 gives</p>
 <p><span class="math display">\[
-\frac{d^2}{a}(1+u/4)&lt;W_n&lt;\frac{d^2}{a}(1-u)^{-4}.
+\frac{d^2}{a}(1+u/4)\lt W_n&lt;\frac{d^2}{a}(1-u)^{-4}.
 \]</span></p>
 <p>For the lower bound use <span
 class="math inline">\((1+u/4)(1+2u+6u^2)&lt;1+4u\)</span> for <span
@@ -363,7 +363,7 @@ class="math inline">\(b^{E_n}W_n\)</span> for <span
 class="math inline">\(n\ge2\)</span>, except possibly <span
 class="math inline">\((2,3)\)</span>. Indeed in base two <span
 class="math inline">\(E_n=2^n-2n-3\)</span>, so <span
-class="math inline">\(2u\,2^{E_n}\ge4\)</span> from <span
+class="math inline">\(2u\thinspace2^{E_n}\ge4\)</span> from <span
 class="math inline">\(n=4\)</span> on. For <span
 class="math inline">\(b\ge3\)</span>, <span class="math inline">\(E_n\ge
 E_2=(2b-1)(b-1)-6\)</span> and <span
@@ -503,7 +503,7 @@ class="math inline">\(y\)</span> by <span
 class="math inline">\(C_b\)</span> changes the scaled error by at
 most</p>
 <p><span class="math display">\[
-q_{n+1}^2(r_{n+1}-C_b)=1/R_{C_b}(r_{n+1})&lt;b^{-E_{n+1}}.
+q_{n+1}^2(r_{n+1}-C_b)=1/R_{C_b}(r_{n+1})\lt b^{-E_{n+1}}.
 \]</span></p>
 <p>Consequently <span
 class="math inline">\(R_{C_b}(p/q)&lt;2b^{E_n-2}&lt;H_n\)</span>. By (5)
@@ -702,7 +702,8 @@ class="math inline">\(D^2\)</span>. Applying its adjugate shows that
 class="math inline">\(D^2\)</span>. Also <span
 class="math inline">\(vj-u_0h=Dk\)</span>. We claim</p>
 <p><span class="math display">\[
-\boxed{g=2\cdot3^8\cdot p^e=13122\,p^e,\qquad p=11393.} \qquad (10)
+\boxed{g=2\cdot3^8\cdot p^e=13122\thinspace p^e,\qquad p=11393.} \qquad
+(10)
 \]</span></p>
 <p><strong>Small primes.</strong> We have <span
 class="math inline">\(\nu_2(D)=1\)</span>, <span
@@ -727,8 +728,8 @@ class="math inline">\((u_0,v)\)</span> are primitive, the smaller of the
 two distinct valuations is <span
 class="math inline">\(\nu_3(g)\)</span>.</p>
 <p><strong>Other primes.</strong> Let <span
-class="math inline">\(r\notin\{2,3,5\}\)</span> be prime. If <span
-class="math inline">\(r\mid D\)</span>, then <span
+class="math inline">\(r\notin\lbrace2,3,5\rbrace\)</span> be prime. If
+<span class="math inline">\(r\mid D\)</span>, then <span
 class="math inline">\(r\nmid A\)</span>, since a common divisor of <span
 class="math inline">\(U,V\)</span> divides 9 and <span
 class="math inline">\(F(1/10)=-9/10\)</span>. Thus <span
@@ -744,7 +745,7 @@ F(10L).
 \]</span></p>
 <p>The six-by-six Sylvester determinant gives</p>
 <p><span class="math display">\[
-|\mathrm{Res}_t(F(t),F(10t))|=2^5\,3^6\,5^3\,157\,11393.
+|\mathrm{Res}_t(F(t),F(10t))|=2^5\thinspace3^6\thinspace5^3\thinspace157\thinspace11393.
 \]</span></p>
 <p>For each remaining prime start at <span
 class="math inline">\(t=1\)</span>, replace <span
@@ -858,7 +859,7 @@ Q_\ast=\frac{45U^2 F(B)W^2}{13122}.
 (10) into <span class="math inline">\(|h|/g\)</span> gives</p>
 <p><span class="math display">\[
 \boxed{\mathrm{den}(z)=
-10^Z\,\frac{10^T P_\ast-Q_\ast}{p^e}.} \qquad (12)
+10^Z\thinspace\frac{10^T P_\ast-Q_\ast}{p^e}.} \qquad (12)
 \]</span></p>
 <p>For <span class="math inline">\(B\ge1000\)</span>,</p>
 <p><span class="math display">\[
@@ -923,9 +924,9 @@ since <span class="math inline">\(s&gt;10m\)</span>, <span
 class="math inline">\(m&gt;10\ell\)</span> and <span
 class="math inline">\(\ell\ge9(n-2)\)</span>. From (9),</p>
 <p><span class="math display">\[
-0.092\,p^{2e}10^{J+1}
-&lt;R_{C_{10}}(z)
-&lt;0.099\,p^{2e}10^{J+1}. \qquad (13)
+0.092\thinspace p^{2e}10^{J+1}
+\lt R_{C_{10}}(z)
+&lt;0.099\thinspace p^{2e}10^{J+1}. \qquad (13)
 \]</span></p>
 <p>Indeed <span class="math inline">\(2s-m-2I=J+1\)</span> and the
 remaining factor is the reciprocal of <span

@@ -17,7 +17,7 @@ Use gravitational constant one. Fix positive rational masses in the plane. Numbe
 $$
 \begin{aligned}
 m&=m_1+m_2,\qquad M=m+m_3,\qquad
-S=\sum_{i<j}m_i m_j,\\
+S=\sum_{i\lt j}m_i m_j,\\
 \alpha&=m_1m_2/m,\qquad \beta=mm_3/M,\\
 \boldsymbol\rho&=x_2-x_1,\qquad
 \mathbf R=x_3-(m_1x_1+m_2x_2)/m,\\
@@ -30,7 +30,7 @@ The dot on a scalar radius denotes the radial derivative. Resolve a planar cross
 
 $$
 E=K-U,\quad K=\tfrac12\alpha|v|^2+\tfrac12\beta|V|^2,\quad
-U=\sum_{i<j}\frac{m_im_j}{|x_i-x_j|},\qquad
+U=\sum_{i\lt j}\frac{m_im_j}{|x_i-x_j|},\qquad
 L=\alpha\ell+\beta\mathbf R\times V,\quad
 \ell=\boldsymbol\rho\times v .
 $$
@@ -49,7 +49,7 @@ In the past the maximum mutual distance has finite lower limit and infinite uppe
 - There are times satisfying
 
 $$
-0=s_0<u_1<s_1<\cdots<u_N<s_N,\qquad
+0=s_0\lt u_1\lt s_1<\cdots\lt u_N\lt s_N,\qquad
 R(s_j)<1\ (0\le j\le N),\qquad R(u_j)>B\ (1\le j\le N). \qquad (2)
 $$
 
@@ -64,7 +64,7 @@ The neighbourhood is relative to the centre-of-mass constraints. Energy and angu
 While a solution satisfying (1) is regular, the unique closest pair cannot change. Indeed, at a tie for minimum distance d, all distances belong to the interval from d to twice d. For the moment of inertia about the centre of mass, Cauchy–Schwarz gives
 
 $$
-I=M^{-1}\sum_{i<j}m_im_j|x_i-x_j|^2\le 4Sd^2/M,\qquad
+I=M^{-1}\sum_{i\lt j}m_im_j|x_i-x_j|^2\le 4Sd^2/M,\qquad
 L^2\le 2IK\le\frac{8S}{M}(Sd-\varepsilon d^2)
 \le\frac{2S^3}{M\varepsilon}.
 $$
@@ -184,7 +184,7 @@ $$
 The velocity rotation at fixed position preserves area. Including polar position area, with a uniform upper radius bound A, the inner volume is at most
 
 $$
-C(1+t)^{-2}\int_0^A r\,r^{-1/2}r^{-1}\,dr
+C(1+t)^{-2}\int_0^A r\thinspace r^{-1/2}r^{-1}\thinspace dr
 \le C'(1+t)^{-2}.
 $$
 

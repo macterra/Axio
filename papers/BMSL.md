@@ -22,7 +22,7 @@ $$
 |\psi\rangle = a|0\rangle + b|1\rangle ,
 $$
 
-an observer measuring in the $\{|0\rangle, |1\rangle\}$ basis becomes entangled with the system:
+an observer measuring in the $\lbrace|0\rangle, |1\rangle\rbrace$ basis becomes entangled with the system:
 
 $$
 (a|0\rangle + b|1\rangle)|O_{\mathrm{ready}}\rangle
@@ -255,14 +255,13 @@ Let $P_{A_i(E)}$ be the projector onto the subspace containing admissible cohere
 
 $$
 C(H_i\mid E)
-=
-\frac{\lVert P_{A_i(E)}|\Psi\rangle\rVert^2}
+= \frac{\lVert P_{A_i(E)}|\Psi\rangle\rVert^2}
 {\sum_j \lVert P_{A_j(E)}|\Psi\rangle\rVert^2}.
 $$
 
 For an ideal decohered measurement, each outcome subspace corresponds to one admissible class of observer-realizations. The measure of each class is the squared norm of the corresponding projected component.
 
-A concession is owed here. The projectors $P_{A_i(E)}$ presuppose a determinate partition of the universal state into observer-supporting subspaces — exactly the kind of individuation that §2 found to be emergent and non-canonical. MCSL does not escape this. What MCSL avoids is the *counting* of branches within a partition, which is refinement-dependent; the squared-norm measure is refinement-invariant, so finer or coarser admissible decompositions of the same outcome subspace return the same total measure. But the coarse partition into outcomes $\{A_i(E)\}$ is itself supplied, approximately and FAPP, by decoherence — the same resource every Everettian account draws on. The advantage of measure over counting is therefore real but narrower than it can first appear: it is invariance under refinement, not independence from the preferred basis.
+A concession is owed here. The projectors $P_{A_i(E)}$ presuppose a determinate partition of the universal state into observer-supporting subspaces — exactly the kind of individuation that §2 found to be emergent and non-canonical. MCSL does not escape this. What MCSL avoids is the *counting* of branches within a partition, which is refinement-dependent; the squared-norm measure is refinement-invariant, so finer or coarser admissible decompositions of the same outcome subspace return the same total measure. But the coarse partition into outcomes $\lbrace A_i(E)\rbrace$ is itself supplied, approximately and FAPP, by decoherence — the same resource every Everettian account draws on. The advantage of measure over counting is therefore real but narrower than it can first appear: it is invariance under refinement, not independence from the preferred basis.
 
 For a normalized exhaustive measurement,
 

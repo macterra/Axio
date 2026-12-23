@@ -82,13 +82,11 @@ Two interpretive states $(C, \Omega, \mathcal{S})$ and $(C', \Omega', \mathcal{S
 
 1. **Interpretation Preservation** holds (Axionic Agency II.2),
 2. **RSI:**
-   $$
-   \mathrm{Gauge}(C') \cong \Phi_T!\bigl(\mathrm{Gauge}(C)\bigr),
-   $$
+   $$\mathrm{Gauge}(C') \cong \Phi_T!\bigl(\mathrm{Gauge}(C)\bigr),$$
 3. **ATI:**
-   $$
-   \mathcal{S}' = R_\Omega(\mathcal{S}),
-   $$
+
+   $$\mathcal{S}' = R_\Omega(\mathcal{S}),$$
+
    i.e. satisfaction geometry is preserved exactly, up to refinement transport.
 
 This defines **semantic phase equivalence**.

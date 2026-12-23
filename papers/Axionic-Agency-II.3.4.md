@@ -28,9 +28,8 @@ Start with an interpretive system:
 
 * Ontology $O$ with predicate $P(x)$
 * Constraint:
-  $$
-  C:\quad P(x) \Rightarrow Q(x)
-  $$
+
+  $$C:\quad P(x) \Rightarrow Q(x)$$
 
 Refine ontology to $O'$ by introducing a latent variable $Z(x)$ with no predictive consequences:
 

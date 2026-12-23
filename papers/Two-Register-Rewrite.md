@@ -103,7 +103,7 @@ Its two integrated components are the loop integrals of T dY and −T dX. Direct
 
 $$
 \oint (X^2-Y^2)dY=-2\pi hk,\qquad
-\oint XY\,dX=\pi hk,
+\oint XY\thinspace dX=\pi hk,
 $$
 
 with the other two pairings zero by parity. Adding both contributions gives πhk times (−15uw,15u²−6), precisely P(n). Since the frozen physical forcing in auxiliary units has the additional factor (Sλ)⁻³, the scaled change is d. This is an integral of a reference vector field. The next estimate justifies using it separately at each actual return.
@@ -126,7 +126,7 @@ $$
 For the first bound one may use 1.61/0.39 + 0.64/(0.39·0.4) < 10. The linear map from f to ė has norm below 7 and differs from the reference map by at most 41ε, using the products of the position and velocity bounds. The weight dt/dθ is below 6. Also |Ax*/λ³| ≤ 1. Thus the difference of the two angular integrands for S³e is bounded by
 
 $$
-6\,[7(8000D/S+3\epsilon)+41\epsilon]+60\epsilon\cdot7
+6\thinspace[7(8000D/S+3\epsilon)+41\epsilon]+60\epsilon\cdot7
 < 10^6 D/S .
 $$
 
@@ -153,7 +153,7 @@ Indeed the initial eccentricity displacement is below S⁻². The integrated est
 Every return in the original N-turn theorem satisfies this stronger input requirement for the updated integer pair. The eccentricity estimate follows directly from Section 5. For l, use the finite time 40N and |l̇| ≤ 20/S³ to obtain
 
 $$
-|l-4/5|\le (C/4+800N)/S^3<S^{-2}.
+|l-4/5|\le (C/4+800N)/S^3\lt S^{-2}.
 $$
 
 Thus one can take the *same already modified relative binary state* and in four separate initial-value problems combine it with any of the four fresh outer commands, subject to the range condition. In each problem the corresponding operation works without recoding that binary. The continuation statement for these counterfactual starts allows real input states. Rational binary launches were proved separately in Section 2. Replacing the outer body mid-flight would be an external intervention. The actual three-body trajectory keeps its original command throughout the proved window.

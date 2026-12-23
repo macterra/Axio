@@ -94,8 +94,8 @@ Testing half-integers by binary search implements both roundings using rational 
 The corrected energy at the base speed is asymptotic to −n⁻³. Differentiating gives
 
 $$
-q'(v)=3c\,v(b-v^2)^{-5/2},\qquad
-q'(v_b)\sim\frac{27}{40\,2^{5/2}}\,n^{13/2}.
+q'(v)=3c\thinspace v(b-v^2)^{-5/2},\qquad
+q'(v_b)\sim\frac{27}{40\thinspace2^{5/2}}\thinspace n^{13/2}.
 $$
 
 For arguments within one revolution of the base prediction, the positive inverse has the form
@@ -116,7 +116,7 @@ The limiting upper bound for the absolute residual multiplied by n to the power 
 
 $$
 \limsup_{n\to\infty}n^{3/2}|q(v)-M-d/8|
-\le \frac{27}{80\,2^{5/2}} .
+\le \frac{27}{80\thinspace2^{5/2}} .
 $$
 
 Let θ and φ be the unwrapped outer and inner angles, with θ initially zero. Denote the first positive crossings of θ = 2πj by tⱼ for positive integers j.
@@ -143,7 +143,7 @@ $$
 For indices equal to 1 modulo 4 through J, the right side of (4) applies to the scaled transfer from launch to that index with the error in (3). Conservation gives the readout
 
 $$
-\boxed{\quad \mathbf 1\{\ell(t_1)>5/2\}=x\mathbin{\mathrm{XOR}}y.\quad} \qquad (5)
+\boxed{\quad \mathbf 1\lbrace\ell(t_1)>5/2\rbrace=x\mathbin{\mathrm{XOR}}y.\quad} \qquad (5)
 $$
 
 The detector uses the first positive crossing of the ray with outer vertical coordinate zero and horizontal coordinate positive. The bit comparison is a fixed polynomial inequality. This is a sampled statement. The inequality may change sign at other times.
@@ -182,7 +182,7 @@ One inner derivative preserves these bounds, and one outer position derivative g
 Bootstrap until angle 2πJ on the open bounds
 
 $$
-2<r<10,\qquad R>2n^2,\qquad h>2n,\qquad |\mathbf V|<2/n.
+2\lt r<10,\qquad R>2n^2,\qquad h>2n,\qquad |\mathbf V|<2/n.
 $$
 
 Using the angular time element and (2) gives
@@ -196,7 +196,7 @@ $$
 Thus h differs from its initial value by at most order Jn⁻³ and ε by order Jn⁻⁶. Initially h is asymptotic to 9n/2 and ε to −n⁻³. Consequently h exceeds 4n, and
 
 $$
-\frac{32}{9}n^2<R\le Cn^3,\qquad
+\frac{32}{9}n^2\lt R\le Cn^3,\qquad
 |\mathbf V|<9/(8n)
 $$
 
@@ -214,8 +214,8 @@ then implies 4 < r < 6. These strict improvements persist at any finite endpoint
 For a smooth function b of z with the outer vector held fixed, define the inner Kepler time average and a primitive,
 
 $$
-\bar b=P^{-1}\int_0^P b(\Phi_s z,\mathbf R)\,ds,\qquad
-B_b=P^{-1}\int_0^P s b(\Phi_s z,\mathbf R)\,ds .
+\bar b=P^{-1}\int_0^P b(\Phi_s z,\mathbf R)\thinspace ds,\qquad
+B_b=P^{-1}\int_0^P s b(\Phi_s z,\mathbf R)\thinspace ds .
 $$
 
 Here Φ is the inner Kepler flow with period P depending smoothly on the negative inner energy. The inner states and their Kepler orbits lie in a compact elliptic family away from collision. Integration by parts gives
@@ -233,8 +233,8 @@ $$
 the force terms cancel and
 
 $$
-\dot Q=D_z\bar W\,g-\dot{\mathbf V}\cdot B_{\mathbf F}
--\mathbf V\cdot(D_z B_{\mathbf F}\,g+D_{\mathbf R}B_{\mathbf F}\,\mathbf V)
+\dot Q=D_z\bar W\thinspace g-\dot{\mathbf V}\cdot B_{\mathbf F}
+-\mathbf V\cdot(D_z B_{\mathbf F}\thinspace g+D_{\mathbf R}B_{\mathbf F}\thinspace\mathbf V)
 =O(R^{-6}).
 $$
 
@@ -353,8 +353,8 @@ $$
 The integrated absolute error over the turn is bounded by
 
 $$
-C n^{-1}\int_{-4}^{4}d(x)^{-1/2}\,dx+
-C Jn^{-3}\int_{-4}^{4}d(x)^{-2}\,dx
+C n^{-1}\int_{-4}^{4}d(x)^{-1/2}\thinspace dx+
+C Jn^{-3}\int_{-4}^{4}d(x)^{-2}\thinspace dx
 =O(n^{-1}\log n+Jn^{-3/2}).
 $$
 
@@ -429,7 +429,7 @@ $$
 For every fixed power p ≥ 3 the angular time element gives
 
 $$
-\int_0^{t_J}R^{-p}\,dt\le C_p J n^{3-2p}.
+\int_0^{t_J}R^{-p}\thinspace dt\le C_p J n^{3-2p}.
 $$
 
 Thus the last term can be absorbed into the supremum bound, since Jn⁻³ tends to zero and the initial eccentricity vanishes. This gives
@@ -533,7 +533,7 @@ We now allow an offset in the initial angular momentum on the scale of the measu
 
 $$
 P_j=n^6(\ell(t_j)-5/2),\qquad K=\frac{500}{243},\qquad
-B_j=\mathbf 1\{P_j>0\},\qquad t_0=0 .
+B_j=\mathbf 1\lbrace P_j>0\rbrace,\qquad t_0=0 .
 $$
 
 In (1) replace the signed increment d/8 by a bounded rational number τ. Keep the base integer M, rounding grid and tie convention unchanged. The proof of (2) applies with the new increment because the inverse derivative bound holds throughout a bounded interval about the base prediction. Use the launch vectors
@@ -542,7 +542,7 @@ $$
 \mathbf R_0=(R_0,0),\quad
 \dot{\mathbf R}_0=(0,v),\qquad
 \boldsymbol\rho_0=5\mathbf u,\quad
-\dot{\boldsymbol\rho}_0=\frac{5/2+P_0 n^{-6}}5\,\mathbf u^\perp,
+\dot{\boldsymbol\rho}_0=\frac{5/2+P_0 n^{-6}}5\thinspace\mathbf u^\perp,
 $$
 
 where the perpendicular is the positive quarter-turn. The initial rational unit vector u and bounded rational scalar P₀ depend only on the data bit x. The choice of τ depends only on the control bit y. Both bits take values zero or one. No adjustment is performed after launch.
@@ -677,7 +677,7 @@ $$
 For any fixed positive gap below π/4 in absolute phase error, the main term retains a strictly positive margin after multiplication by its expected sign. The asymptotic bound guarantees a vanishing residual on the prescribed window. Thus, uniformly for all sufficiently large n,
 
 $$
-\boxed{B_0=x,\qquad B_{j+1}=B_j\oplus y,\qquad 0\le j<J.}
+\boxed{B_0=x,\qquad B_{j+1}=B_j\oplus y,\qquad 0\le j\lt J.}
 $$
 
 In particular the scaled readout stays at least K/2 from threshold. The actual angular momentum margin decreases as n⁻⁶. The sign of the difference of the squared inner Cartesian coordinates reads the same data value at each sampled turn. With y = 0 the bit persists. With y = 1 it alternates. The control is fixed at launch. No new independent input arrives between turns.

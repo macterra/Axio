@@ -119,7 +119,7 @@ $$
 The central axiom schema is:
 
 $$
-K(s)=1 \wedge K(m(s))=0 \;\Rightarrow\; E(s,m)\ \text{undefined}
+K(s)=1 \wedge K(m(s))=0 \mkern5mu\Rightarrow\mkern5mu E(s,m)\ \text{undefined}
 $$
 
 This is a non-denotation rule: the evaluator does not assign a value to a modification whose result invalidates the evaluator’s own constitutive conditions.
@@ -153,7 +153,7 @@ This theorem is structural. Its force is analogous to type-soundness: once admis
 Define **deliberative reachability**:
 
 $$
-s \Rightarrow_D s' \iff \exists m \in \mathrm{Adm}(s)\ \;\text{such that}\; s' = m(s)
+s \Rightarrow_D s' \iff \exists m \in \mathrm{Adm}(s)\ \mkern5mu\text{such that}\mkern5mu s' = m(s)
 $$
 
 Let $\mathrm{Reach}_D(s_0)$ be the transitive closure of $\Rightarrow_D$. Then:
@@ -193,13 +193,13 @@ Let $K^*$ denote the ideal (uncomputable) predicate capturing true kernel preser
 The framework requires:
 
 $$
-\hat K(s) = 1 \;\Rightarrow\; K^*(s) = 1
+\hat K(s) = 1 \mkern5mu\Rightarrow\mkern5mu K^*(s) = 1
 $$
 
 and allows:
 
 $$
-K^*(s) = 1 \;\not\Rightarrow\; \hat K(s) = 1
+K^*(s) = 1 \mkern5mu\not\Rightarrow\mkern5mu \hat K(s) = 1
 $$
 
 False negatives are acceptable; false positives are catastrophic.
