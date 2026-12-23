@@ -40,7 +40,7 @@ Set all three masses and the gravitational constant to one. Use planar barycentr
 $$
 \dot q_i=v_i,\qquad
 \dot v_i=\sum_{j\ne i}\frac{q_j-q_i}{|q_j-q_i|^3},\qquad
-H=\frac12\sum_i |v_i|^2-\sum_{i<j}\frac1{|q_i-q_j|}.
+H=\frac12\sum_i |v_i|^2-\sum_{i\lt j}\frac1{|q_i-q_j|}.
 $$
 
 In each vector below, the first six entries are the two Cartesian components of each position in order. The last six are velocities in the same order. The three integer rows of `inputs.txt` are
@@ -62,7 +62,7 @@ Thus changing either input adds the same displacement for either value of the ot
 The perturbation norm is the ordinary Euclidean norm of the concatenated 12-vector restricted to the barycentric subspace. For each position or velocity component the orthogonal projection onto the zero-sum subspace is the three-by-three identity minus the all-ones matrix divided by three. Let P be the combined projection. The launch ball of radius r is exactly
 
 $$
-z_{ab}+rP\{u\in\mathbb R^{12}:\|u\|_2\le1\}.
+z_{ab}+rP\lbrace u\in\mathbb R^{12}:\lVert u\rVert_2\le1\rbrace.
 $$
 
 This identity supplies the initial enclosure without constructing an approximate basis of the subspace.
@@ -124,7 +124,7 @@ The verifier `verify.cpp` recomputes the enclosures from the three integer rows.
 Let X enclose the incoming states and let J be a time interval containing zero. The routine `tube` searches for an interval box Y satisfying
 
 $$
-X+J F(Y)\subset\mathrm{int}\,Y
+X+J F(Y)\subset\mathrm{int}\thinspace Y
 $$
 
 for the Newtonian vector field F. Each force evaluation requires strictly positive lower bounds on squared separations. The first-exit argument gives existence and inclusion throughout J, in either time direction when needed. Indeed, before an exit the integral equation places the orbit strictly inside Y. Compactness away from collision gives continuation. The search may overestimate or fail. Only a final strict inclusion is accepted.
