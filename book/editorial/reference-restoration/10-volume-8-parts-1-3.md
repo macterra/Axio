@@ -18,9 +18,9 @@ Scope: *Culture and Memetics*, Chapters 1–16.
 ## Reviewed without restoration
 
 - Chapters 2–5, 7–12, and 15–16 contain no further source-linked attribution whose omission leaves essential context missing.
-- Chapter 4's social-media prompt and Chapter 5's Epsilon Theory link do not survive as named attributions in the distilled chapters.
+- Chapter 4's social-media prompt does not survive as a named attribution in the distilled chapter. Chapter 5's Epsilon Theory essay is now named and cited (ledger 14).
 - Chapter 9's source links identify five illustrative social-media profiles rather than supporting particular quoted claims. The chapter explains the exemplars in place; profile links were not added as evidentiary citations.
-- Chapter 10's Hanania prompt, Chapter 12's Sanders prompt, and Chapter 16's StopAI prompt do not survive as named attributions.
+- Chapter 10's Hanania prompt and Chapter 16's StopAI prompt do not survive as named attributions. Chapter 12's Sanders post is now named and cited (ledger 14).
 - Chapter 14 already identifies Colin Wright as a biologist; the restored note supplies the exact exchange without adding further prose.
 
 ## Untraceable references

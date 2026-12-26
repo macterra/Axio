@@ -55,13 +55,11 @@ The seduction runs deeper than politics, which is why empiricism alone is necess
 
 ## The Opposite Pole: Destructor Memes
 
-Now turn the coin over. Where the mind virus hides its nihilism behind an ideal, the second pole displays it as the ideal. Consider a pattern that circulates as an image: a rifle laid across a field of flowers, over a pair of captions.
+Now turn the coin over. Where the mind virus hides its nihilism behind an ideal, the second pole displays it as the ideal. Consider a pattern that circulates as an image: a rifle laid across a field of flowers, captioned “The future you want will require an unfathomable amount of violence.” Another account passed it on with a line of its own: “Peace itself is the ideology of treason.”[^rifle-image]
 
-> Peace itself is the ideology of treason.
->
-> The future you want will require an unfathomable amount of violence.
+[^rifle-image]: Image posted on X by Achilles (@WraithOptic), with the comment by CatGirl Kulak (@FromKulak). The original post reproduced a screenshot without a link: [Destructor Memes](/posts/176688057.destructor-memes.html).
 
-There is no camouflage here and no hostage ideal. The image is the argument, and the argument is that creation is weakness and annihilation is purity. Peace is recast not as the precondition of everything worth having but as cowardice, even collaboration. The rifle desecrates the flowers on purpose; the desecration is the aesthetic.
+There is no camouflage here and no hostage ideal. The image is the argument, the added line spells it out, and the argument is that creation is weakness and annihilation is purity. Peace is recast not as the precondition of everything worth having but as cowardice, even collaboration. The rifle desecrates the flowers on purpose; the desecration is the aesthetic.
 
 I call this a **destructor meme**: a transmitted rhetorical pattern that glamorizes annihilation under the banner of authenticity, rebellion, or purification. The label applies to the content and its circulation, not to a person as diseased. Its practical danger depends on audience, context, intent, reach, and whether aesthetic performance becomes endorsement or action.
 

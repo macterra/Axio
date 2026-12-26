@@ -12,7 +12,9 @@ Imagine you are Adam — literally the first human. You are about to flip a perf
 
 Before you flip, how confident should you be that the coin will land heads?
 
-If you said 50/50, you have identified the intuition the Lazy Adam case is designed to defend. Under one application of the Self-Sampling Assumption (SSA), Adam's indexical evidence can instead favor *tails*. SSA is influential, but neither it nor the relevant reference class is uniquely dominant.
+If you said 50/50, you share the intuition this chapter will defend. The setup is a variant of Nick Bostrom's Lazy Adam.[^bostrom-adam] Under one application of the Self-Sampling Assumption (SSA), Adam's indexical evidence can instead favor *tails*. SSA is influential, but neither it nor the relevant reference class is uniquely dominant.
+
+[^bostrom-adam]: Nick Bostrom, “The Doomsday Argument, Adam & Eve, UN++, and Quantum Joe,” *Synthese* 127 (3), 2001, 359–387, https://anthropic-principle.com/preprints/cau/paradoxes.
 
 The reasoning goes like this: if you should think of yourself as a random sample from all humans who will ever live, then being literally the first human is wildly unlikely in a world with billions of people but perfectly normal in a world with only two. So the coin is probably going to land tails.
 

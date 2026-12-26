@@ -58,9 +58,11 @@ By the calibration criterion this is the clearest case, because the rigidity is 
 
 ## Existential Faith
 
-The most sophisticated defense drops the epistemology altogether. From Kierkegaard's leap to Camus's revolt, the existentialists argue for faith as a necessity of the human situation: the will to affirm life despite absurdity, to commit where no sufficient reason can be had.
+The most sophisticated defense drops the epistemology altogether. Kierkegaard argued for a leap, a commitment made where no sufficient reason can be had. Camus refused the leap as an evasion of the absurd and answered with revolt: going on, and affirming life, without appeal to anything beyond it.[^camus] Defenders of existential faith want what both offer. They call it a necessity of the human situation to affirm life despite absurdity, and they call that affirmation faith.
 
-This defense concedes the case. What the existentialists call faith is better described as resolve. Choosing to act, to affirm, to go on living without a proof that life is worth it, is not an epistemic commitment at all; it is volitional courage, the same courage the pragmatic defense pointed at, raised to the scale of a whole life. No belief about the world need be held immune to evidence in order to make the affirmation. When faith becomes the will to live, it has ceased to be belief — and once it is not belief, the calibration criterion has nothing against it and never did.
+[^camus]: “Albert Camus,” *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/camus/.
+
+This defense concedes the case. The affirmation is better described as resolve, and Camus shows that it needs no leap. Choosing to act, to affirm, to go on living without a proof that life is worth it, is not an epistemic commitment at all; it is volitional courage, the same courage the pragmatic defense pointed at, raised to the scale of a whole life. No belief about the world need be held immune to evidence in order to make the affirmation. When faith becomes the will to live, it has ceased to be belief — and once it is not belief, the calibration criterion has nothing against it and never did.
 
 ## The Verdict
 

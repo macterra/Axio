@@ -30,7 +30,7 @@ Leave the engineered games of chance and the carving stops being invisible. What
 
 Once the frame is visible, a probability estimate has two ways to fail, and they are not the same. The first is *internal* failure: the arithmetic is wrong, the update violates the axioms, the model is incoherent on its own terms. The second is *external* failure: the arithmetic is impeccable, but the carving is wrong — the event-space is malformed, the reference class is bad, the dominant causal variables are missing, the model boundary excludes the structure that drives the result. The number is formally disciplined and epistemically useless.
 
-Modern rational culture is good at catching the first failure and poor at catching the second, because the second demands judgment *before* calculation — the work of deciding which distinctions matter, which can be ignored, and which compression will survive contact with action. Chapman calls this circumrationality; the ordinary name is judgment, and it is not optional garnish on the Bayesian method but the precondition the method quietly assumes.
+Modern rational culture is good at catching the first failure and poor at catching the second, because the second demands judgment *before* calculation — the work of deciding which distinctions matter, which can be ignored, and which compression will survive contact with action. Chapman calls this meta-rational judgment; the ordinary name is judgment, and it is not optional garnish on the Bayesian method but the precondition the method quietly assumes.
 
 ## An Earned Frame and an Unearned One
 

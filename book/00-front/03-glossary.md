@@ -579,7 +579,7 @@ The stipulated position joining an explicit commitment to reciprocal standing fo
 
 ### Semantic meaning
 
-Interpreted aboutness: a sign, representation, state, or practice stands for something to an interpretant within a use, causal history, or inferential system. Semantic meaning alone does not supply purpose, value, consciousness, or existential significance.
+Interpreted aboutness: a sign, representation, state, or practice stands for something to an interpreter within a use, causal history, or inferential system. Semantic meaning alone does not supply purpose, value, consciousness, or existential significance.
 
 **Read:** [The Origin of Meaning](../03-minds-and-machines/05-the-origin-of-meaning.md). Compare [existential meaning](#existential-meaning).
 

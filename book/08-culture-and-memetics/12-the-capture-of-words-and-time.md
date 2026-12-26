@@ -59,9 +59,17 @@ When someone declares their place on the right side of history, remember what is
 
 The third territory is arithmetic. Words can be redefined and the future can be ventriloquized, but numbers carry an aura of objectivity that makes them the most valuable capture of all — a statistic feels like a fact even when it functions as a slogan.
 
-Take a stock comparison in inequality rhetoric: *one billionaire owns more wealth than the bottom portion of the population combined.* The move is to set a very large positive net worth against the aggregate wealth of a low-percentile group and let the disparity sound morally diagnostic on its own.
+Take a stock comparison in inequality rhetoric. In August 2025 Senator Bernie Sanders wrote: “The top 1% now owns more than $54 trillion in wealth. That’s 468 times more than the bottom 50%. One man — Elon Musk — owns more than the bottom half COMBINED.”[^sanders] The move is to set a very large positive net worth against the aggregate wealth of a low-percentile group and let the disparity sound morally diagnostic on its own.
 
-The comparison survives on one fact that its users never mention: in the United States, the bottom 20 percent of the population has *negative* aggregate net worth. For that segment taken as a whole, debts — student loans, mortgages, consumer credit — exceed assets. The cumulative distribution makes the artifact visible at a glance:
+[^sanders]: Bernie Sanders (@SenSanders), post on X, August 5, 2025, https://x.com/SenSanders/status/1952847157582590378.
+
+The comparison depends on how the bottom half is counted. Divide $54 trillion by 468 and the bottom half owns about $115 billion. The Federal Reserve's estimate for mid-2025 is about $4.2 trillion, some 36 times as much, and far more than any one person owned.[^fed-dfa] What an estimate includes makes a large difference to people with little. The Fed counts cars, other durable goods, and defined-benefit pensions. One academic series leaves out vehicles and unfunded pensions.[^realtime-inequality] The gap between top and bottom is wide on any count: on the Fed's figures the top 1 percent owns about eleven times what the bottom half does. But whether one man outweighs half the country turns on choices about what to count, and the slogan does not mention them.
+
+[^fed-dfa]: Board of Governors of the Federal Reserve System, “Distributional Financial Accounts,” figures for the second quarter of 2025 from the release of December 17, 2026, https://www.federalreserve.gov/releases/z1/dataviz/dfa/.
+
+[^realtime-inequality]: Realtime Inequality, “Methodology,” https://realtimeinequality.org/methodology. This exclusion accounts for only part of the difference between the two totals. Sanders's post does not name its source.
+
+Move further down the distribution and the artifact takes over completely. In the United States, the bottom 20 percent of the population has *negative* aggregate net worth. For that segment taken as a whole, debts — student loans, mortgages, consumer credit — exceed assets. The cumulative distribution makes the artifact visible at a glance:
 
 ![U.S. cumulative net worth by population percentile, poorest to richest: the curve starts below zero, with the bottom 20 percent shaded as the region of negative aggregate net worth; it crosses the zero line near the 20th percentile, stays nearly flat through the middle of the distribution, then bends sharply upward past the 80th percentile toward roughly 54 trillion dollars at the top.](../../images/b9295644-ef99-4fe0-af54-4e1f06d08b1d_2000x1200.png)
 

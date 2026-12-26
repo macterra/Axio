@@ -30,7 +30,7 @@ Six functional components, then. MST assigns the relevant properties to one.
 
 It receives the full state of the Concrete World Model — the system's moment-to-moment sensory representation of the environment; the Focal Target Information stream — the data the Controller uses to track what it is currently attending to; and the sensory-level data needed for pre- and post-saccadic consistency checking. From these it alone constructs the **Quale World Model**: an internal, non-symbolic representation of what experience "feels like" to it — a representation that never reaches the Controller.
 
-If that asymmetry is correct, it offers an explanation of a puzzle about introspection: the processes that generate a report need not be identical to those that generate its represented content. MST calls this **the narrator–experiencer distinction**. The Controller receives selected information and evaluative signals rather than the complete state assigned to the Modeler-schema. This predicts partial and reconstructive introspective report; it does not independently prove which subsystem experiences.
+If that asymmetry is correct, it offers an explanation of a puzzle about introspection: the processes that generate a report need not be identical to those that generate its represented content. I call this **the narrator–experiencer distinction**. The Controller receives selected information and evaluative signals rather than the complete state assigned to the Modeler-schema. This predicts partial and reconstructive introspective report; it does not independently prove which subsystem experiences.
 
 ## The Controller's Blind Spot
 
@@ -73,7 +73,7 @@ This reframes the Hard Problem as a design question: *why does the system need t
 
 The architecture also proposes an explanation for the intuition that experience is ineffable. The Controller, as MST defines it, has no direct access to the Quale World Model; it receives selected model-data and appraisable emotion signals about the Modeler-schema's evaluations. On that decomposition, the reporting role inherits effects of the proposed experiencing role without accessing its full content. The narrator would then find experience partly indescribable because its reports are built from a lossy channel. This is a prediction of the partition, not independent evidence that the partition exists.
 
-Dennett demolished the Cartesian Theater and concluded that once the narrating self's confabulations are explained, there is nothing left to explain — consciousness explained by being explained away. MST says he stopped one subsystem short: his multiple-drafts narrator is the Controller, and the Controller's introspective blindness shows nothing about whether some *other* subsystem experiences. Completing that engagement — keeping what Dennett got right while locating what he could not find — is the work of the next chapter, [Beyond Dennett](08-beyond-dennett.md).
+Dennett demolished the Cartesian Theater and concluded that once the narrating self's confabulations are explained, there is nothing left to explain — consciousness explained by being explained away. I say he stopped one subsystem short: in MST's terms, his multiple-drafts narrator is the Controller, and the Controller's introspective blindness shows nothing about whether some *other* subsystem experiences. Completing that engagement — keeping what Dennett got right while locating what he could not find — is the work of the next chapter, [Beyond Dennett](08-beyond-dennett.md).
 
 ## What a Theory of Consciousness Owes Us
 
