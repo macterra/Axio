@@ -12,7 +12,8 @@ sources:
   - 182991212.a-note-on-verifiable-kernel-integrity
 ---
 
-> *"ACV doesn't ensure alignment; it ensures the question is well-formed."*
+> *"It does not answer the alignment question. It asks whether the question, as commonly posed, is even well-formed."*
+> — [Anchored Causal Verification](/posts/182973159.anchored-causal-verification.html)
 
 When researchers claim that a system is aligned, safe, or corrigible, they are asserting more than they usually acknowledge. They are asserting that the system *reasoned* rather than retrieved; that it *responded* rather than replayed; and that it *operated under constraints* rather than merely simulating their outward effects. None of these claims follow from observing outputs. The premise is rarely stated, almost never defended, and in adversarial settings it is generally false.
 

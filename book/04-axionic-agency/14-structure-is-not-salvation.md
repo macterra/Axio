@@ -12,7 +12,7 @@ sources:
 
 [^aguirre]: Anthony Aguirre, warning about AI-assisted theoretical overconfidence, post on X, https://x.com/AnthonyNAguirre/status/2024565072413282759.
 
-[^chollet]: François Chollet, remark on intelligence without wisdom, post on X, https://x.com/fchollet/status/2002563320210157862.
+[^chollet]: François Chollet, post on LLMs and hobbyists’ supposed scientific breakthroughs, X, December 21, 2025, https://x.com/fchollet/status/2002563320210157862.
 
 Anthony Aguirre has a standing warning for a certain kind of researcher:[^aguirre]
 

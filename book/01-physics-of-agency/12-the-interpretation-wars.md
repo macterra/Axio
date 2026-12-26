@@ -45,7 +45,9 @@ Paul Raymond-Robichaud's mathematical construction challenges a simple gloss on 
 
 His construction distinguishes a complete **noumenal** state from an observable **phenomenal** state and links them by structure-preserving maps. This resembles the book's distinction between an ontic model and an agent's information, but it is not the Measure/Credence distinction itself: Measure and Credence are probability quantities, while noumenal and phenomenal states are levels in a particular formal construction.
 
-Within the paper's framework, the central result relates no action at a distance to no **noumenal** action at a distance under specified structural assumptions. Operational no-signaling alone does not generally entail that every acceptable ontology is local; the conclusion depends on the model's definitions and construction. Entanglement correlations still violate Bell inequalities even though they cannot be used for superluminal signaling.
+In a companion paper, Raymond-Robichaud proves that every local-realistic theory is no-signaling, and that every no-signaling theory with invertible dynamics has a local-realistic model.[^robichaud-equivalence] That is a claim about which models exist, not about which one is true. Operational no-signaling alone does not entail that every acceptable ontology is local, and the result depends on the model's definitions and construction. Entanglement correlations still violate Bell inequalities even though they cannot be used for superluminal signaling.
+
+[^robichaud-equivalence]: Paul Raymond-Robichaud, “The equivalence of local-realistic and no-signalling theories,” arXiv, October 3, 2017, https://arxiv.org/abs/1710.01380.
 
 For this book, the construction is a useful compatibility result, not a load-bearing proof. The causal account of agency must be formulated consistently with relativistic no-signaling and quantum correlations regardless of which ontology is chosen. Raymond-Robichaud supplies one formal route worth comparing with the QBU.
 

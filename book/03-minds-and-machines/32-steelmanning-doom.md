@@ -11,7 +11,7 @@ sources:
 
 [^doom-book]: Eliezer Yudkowsky and Nate Soares, *If Anyone Builds It, Everyone Dies*, Goodreads, https://www.goodreads.com/book/show/228646231-if-anyone-builds-it-everyone-dies.
 
-[^halting]: Peter Barnett, Anthony Scher, and Marcello Abecassis, “Technical Requirements for Halting Dangerous AI Activities,” arXiv, 2025, https://arxiv.org/pdf/2507.09801.
+[^halting]: Peter Barnett, Aaron Scher, and David Abecassis, “Technical Requirements for Halting Dangerous AI Activities,” arXiv, July 13, 2025, https://arxiv.org/pdf/2507.09801.
 
 *If anyone builds it, everyone dies.*[^doom-book] Yudkowsky and Soares chose a title that leaves no room to negotiate. The argument deserves reconstruction as a chain of empirical and conceptual cruxes. My conclusions below are judgments under uncertainty, not established facts, and the disagreement cannot be reduced honestly to one failed joint when several premises and policy responses remain contested.
 

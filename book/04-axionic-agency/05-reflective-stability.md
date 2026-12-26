@@ -10,7 +10,7 @@ sources:
   - 182268096.beyond-vingean-reflection
 ---
 
-[^vingean]: Jessica Taylor et al., “Vingean Reflection,” Machine Intelligence Research Institute, https://intelligence.org/files/VingeanReflection.pdf.
+[^vingean]: Benja Fallenstein and Nate Soares, “Vingean Reflection: Reliable Reasoning for Self-Improving Agents,” Machine Intelligence Research Institute, https://intelligence.org/files/VingeanReflection.pdf.
 
 An agent cannot in general predict the detailed behavior of a successor whose relevant reasoning exceeds its own modeling capacity. If it could fully model what that system will do in every circumstance that matters, the claimed asymmetry would have disappeared for those circumstances. This is the Vingean reflection problem, and it is not a technicality.[^vingean] It defeats schemes that require exhaustive behavioral prediction of a more capable successor; it does not defeat every probabilistic estimate, bounded proof, or abstract safety argument.
 

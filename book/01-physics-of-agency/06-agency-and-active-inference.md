@@ -48,5 +48,5 @@ This volume mostly travels without scholarly apparatus, but the free-energy fram
 2. Friston, K. J., Parr, T., & de Vries, B. (2017). The graphical brain: Belief propagation and active inference. *Network Neuroscience*, 1(4), 381–414.
 3. Friston, K. (2013). Life as we know it. *Journal of the Royal Society Interface*, 10(86), 20130475.
 4. Parr, T., & Friston, K. J. (2019). Generalised free energy and active inference. *Biological Cybernetics*, 113(5–6), 495–513.
-5. Friston, K. J., Da Costa, L., & Parr, T. (2020). Some interesting observations on the free-energy principle. *Entropy*, 22(12), 1387.
+5. Friston, K. J., Da Costa, L., & Parr, T. (2021). Some interesting observations on the free energy principle. *Entropy*, 23(8), 1076. https://doi.org/10.3390/e23081076
 6. Clark, A. (2015). *Surfing Uncertainty: Prediction, Action, and the Embodied Mind*. Oxford University Press.

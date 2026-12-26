@@ -16,7 +16,9 @@ Debates about free speech reliably collapse into moral stalemate. One side insis
 
 The classical statement of the difficulty is Karl Popper's:
 
-> "Unlimited tolerance must lead to the disappearance of tolerance. If we extend unlimited tolerance even to those who are intolerant, then the tolerant will be destroyed, and tolerance with them."
+> "Unlimited tolerance must lead to the disappearance of tolerance. If we extend unlimited tolerance even to those who are intolerant, if we are not prepared to defend a tolerant society against the onslaught of the intolerant, then the tolerant will be destroyed, and tolerance with them."[^popper]
+
+[^popper]: Karl Popper, *The Open Society and Its Enemies*, 1945, chapter 7, note 4, quoted in “Paradox of tolerance,” *Wikipedia*, https://en.wikipedia.org/wiki/Paradox_of_tolerance.
 
 The paradox of tolerance is invoked today, almost always, as a license: *we cannot tolerate the intolerant*, and therefore the state — or the platform, or the mob — may silence whomever it has classified as intolerant. That reading gets Popper's problem right and the solution catastrophically wrong. The right solution comes in three passes: the dissolution of the paradox; the two failure modes that flank it — the hate-speech law and the speech-is-violence collapse; and the mature boundary, which classifies utterances by their causal role rather than their sentiment, and draws the line once.
 
