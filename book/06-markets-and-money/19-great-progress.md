@@ -48,7 +48,9 @@ This is [wealth in the proper sense](02-the-coat-and-the-ticket.md) — accumula
 
 ## The Rome Test
 
-Here is a thought experiment that forces the explanation into the open. Suppose you could send a single document back to the Roman Empire in 27 B.C. — a codex of roughly a hundred pages, no smartphone, no magic, everything buildable with Roman materials, labor, and social structures. What is the smallest, most catalytic subset of modern knowledge that could trigger an industrial revolution nearly two thousand years early?
+Here is a thought experiment, posed by a user on X,[^rome-test] that forces the explanation into the open. Suppose you could send a single document back to the Roman Empire in 27 B.C. — a codex of roughly a hundred pages, no smartphone, no magic, everything buildable with Roman materials, labor, and social structures. What is the smallest, most catalytic subset of modern knowledge that could trigger an industrial revolution nearly two thousand years early?
+
+[^rome-test]: John (@jrysana), post on X, August 10, 2025, reproduced in [The Industrial Revolution Starter](/posts/170634267.the-industrial-revolution-starter.html).
 
 Working out what goes in the codex is a precise way of asking what causes progress, because every page spent on one thing is a page not spent on another. And the exercise delivers a sharp verdict: almost none of the budget goes to gadgets. It goes to four kinds of recursion.
 

@@ -9,7 +9,9 @@ sources:
   - 166074493.war-profiteering-isnt-capitalism
 ---
 
-A cartoon dog sits at a garden table under a rainbow, coffee steaming, flowers in bloom, and announces: "This is unbearable." The caption — *socialists living under capitalism* — made the rounds attached to a perfectly sincere claim: that socialism is growing in popularity because our lives under capitalism are miserable. The joke lands because the misery is being declared from inside the most comfortable material conditions any large population of humans has ever enjoyed.
+A cartoon dog sits at a garden table under a rainbow, coffee steaming, flowers in bloom, and announces: "This is unbearable." The caption is *socialists living under capitalism*. Chris Freiman, a philosopher who teaches at West Virginia University's business school, posted the cartoon in answer to a perfectly sincere claim: “Socialism is growing in popularity because our lives under capitalism are miserable.”[^freiman] The joke lands because the misery is being declared from inside the most comfortable material conditions any large population of humans has ever enjoyed.
+
+[^freiman]: Chris Freiman (@cafreiman), post on X, July 2025, quoting a post of July 27 by Power to the People (@ProudSocialist). Reproduced in [Capitalism on Trial](/posts/169495802.capitalism-on-trial.html).
 
 But a meme is not an acquittal. Capitalism has been on trial for two centuries, and the prosecution's case is not all rainbows-and-coffee ingratitude. Some of the charges are serious structural critiques that a thoughtful advocate must answer rather than wave away — and this Part of the volume is the answer. This chapter states the nine strongest charges in their strongest form and gives each its reply. Where a charge warrants a chapter of its own, the short answer appears here and the full answer in its own chapter.
 
@@ -17,7 +19,9 @@ First, though, we need to establish who the defendant is.
 
 ## The Defendant Is Not the Impostor
 
-Every trial begins by identifying the accused, and here the prosecution routinely indicts the wrong party. A common claim holds that capitalism inherently *needs* war — that military spending is what keeps the profits flowing, and that the warfare economy is capitalism showing its true face. The claim misidentifies its target completely.
+Every trial begins by identifying the accused, and here the prosecution routinely indicts the wrong party. A common claim holds that capitalism inherently *needs* war — that military spending is what keeps the profits flowing, and that the warfare economy is capitalism showing its true face. A 2025 essay by the writer Ted Reese is titled “Why Capitalism Needs War.”[^reese] The claim misidentifies its target completely.
+
+[^reese]: Ted Reese, “Why Capitalism Needs War,” *Compact*, February 27, 2025, https://www.compactmag.com/article/why-capitalism-needs-war/. Reese also calls military spending “unproductive.”
 
 For this analysis, **competitive market exchange** means voluntary exchange under contestable entry and rules that attach costs to their causes. Actual capitalist economies are mixed institutions: firms, states, households, public infrastructure, legal privilege, and coercive taxation coexist. Calling politically protected profit *cronyism* identifies a mechanism, but it cannot exempt every observed failure from the history of capitalism by definition. The useful distinctions are functional:
 
@@ -37,11 +41,15 @@ War profiteering is coercion wearing the market's name, and the mislabeling is n
 
 *The charge:* Markets fail to internalize costs like pollution and resource depletion. The factory profits; the river pays. The tragedy of the commons shows that individually rational actors will collectively destroy any shared resource.
 
-*The reply:* Externalities often reveal incomplete rights, weak liability, or missing prices, but assigning an owner is not a universal repair. The Coasean bargain reaches an efficient allocation only under restrictive conditions such as clear entitlements, low transaction costs, adequate information, and parties able to negotiate. Rivers, climate systems, antibiotic resistance, and harms spread across millions of people violate those conditions in different ways. Property, tort, standards, taxes, collective governance, and direct limits are rival tools whose administrative and coercive costs must be compared against the externality rather than assumed away.
+*The reply:* Externalities often reveal incomplete rights, weak liability, or missing prices, but assigning an owner is not a universal repair. The bargain described by the economist Ronald Coase[^coase] reaches an efficient allocation only under restrictive conditions such as clear entitlements, low transaction costs, adequate information, and parties able to negotiate. Rivers, climate systems, antibiotic resistance, and harms spread across millions of people violate those conditions in different ways. Property, tort, standards, taxes, collective governance, and direct limits are rival tools whose administrative and coercive costs must be compared against the externality rather than assumed away.
+
+[^coase]: Ronald Coase, “The Problem of Social Cost,” *Journal of Law and Economics* 3, 1–44, 1960, https://doi.org/10.1086/466560.
 
 ## Charge Three: Information Asymmetry
 
-*The charge:* Sellers know things buyers don't. The used-car dealer knows the lemon; the patient cannot evaluate the surgeon. Where information is lopsided, exchange stops being fair and markets stop being efficient.
+*The charge:* Sellers know things buyers don't. The used-car dealer knows the lemon, the example the economist George Akerlof made famous in 1970;[^lemons] the patient cannot evaluate the surgeon. Where information is lopsided, exchange stops being fair and markets stop being efficient.
+
+[^lemons]: George A. Akerlof, “The Market for ‘Lemons’: Quality Uncertainty and the Market Mechanism,” *Quarterly Journal of Economics* 84(3), 488–500, 1970, https://doi.org/10.2307/1879431.
 
 *The reply:* Information asymmetry is a genuine problem — which is exactly why markets are so relentlessly inventive at solving it. Rating agencies, reputation systems, warranties, certification, brands, review platforms, trusted intermediaries: these are not corrections imposed on the market from outside, they are market institutions that evolved precisely because closing information gaps is profitable. A seller who can credibly prove quality captures the premium that lemon-sellers destroy, so the incentive to build trust machinery is built in. The greater danger runs the other way: heavy-handed regulation that substitutes a compliance stamp for reputational discipline can crowd out these organic solutions and freeze the inefficiency in place.
 

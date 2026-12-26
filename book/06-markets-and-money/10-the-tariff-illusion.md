@@ -29,7 +29,7 @@ Every tariff comes wrapped in a rationale. Strip away the rhetoric and look at w
 
 ## Why the Refuted Policy Persists
 
-Ricardo's comparative-advantage result shows gains from specialization and exchange under its assumptions, even when one country has an absolute advantage in every modeled good. A tariff usually sacrifices some of those gains. The theorem does not say every person gains, that adjustment is costless, that capital and technology remain fixed, or that security dependencies have zero option value. Modern policy analysis therefore needs incidence, time horizon, retaliation, supply response, distribution, and the cost of alternative resilience tools. Recent WTO monitoring[^wto-monitoring] also illustrates why dates matter: tariff coverage and policy conditions can change sharply within a year.
+The economist David Ricardo's [comparative-advantage result](25-agi-economics.md), published in 1817, shows gains from specialization and exchange under its assumptions, even when one country has an absolute advantage in every modeled good. A tariff usually sacrifices some of those gains. The theorem does not say every person gains, that adjustment is costless, that capital and technology remain fixed, or that security dependencies have zero option value. Modern policy analysis therefore needs incidence, time horizon, retaliation, supply response, distribution, and the cost of alternative resilience tools. Recent WTO monitoring[^wto-monitoring] also illustrates why dates matter: tariff coverage and policy conditions can change sharply within a year.
 
 [^wto-monitoring]: World Trade Organization, “Trade Monitoring Updates,” July 3, 2025, https://www.wto.org/english/news_e/news25_e/trdev_03jul25_e.htm.
 
@@ -43,13 +43,19 @@ This yields a recurring political economy of tariff support: benefits can be con
 
 ## The China Equivocation
 
-The second trade myth is grander. It comes as a rhetorical question, endlessly recirculated beneath videos of the Shanghai skyline: *"If communism doesn't work, then why is China so advanced?"*
+The second trade myth is grander. It comes as a rhetorical question. The American political commentator Jackson Hinkle asked it on X in October 2025: “If Communism doesn't work, then why is China so advanced?”[^hinkle]
+
+[^hinkle]: Jackson Hinkle (@jacksonhinklle), post on X, October 18, 2025, https://x.com/jacksonhinklle/status/1979441718014472493.
 
 The question is rhetorically clever and conceptually incoherent. It equates China's modern skyline with the success of communism, when those towers were built atop its ashes.
 
 China is ruled by the Communist Party and operates a mixed political economy. Since reforms beginning in 1978 it has expanded private ownership, foreign investment, competition, and profit incentives while retaining state-owned enterprises, state-directed finance, land controls, industrial policy, and one-party authority. Calling the result purely capitalist or socialist hides the combination whose causal contribution is at issue.
 
-The chronology supplies powerful evidence but not a controlled experiment. Mao-era collectivization and the Great Leap Forward produced catastrophe, including famine on an enormous scale. Post-1978 reforms changed agricultural incentives, enterprise autonomy, trade, foreign investment, migration, education, infrastructure, demographics, and technology while the Party remained in power. Market liberalization is central to the explanation; it was not the only variable that changed. Hundreds of millions moved from subsistence agriculture into a rapidly growing mixed economy, a transformation that belongs in any serious account of poverty reduction.
+The chronology supplies powerful evidence but not a controlled experiment. Mao-era collectivization and the Great Leap Forward produced catastrophe, including a famine that most estimates say killed between 15 and 46 million people.[^great-famine] Post-1978 reforms changed agricultural incentives, enterprise autonomy, trade, foreign investment, migration, education, infrastructure, demographics, and technology while the Party remained in power. Market liberalization is central to the explanation; it was not the only variable that changed. Hundreds of millions moved from subsistence agriculture into a rapidly growing mixed economy, and over forty years the number of people living on less than $1.90 a day fell by close to 800 million,[^china-poverty] a transformation that belongs in any serious account of poverty reduction.
+
+[^great-famine]: “Great Chinese Famine,” *Wikipedia*, https://en.wikipedia.org/wiki/Great_Chinese_Famine.
+
+[^china-poverty]: World Bank, “Lifting 800 Million People Out of Poverty – New Report Looks at Lessons from China’s Experience,” press release, April 1, 2022, https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience.
 
 The viral argument survives on a classic equivocation: it uses the word "communism" to mean two different things — a political system and an economic system — and slides between them mid-sentence. China is communist in its governance and capitalist in its production. To say its advancement vindicates communism is like saying Britain proves monarchy works because it still has a king.
 
