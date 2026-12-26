@@ -10,8 +10,7 @@ sources:
 
 Of all the things Einstein said about God, one parable gets quoted more than the rest, and almost always as a weapon. A believer produces it to prove that the greatest scientific mind of the age was not, after all, an atheist. An atheist produces it to prove that Einstein's "God" was a figure of speech and nothing more. Both are sure the passage settles the question in their favor. It settles nothing — and that is the interesting thing about it. Read carefully, the parable does not decide the contest between theism and atheism. It dissolves the contest, by quietly changing what the word "God" is allowed to mean.
 
-In a conversation published by George Sylvester Viereck in 1930, Einstein compared humanity to a child entering a vast library: unable to read its books, yet able to sense an order in their arrangement. The answer begins, in the version cited here, “I'm not an atheist.” Transcriptions differ, so I will use the image rather than make the wording carry the argument. [^einstein-library]
-
+In a conversation published in 1930 by the poet and interviewer George Sylvester Viereck, Einstein compared humanity to a child entering a vast library: unable to read its books, yet able to sense an order in their arrangement. The answer begins, in the version cited here, “I'm not an atheist.” Transcriptions differ, so I will use the image rather than make the wording carry the argument.[^einstein-library]
 
 It is a beautiful image, and its beauty does most of the work its admirers ask of it. But the beauty is not an argument, and the two should not be confused.
 
@@ -27,7 +26,7 @@ So taken literally, as an argument, the parable commits a category mistake. It t
 
 ## Which God Survives the Parable
 
-Einstein's published statements repeatedly reject a personal God who commands, judges, and intervenes, while invoking Spinoza and what he called cosmic religious feeling. Those statements do not turn every use of *God* into one technical proposition, but they set the range in which this parable should be read. On the Spinozist reading, "God" is not a being *behind* the lawful order of the world; the word names nature and its intelligible order. To revere God in this sense is to revere the coherence of reality itself — to stand before the fact that the universe hangs together, that its parts exhibit regularities, and that a mind can partly read them.
+Einstein's published statements repeatedly reject a personal God who commands, judges, and intervenes, while invoking Spinoza and what he called cosmic religious feeling.[^einstein-god] Those statements do not turn every use of *God* into one technical proposition, but they set the range in which this parable should be read. On the Spinozist reading, "God" is not a being *behind* the lawful order of the world; the word names nature and its intelligible order. To revere God in this sense is to revere the coherence of reality itself — to stand before the fact that the universe hangs together, that its parts exhibit regularities, and that a mind can partly read them.
 
 On that reading, Einstein's resistance to the label *atheist* need not affirm a creator. It can mark his resistance to a flat, disenchanted stance toward the intelligibility of the cosmos. The parable itself says nothing determinate about a conscious being who made the order or could suspend it; the analogy supplies an author, but the observation of lawfulness does not.
 
@@ -51,4 +50,6 @@ This chapter has performed, on the softest possible target, the operation the ne
 
 There is one thread I am leaving deliberately loose. If the universe is a system that learned to read its own code, then the reverence Einstein feels is, at bottom, a part of reality turning to regard the whole of reality — the order becoming, in us, briefly aware of itself. That is a stranger and more consequential thought than anything in the parable, and it belongs to the [book's closing letter](20-letter-to-the-faithful-reader.md), where the self-modeling of the divine gets the treatment it deserves. Here it is enough to have shown the small thing: the child's awe is evidence of a reader; the library analogy alone is not evidence that the cosmos has an author.
 
-[^einstein-library]: George Sylvester Viereck, *Glimpses of the Great* (1930), in the interview commonly titled “What Life Means to Einstein,” excerpt reproduced at https://x.com/PhysInHistory/status/1988231915015463263. The library passage appears in variant transcriptions and reprints.
+[^einstein-library]: George Sylvester Viereck, *Glimpses of the Great*, New York: Macaulay, 1930, pp. 372–373, in the interview commonly titled “What Life Means to Einstein,” excerpt reproduced at https://x.com/PhysInHistory/status/1988231915015463263. The library passage appears in variant transcriptions and reprints, and its accuracy has been disputed: https://en.wikiquote.org/wiki/Albert_Einstein.
+
+[^einstein-god]: See “Religious and philosophical views of Albert Einstein,” *Wikipedia*, https://en.wikipedia.org/wiki/Religious_and_philosophical_views_of_Albert_Einstein, which quotes the 1929 telegram on “Spinoza's God” and the 1930 essay “Religion and Science.”

@@ -12,7 +12,7 @@ The universe is not only pictured here as a machine but as a becoming. It is not
 
 A post-theistic culture is often accused of having nothing left to sing. The accusation mistakes rejection of supernatural claims for loss of the sublime. Religious traditions joined factual, moral, communal, and symbolic claims in many different ways; their adherents need not be reduced to liars for this book to reject their supernatural explanations. The task here is constructive: compose a frame whose empirical claims survive scrutiny and whose values announce themselves as commitments. A meta-myth is neither a scientific result nor a story told in place of one. It is a disclosed act of selection and emphasis: facts placed in a narrative register that may move us to act, with the author visible at every normative turn.
 
-I did not invent the frame, only its statement. The impulse I am indebted to belongs to a wider conversation about a religiosity that keeps the practice and discards the pretense — Jim Rutt's phrase, and his provocation,[^rutt-practice] is behind much of what follows. The seven movements below are its liturgy.
+I did not invent the frame, only its statement. The impulse I am indebted to belongs to a wider conversation about a religiosity that keeps the practice and discards the pretense — the podcast host Jim Rutt's phrase, and his provocation,[^rutt-practice] is behind much of what follows. The seven movements below are its liturgy.
 
 ## I. The Genesis of Order
 
@@ -76,4 +76,4 @@ We are the myth-makers of a post-theistic cosmos and the stewards of an unfinish
 
 Let the old gods rest. Their work is done. The light they promised is already burning in our hands.
 
-[^rutt-practice]: Jim Rutt, “The Practice Without the Pretense,” https://jimrutt.substack.com/p/the-practice-without-the-pretense?utm_source=substack&utm_campaign=post_embed&utm_medium=web.
+[^rutt-practice]: Jim Rutt, “The Practice Without the Pretense: On the New Religiosity,” October 24, 2025, https://jimrutt.substack.com/p/the-practice-without-the-pretense.
