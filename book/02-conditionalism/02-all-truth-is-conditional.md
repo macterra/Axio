@@ -21,7 +21,7 @@ Every "simple truth" is compressed shorthand for an entire lattice of background
 
 Public debate about truth is trapped between two dead ends. **Absolutists** claim truth is context-independent, universal, and eternal. **Relativists** claim truth is contingent on culture, perspective, or identity. Each side sustains itself mainly by pointing at the other: the absolutist warns, correctly, that relativism corrodes rational discourse and morality; the relativist observes, correctly, that every alleged absolute turns out to rest on somebody's unexamined assumptions.
 
-Alan Rome speaks for many defenders of absolute truth when he argues that the cure for relativism's corrosion is a return to belief in absolutes.[^rome] He is right about the disease and wrong about the cure — resurrecting absolutes repeats relativism's mistake in reverse. Absolutism denies the hidden assumptions it rests on. Relativism denies the possibility of meaningful discourse across perspectives. Both positions collapse under their own weight, and for the same underlying reason: both treat "true, full stop" and "true for me" as the only options on the table. They are not.
+In a 2021 *Quillette* essay, Alan S. Rome speaks for many defenders of absolute truth, arguing that the cure for relativism's corrosion is a return to belief in absolutes.[^rome] He is right about the disease and wrong about the cure — resurrecting absolutes repeats relativism's mistake in reverse. Absolutism denies the hidden assumptions it rests on. Relativism denies the possibility of meaningful discourse across perspectives. Both positions collapse under their own weight, and for the same underlying reason: both treat "true, full stop" and "true for me" as the only options on the table. They are not.
 
 ## Why Relativism Fails
 
@@ -53,7 +53,9 @@ The argument for this has three steps:
 
 The conditions usually stay implicit, and ordinary communication requires that compression. “Water boils at 100°C” is serviceable when speakers share the relevant standard conditions. Logical and mathematical claims likewise require a formal language, semantics, and inference rules, though notation and historical origin should not be confused with what makes a theorem follow. Conditionalism's job is to surface the *material* conditions when frameworks clash, a claim is pushed beyond its domain, or an utterance remains too underdetermined to evaluate—cases taken up in [When Statements Fail](04-when-statements-fail.md).
 
-The position is a close cousin of Quinean holism and of approaches that locate meaning in linguistic practice. Conditionalism sharpens those insights into a claim about evaluation: truth values attach to interpreted propositions under conditions, never to uninterpreted strings. [The Three Levels of Truth](03-the-three-levels-of-truth.md) asks how purpose, correspondence, and coherence contribute without collapsing into a single definition.
+The position is a close cousin of the holism of the philosopher W. V. O. Quine[^quine] and of approaches that locate meaning in linguistic practice. Conditionalism sharpens those insights into a claim about evaluation: truth values attach to interpreted propositions under conditions, never to uninterpreted strings. [The Three Levels of Truth](03-the-three-levels-of-truth.md) asks how purpose, correspondence, and coherence contribute without collapsing into a single definition.
+
+[^quine]: W. V. O. Quine, “Two Dogmas of Empiricism,” *The Philosophical Review* 60(1), 20–43, 1951, https://doi.org/10.2307/2181906.
 
 ## Conditionalism Applied to Itself
 
@@ -85,4 +87,4 @@ Conditionalism keeps everything worth keeping from the traditional reverence for
 
 Conditionalism rejects global relativism's lack of shared correction and absolutism's suppression of material assumptions. The alternative is not a midpoint but a method: identify the proposition, bind the conditions that control its evaluation, and expose both to criticism. Conditional truth is not the only vocabulary in which that method can be expressed; it is this book's proposed account of why the method works.
 
-[^rome]: Alan Rome, “In Defence of Absolute Truth,” *Quillette*, 2021, https://quillette.com/2021/06/30/in-defence-of-absolute-truth/.
+[^rome]: Alan S. Rome, “In Defence of Absolute Truth,” *Quillette*, June 30, 2021, https://quillette.com/2021/06/30/in-defence-of-absolute-truth/.

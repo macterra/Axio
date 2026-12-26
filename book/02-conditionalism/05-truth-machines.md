@@ -13,9 +13,11 @@ Consider two statements: *2+2=4* and *it rained in Paris yesterday*. They feel l
 
 Leibniz drew the line most cleanly:
 
-> "There are two kinds of truths: those of reasoning and those of fact. The truths of reasoning are necessary and their opposite is impossible; the truths of fact are contingent and their opposites are possible."
+> "There are also two kinds of truths, those of reasoning and those of fact. Truths of reasoning are necessary and their opposite is impossible: truths of fact are contingent and their opposite is possible."[^leibniz]
 
-I want to use twentieth-century logic to qualify that line. Tarski, Gödel, Turing, and Chaitin did not jointly prove Conditionalism or abolish the distinction between necessary and contingent truth. Their results show, in different ways, that formal consequence, semantic truth, proof, computation, and resource-bounded knowability must be distinguished. Conditionalism is my philosophical interpretation of those distinctions.
+[^leibniz]: G. W. Leibniz, *Monadology* §33, translated by Robert Latta, https://en.wikisource.org/wiki/Monadology_%28Leibniz,_tr._Latta%29.
+
+I want to use twentieth-century logic to qualify that line. The logicians Alfred Tarski and Kurt Gödel and the mathematicians Alan Turing and Gregory Chaitin did not jointly prove Conditionalism or abolish the distinction between necessary and contingent truth. Their results show, in different ways, that formal consequence, semantic truth, proof, computation, and resource-bounded knowability must be distinguished. Conditionalism is my philosophical interpretation of those distinctions.
 
 ## Leibniz's Two Kinds of Truth
 
@@ -63,7 +65,9 @@ For decidable fragments and supplied representations, a machine may evaluate the
 
 Gödel proved that any consistent, effectively axiomatized formal system sufficiently expressive for arithmetic is incomplete: there are sentences for which it proves neither the sentence nor its negation. Calling a Gödel sentence “true” invokes an intended interpretation outside the proof system. This is a precise separation between provability and semantic truth, not a general theorem that semantics always escapes systems.
 
-Chaitin later established incompleteness results using algorithmic information: a fixed formal system can determine only finitely much irreducible algorithmic information beyond a bound tied to the system. This connects provability and description complexity without making their boundaries identical.
+Chaitin later established incompleteness results using algorithmic information: a fixed formal system can determine only finitely much irreducible algorithmic information beyond a bound tied to the system.[^chaitin] This connects provability and description complexity without making their boundaries identical.
+
+[^chaitin]: Gregory J. Chaitin, “Information-Theoretic Limitations of Formal Systems,” *Journal of the ACM* 21(3), 403–424, 1974, https://doi.org/10.1145/321832.321839.
 
 ## Computation as Interpretation
 

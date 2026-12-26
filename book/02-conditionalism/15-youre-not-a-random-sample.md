@@ -12,7 +12,7 @@ Imagine you are Adam — literally the first human. You are about to flip a perf
 
 Before you flip, how confident should you be that the coin will land heads?
 
-If you said 50/50, you share the intuition this chapter will defend. The setup is a variant of Nick Bostrom's Lazy Adam.[^bostrom-adam] Under one application of the Self-Sampling Assumption (SSA), Adam's indexical evidence can instead favor *tails*. SSA is influential, but neither it nor the relevant reference class is uniquely dominant.
+If you said 50/50, you share the intuition this chapter will defend. The setup is a variant of the philosopher Nick Bostrom's Lazy Adam.[^bostrom-adam] Under one application of the Self-Sampling Assumption (SSA), Adam's indexical evidence can instead favor *tails*. SSA is influential, but neither it nor the relevant reference class is uniquely dominant.
 
 [^bostrom-adam]: Nick Bostrom, “The Doomsday Argument, Adam & Eve, UN++, and Quantum Joe,” *Synthese* 127 (3), 2001, 359–387, https://anthropic-principle.com/preprints/cau/paradoxes.
 
@@ -24,13 +24,19 @@ That verdict is counterintuitive because the physical coin mechanism is unchange
 
 Philosophy has two main frameworks for reasoning about your own location in the universe.
 
-**The Self-Sampling Assumption (SSA)** says: reason as if you were randomly picked from some group of observers. This is the view that makes Adam confident in tails. It also generates the infamous **Doomsday Argument** — the claim that your birth rank (roughly, how many humans have lived before you) is evidence that humanity will end relatively soon, because being born early is more "typical" in a short-lived civilization.
+**The Self-Sampling Assumption (SSA)** says: reason as if you were randomly picked from some group of observers.[^bostrom] This is the view that makes Adam confident in tails. It also generates the infamous **Doomsday Argument**, first proposed by the astrophysicist Brandon Carter in 1983[^doomsday] — the claim that your birth rank (roughly, how many humans have lived before you) is evidence that humanity will end relatively soon, because being born early is more "typical" in a short-lived civilization.
+
+[^bostrom]: Nick Bostrom, *Anthropic Bias: Observation Selection Effects in Science and Philosophy*, Routledge, 2002.
+
+[^doomsday]: Brandon Carter, “The anthropic principle and its implications for biological evolution,” *Philosophical Transactions of the Royal Society of London A* 310(1512), 347–363, 1983, https://doi.org/10.1098/rsta.1983.0096.
 
 The problem with SSA is not just that it gives weird answers. It is that the whole setup is arbitrary. Randomly sampled from *which* group? All humans? All mammals? All conscious beings? All observers born on Tuesdays? SSA never gives a principled answer, and the conclusions change depending on which group you pick.
 
 **The Self-Indication Assumption (SIA)** tries to fix this by saying: worlds with more observers are more likely, because there are more "slots" you could be occupying. This neatly cancels out the Doomsday Argument and fixes the Adam case. But it creates its own monster.
 
-In the **Presumptuous Philosopher** scenario, two cosmological theories are equally well-supported by evidence. Theory A says the universe contains a trillion observers. Theory B says it contains a trillion trillion. SIA says you should be virtually certain that Theory B is correct — not because of any physical evidence, but because there are more observers in it. The sheer headcount of a theory becomes a trump card over scientific evidence.
+In Bostrom's **Presumptuous Philosopher** scenario,[^presumptuous] two cosmological theories are equally well-supported by evidence. Theory A says the universe contains a trillion trillion observers. Theory B says it contains a trillion trillion trillion. SIA says you should be virtually certain that Theory B is correct — not because of any physical evidence, but because there are more observers in it. The sheer headcount of a theory becomes a trump card over scientific evidence.
+
+[^presumptuous]: Nick Bostrom, *Anthropic Bias*, chapter 7, https://anthropic-principle.com/anthropic-bias/chapter-7/.
 
 Both frameworks share the same deep flaw: they treat **counting observers** as the fundamental operation. SSA samples from a count. SIA rewards a bigger count. The disagreement is about *how* to count, but neither questions whether counting is the right thing to do at all.
 
@@ -78,7 +84,9 @@ This is the hardest part of the framework. I do not claim to have a complete the
 
 **Presumptuous Philosopher**: Extra distant observers who share none of your specific evidence do not count. A theory is not favored just because it has more people in it. Only situations that match *your actual evidence* matter.
 
-**Sleeping Beauty**: This famous puzzle asks: if you are woken up once on heads and twice on tails (with memory erasure between wakings), what is the probability of heads when you wake up? MCSL does not magically resolve the debate, but it clarifies what the debate is about. The disagreement is not about sampling — it is about how to carve up your evidence. Should each waking be treated as a separate evidence-state, or are they components of one protocol? That is the real question, and MCSL forces it into the open.
+**Sleeping Beauty**: This famous puzzle, first formulated by the philosopher Arnold Zuboff and brought into print by the philosopher Adam Elga,[^elga] asks: if you are woken up once on heads and twice on tails (with memory erasure between wakings), what is the probability of heads when you wake up? MCSL does not magically resolve the debate, but it clarifies what the debate is about. The disagreement is not about sampling — it is about how to carve up your evidence. Should each waking be treated as a separate evidence-state, or are they components of one protocol? That is the real question, and MCSL forces it into the open.
+
+[^elga]: Adam Elga, “Self-locating belief and the Sleeping Beauty problem,” *Analysis* 60(2), 143–147, 2000, https://doi.org/10.1093/analys/60.2.143.
 
 ## What This Doesn't Solve
 

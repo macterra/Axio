@@ -61,7 +61,11 @@ It does not claim to conjure probability out of thin air. It rests on two assump
 
 Grant both and the famous rule follows. Refuse either and it doesn't. That's the whole machine; no sleight of hand. The formal treatment, [Born Measure from Self-Location](/papers/BMSL.html), makes a point of setting these on the table rather than smuggling them in, because nearly every rival account of quantum probability quietly assumes something just as strong somewhere and calls the result a derivation.
 
-Two hard questions survive even after you grant the setup. Why the square of the amplitude, rather than some other power of it? And — the deepest worry of all — even granting that the indexical "which branch am I in?" is a real uncertainty, is the attitude it supports genuinely probability, or just probability's mathematics worn by an unfamiliar kind of ignorance? Critics from Albert to Kent push hard right here, and the reply concedes that part of the dispute is about words. What is not in dispute is that the weights reproduce the statistics we measure — whatever we end up calling the confidence that tracks them.
+Two hard questions survive even after you grant the setup. Why the square of the amplitude, rather than some other power of it? And — the deepest worry of all — even granting that the indexical "which branch am I in?" is a real uncertainty, is the attitude it supports genuinely probability, or just probability's mathematics worn by an unfamiliar kind of ignorance? Critics from the philosopher David Albert[^albert] to the physicist Adrian Kent[^kent] push hard right here, and the reply concedes that part of the dispute is about words. What is not in dispute is that the weights reproduce the statistics we measure — whatever we end up calling the confidence that tracks them.
+
+[^albert]: David Albert, “Probability in the Everett Picture,” in *Many Worlds?*, Oxford University Press, 2010, 355–368, https://doi.org/10.1093/acprof:oso/9780199560561.003.0013.
+
+[^kent]: Adrian Kent, “One World Versus Many: The Inadequacy of Everettian Accounts of Evolution, Probability, and Scientific Confirmation,” in *Many Worlds?*, Oxford University Press, 2010, 307–354, https://arxiv.org/abs/0905.0624.
 
 The answer, for a while, was: these are real, unsolved, and at least now they're isolated cleanly enough to argue about one at a time.
 
@@ -93,7 +97,9 @@ Four open problems remain.
 
 - The deepest one is unchanged. Whether indexical self-locating confidence, in a fully deterministic branching world, amounts to genuine probability or only shares its mathematics is exactly as unsettled here as it was for the anthropic puzzles. The numbers are cleaner; the question underneath is the same one, and this account leans on self-location being legitimate rather than proving it from nothing.
 
-- It still assumes one genuine epistemic premise — that your confidence answers only to what evidence could in principle reveal. Reasonable, widely held, but a posit, not a proof. Someone is free to reject it, and at least one recent rival does exactly that, building an indexed branch-counting rule that deliberately disagrees with the textbook odds. That fight is live, and the second treatment engages it head-on.
+- It still assumes one genuine epistemic premise — that your confidence answers only to what evidence could in principle reveal. Reasonable, widely held, but a posit, not a proof. Someone is free to reject it, and the philosopher Jake Khawaja does exactly that, building an indexed branch-counting rule that deliberately disagrees with the textbook odds.[^khawaja] That fight is live, and [Crossing the Threshold](/papers/EEBR.html) engages it head-on.
+
+[^khawaja]: Jake Khawaja, “Conquering Mount Everett: Branch Counting Versus the Born Rule,” *The British Journal for the Philosophy of Science* 77(2), 313–344, 2026, https://doi.org/10.1086/726282.
 
 - Lela's result is a March 2026 preprint, not yet peer reviewed. It proves conditional mathematical uniqueness under internal-equivalence and refinement-richness assumptions; the book's physical application is a separate argument and inherits additional risk.
 

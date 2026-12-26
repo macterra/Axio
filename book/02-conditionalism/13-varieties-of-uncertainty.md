@@ -10,7 +10,7 @@ sources:
   - 165064896.defending-bayes-part-6
 ---
 
-Eliezer Yudkowsky has proposed that the only irreducible uncertainty is indexical: the predicament of occupying one of several locations an observer's evidence cannot distinguish.[^yudkowsky] The claim is suggestive within a branching interpretation, but it is not established independently of that framework and should not be over-read. This chapter offers four useful kinds of uncertainty and asks which probabilistic tools fit each. The map is diagnostic, not exhaustive.
+The AI researcher and writer Eliezer Yudkowsky has proposed that the only irreducible uncertainty is indexical: the predicament of occupying one of several locations an observer's evidence cannot distinguish.[^yudkowsky] The claim is suggestive within a branching interpretation, but it is not established independently of that framework and should not be over-read. This chapter offers four useful kinds of uncertainty and asks which probabilistic tools fit each. The map is diagnostic, not exhaustive.
 
 ## Standing in More Than One Place
 
@@ -70,8 +70,8 @@ A proof, computation, or partial result can change a logical inductor's prices. 
 
 Is the four-fold classification exhaustive? Probably not in any strict sense: categories overlap, and uncertainty about models, parameters, data quality, and other agents can be carved differently. Its value is diagnostic rather than numerical.
 
-And the residual 5 percent is the chapter in miniature. It is not timeline uncertainty — no branch of the multiverse contains a fifth category that other branches lack. It is logical uncertainty about what my own distinctions entail, semantic uncertainty about where the category boundaries fall, and metaphysical uncertainty about whether reality has joints my taxonomy misses. The map classifies even the doubt about the map. That is what a framework in good working order looks like: not certainty, but uncertainty that knows its own varieties.
+The remaining doubt is the chapter in miniature. It is not timeline uncertainty — no branch of the multiverse contains a fifth category that other branches lack. It is logical uncertainty about what my own distinctions entail, semantic uncertainty about where the category boundaries fall, and metaphysical uncertainty about whether reality has joints my taxonomy misses. The map classifies even the doubt about the map. That is what a framework in good working order looks like: not certainty, but uncertainty that knows its own varieties.
 
-[^yudkowsky]: Eliezer Yudkowsky, post on X about indexical uncertainty, https://x.com/ESYudkowsky/status/1760827898456580159.
+[^yudkowsky]: Eliezer Yudkowsky, post on X about indexical uncertainty, February 23, 2024, https://x.com/ESYudkowsky/status/1760827898456580159.
 
 [^logical-induction]: Scott Garrabrant, Tsvi Benson-Tilsen, Andrew Critch, Nate Soares, and Jessica Taylor, “Logical Induction,” Machine Intelligence Research Institute, https://intelligence.org/files/LogicalInduction.pdf.
