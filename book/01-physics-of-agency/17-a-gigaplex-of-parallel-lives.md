@@ -73,7 +73,9 @@ The roughly one-percent result merely restates the assumptions; it is not a fore
 
 So far, "a version of you" has meant a forward continuation — a branch descending from your birth, carrying your body through time. The assumption deserves scrutiny, because the PI machinery does not require it.
 
-One influential computationalist position holds that personal identity depends on realizing the relevant mental organization rather than preserving the same matter. On that view, a sufficiently faithful future or simulated realization could count as the same person.
+One influential computationalist position holds that personal identity depends on realizing the relevant mental organization rather than preserving the same matter. Joscha Bach, a cognitive scientist and AI researcher, puts it this way: “I don’t believe in an identity that is based on physical continuity. … Consequently, a future or parallel simulation of my present mental state would be me.”[^bach] On that view, a sufficiently faithful future or simulated realization could count as the same person.
+
+[^bach]: Joscha Bach, post on X, November 4, 2025, https://x.com/Plinz/status/1985840817261408441.
 
 Translate that into this book's terms and it becomes an identity proposal, not a theorem of quantum mechanics. A Pattern Identifier can represent the informational and causal constraints a theory of identity treats as sufficient. Whether those constraints are sufficient — whether a copy, reconstruction, or parallel realization is numerically the same person — is a further philosophical claim. Pattern continuity may explain much of ordinary persistence without showing that causal or bodily continuity is irrelevant. I call the proposed relation **logical resonance**: identity understood as recurrent organization rather than a unique temporal thread. The later discussion of [Chaos](20-chaos-as-foundation.md) extends that proposal beyond persons.
 

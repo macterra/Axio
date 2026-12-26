@@ -80,7 +80,11 @@ Reshaping the die's future this far from fair registers about **0.585 kybits** �
 
 So far, distributional control is a purely informational quantity measured in kybits. Connecting it to work requires a physical model of the transformation.
 
-Landauer's principle connects logically irreversible information erasure to physics: resetting one bit in an environment at temperature $T$ dissipates at least $k_B T \ln 2$ under the principle's standard assumptions. A related result in nonequilibrium thermodynamics connects relative entropy to excess free energy when a distribution is transformed relative to an equilibrium reference. In the special case where the baseline is that reference and the physical protocol realizes the modeled transformation, the information divergence supplies a lower bound of the same form:
+Landauer's principle connects logically irreversible information erasure to physics: resetting one bit in an environment at temperature $T$ dissipates at least $k_B T \ln 2$ under the principle's standard assumptions.[^landauer] A related result in nonequilibrium thermodynamics connects relative entropy to excess free energy when a distribution is transformed relative to an equilibrium reference.[^esposito] In the special case where the baseline is that reference and the physical protocol realizes the modeled transformation, the information divergence supplies a lower bound of the same form:
+
+[^landauer]: Rolf Landauer, “Irreversibility and Heat Generation in the Computing Process,” *IBM Journal of Research and Development* 5(3), 183–191, 1961, https://doi.org/10.1147/rd.53.0183.
+
+[^esposito]: Massimiliano Esposito and Christian Van den Broeck, “Second law and Landauer principle far from equilibrium,” *Europhysics Letters* 95(4), 40004, 2011, https://arxiv.org/abs/1104.5165.
 
 $$
 W_{\text{min}} \geq C k_B T \ln 2

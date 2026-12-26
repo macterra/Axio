@@ -21,7 +21,9 @@ The previous chapters supplied the physical premise this one inherits: [coherenc
 
 Not every constructor is alive. The atom repeats its transformation, but it does nothing to defend its own structure and it makes no copies of itself. To get from an inert constructor to a living one, add three capacities.
 
-First, **self-maintenance** — autopoiesis. The constructor actively works to preserve its own coherence against the entropic drift that would otherwise dissolve it. It does not merely persist; it repairs. Second, **replication**: it produces copies of itself, propagating its coherence forward into new instances rather than only into its own future. Third, **adaptation**: through variation among those copies and selection over them, the lineage improves its ability to persist and replicate.
+First, **self-maintenance**, which the biologists Humberto Maturana and Francisco Varela named autopoiesis.[^autopoiesis] The constructor actively works to preserve its own coherence against the entropic drift that would otherwise dissolve it. It does not merely persist; it repairs. Second, **replication**: it produces copies of itself, propagating its coherence forward into new instances rather than only into its own future. Third, **adaptation**: through variation among those copies and selection over them, the lineage improves its ability to persist and replicate.
+
+[^autopoiesis]: “Autopoiesis,” *Wikipedia*, https://en.wikipedia.org/wiki/Autopoiesis.
 
 On this proposed definition, life is a constructor that helps preserve and reproduce its organization across a lineage. The account is substrate-neutral, so an artificial system could qualify if it satisfied the same functional and organizational conditions. This is a useful stipulation, not a settled definition: biological accounts may additionally require metabolism, bounded individuality, heredity, or open-ended evolution. Nor are life and agency coextensive; some agents may not reproduce, and some living systems may have minimal control.
 

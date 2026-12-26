@@ -12,11 +12,13 @@ sources:
 
 The formalism at the end of the previous chapter describes sets and maps, not a physical process. Calling equivalence classes “worlds” does not yet supply dynamics, causation, or realization. This chapter proposes constructors as the next modeling layer: persistent systems that implement repeatable physical transformations. It does not derive those systems from the mere existence of encoded maps.
 
-The concept comes from David Deutsch and Chiara Marletto's Constructor Theory. I borrow it as a proposed bridge between the Chaos representation and physics. Constructor theory itself does not entail the Chaos ontology, and the analogy should not be mistaken for an integration already established by either framework.
+The concept comes from the constructor theory of the physicists David Deutsch and Chiara Marletto. I borrow it as a proposed bridge between the Chaos representation and physics. Constructor theory itself does not entail the Chaos ontology, and the analogy should not be mistaken for an integration already established by either framework.
 
 ## What a Constructor Is
 
-Deutsch's definition: a constructor is anything that can cause transformations in physical systems without undergoing any net change in its ability to do so. Equivalently, a constructor performs a task whenever it is presented with substrates in a legitimate input state, transforming them to the appropriate output state, while retaining its own capacity to perform the task again. A catalyst is the chemist's example: it drives the reaction and comes out the far side unchanged, ready to drive it again.
+Deutsch's definition: a constructor is anything that can cause transformations in physical systems without undergoing any net change in its ability to do so.[^constructor-theory] Equivalently, a constructor performs a task whenever it is presented with substrates in a legitimate input state, transforming them to the appropriate output state, while retaining its own capacity to perform the task again. A catalyst is the chemist's example: it drives the reaction and comes out the far side unchanged, ready to drive it again.
+
+[^constructor-theory]: David Deutsch, “Constructor Theory,” arXiv, 2012, https://arxiv.org/abs/1210.7439.
 
 Translated into the Chaos framework, this becomes the canonical definition I will use for the rest of the volume:
 

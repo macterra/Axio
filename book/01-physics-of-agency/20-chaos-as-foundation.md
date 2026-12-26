@@ -10,7 +10,9 @@ sources:
   - 169627584.physics-engineering
 ---
 
-This chapter proposes a metaphysical extension, not a result of the physics developed in Parts I–III. Metaphysics has offered matter, computation, mathematical structure, process, language, and mind as foundations. Each proposal brings primitive commitments. I will explore whether a maximally inclusive possibility space — represented by all infinite bitstrings — can serve as a thinner starting point. I call that representation **Chaos**. Whether a mathematical possibility space exists concretely, or grounds physical reality, remains an explicit premise of the proposal.
+This chapter proposes a metaphysical extension, not a result of the physics developed in Parts I–III. Metaphysics has offered matter, computation, mathematical structure, process, language, and mind as foundations.[^foundations] Each proposal brings primitive commitments. I will explore whether a maximally inclusive possibility space — represented by all infinite bitstrings — can serve as a thinner starting point. I call that representation **Chaos**. Whether a mathematical possibility space exists concretely, or grounds physical reality, remains an explicit premise of the proposal.
+
+[^foundations]: “A Consumer’s Guide to the Foundations of Reality,” *Omniorthogonal*, April 29, 2012, https://omniorthogonal.blogspot.com/2012/04/consumers-guide-to-foundations-of.html.
 
 ## The Chaos Reservoir
 
