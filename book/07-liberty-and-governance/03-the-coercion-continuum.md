@@ -11,7 +11,11 @@ sources:
   - 176442955.against-slavery
 ---
 
-A medieval peasant owed his lord a substantial share of everything he produced, enforced by the lash and the lord's court. A modern French taxpayer surrenders a comparable share of everything he produces, enforced by the fine and the revenue court. One of these arrangements we teach schoolchildren to recognize as servitude. The other we call fiscal policy. The instinct — and it is a strong one — says that these are different in kind: that taxation is a civic duty and slavery a moral atrocity, and that putting them in the same sentence is a category error or a provocation.
+A medieval serf might owe his lord two or three days' work every week and a share of his own harvest besides, enforced by the lash and the lord's court.[^serf] Taxes in modern France take about 44 percent of everything the country produces, enforced by the fine and the revenue court.[^france-tax] One of these arrangements we teach schoolchildren to recognize as servitude. The other we call fiscal policy. The instinct — and it is a strong one — says that these are different in kind: that taxation is a civic duty and slavery a moral atrocity, and that putting them in the same sentence is a category error or a provocation.
+
+[^serf]: Mark Cartwright, “Serfdom and Daily Life in the Medieval World,” *Brewminate*, https://brewminate.com/serfdom-and-daily-life-in-the-medieval-world/.
+
+[^france-tax]: The figure is 43.8 percent of gross domestic product in 2023, the highest of the 38 OECD countries. It is a national share, and an individual taxpayer may pay more or less. OECD, “Revenue Statistics 2024: France,” https://oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-france.pdf.
 
 I am going to argue that the instinct is wrong in a specific way. Taxation and slavery are not morally equivalent, but both can be located on one important dimension: compelled extraction of labor or output backed by credible threats of harm. They differ enormously in dose, scope, bodily control, exit, legal standing, inherited status, and brutality. The shared dimension does not collapse those differences. It prevents everything on the near end from escaping the question the far end answers so easily: by what right?
 
@@ -25,7 +29,7 @@ The placements are estimates, and the axis is deliberately partial. A tax share 
 
 No tax state is exempt from the axis, and the moral question cannot be quarantined at its far end. A smaller compulsory claim is not therefore innocent; it owes an answer proportionate to what is taken and how.
 
-Voting, residence, and participation do not by themselves authorize a threat imposed for nonpayment. Tax collection fits the book's [coercion definition](../05-value-and-ethics/10-what-counts-as-coercion.md); ordinary employment need not, because entitlement, dependency, alternatives, and the baseline differ. Territorial monopoly, ruinous exit, and self-issued sanctions make political consent the harder case — the problem of political authority, pressed most carefully by Michael Huemer.[^huemer-authority]
+Voting, residence, and participation do not by themselves authorize a threat imposed for nonpayment. Tax collection fits the book's [coercion definition](../05-value-and-ethics/10-what-counts-as-coercion.md); ordinary employment need not, because entitlement, dependency, alternatives, and the baseline differ. Territorial monopoly, ruinous exit, and self-issued sanctions make political consent the harder case — the problem of political authority, pressed most carefully by the philosopher Michael Huemer.[^huemer-authority]
 
 [^huemer-authority]: Michael Huemer, *The Problem of Political Authority*, https://www.goodreads.com/book/show/15794037-the-problem-of-political-authority.
 
@@ -33,9 +37,11 @@ Taxation also buys things worth having. That benefit begins the justification ar
 
 ## Partial Ownership
 
-There is a libertarian one-liner that the state "owns a piece of you." It is usually dismissed as a metaphor, and an overheated one. Simon Goddek states the strong version:
+There is a libertarian one-liner that the state "owns a piece of you." It is usually dismissed as a metaphor, and an overheated one. The biotechnologist and commentator Simon Goddek states the strong version:[^goddek]
 
 > From birth to death, the state owns a piece of you. You need permission to build, to sell, to drive, to grow, to speak. Try living without their papers or their taxes and see how "free" you are.
+
+[^goddek]: Simon Goddek (@goddeketal), post on X, August 1, 2025. Reproduced in [Invisible Chains](/posts/169922062.invisible-chains.html).
 
 [Ownership](../05-value-and-ethics/11-consent-and-property.md) is a bundle of enforceable claims to *use*, *exclude*, and *dispose*. Audit the state's relationship to citizens against those incidents.
 
@@ -51,7 +57,9 @@ The audit cannot assume clean title to external property. Land and wealth may de
 
 ## The Structural License
 
-"It's not 'authoritarian' to enforce laws and arrest criminals," says Colin Wright. The reassurance skips the prior question: *who defines the law, and by what right?* An unjust law does not become legitimate through orderly enforcement.
+"It's not 'authoritarian' to enforce laws and arrest criminals," says the evolutionary biologist Colin Wright.[^wright] The reassurance skips the prior question: *who defines the law, and by what right?* An unjust law does not become legitimate through orderly enforcement.
+
+[^wright]: Colin Wright (@SwipeWright), post on X, August 2025. Reproduced in [Statism Is Always Authoritarian](/posts/170825921.statism-is-always-authoritarian.html).
 
 The structural definition: **authoritarianism is a political system in which a central authority claims the legitimate right to initiate coercion over peaceful individuals without their explicit, ongoing consent.** And statism — any system in which the state holds a monopoly on law and force, with no competitive alternative an individual can choose or refuse without forfeiting basic rights — satisfies that definition wherever it appears. Four features, jointly universal across statist regimes:
 

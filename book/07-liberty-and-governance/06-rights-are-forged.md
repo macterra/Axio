@@ -89,7 +89,9 @@ Law, custom, and consensus can embody rights without creating their moral legiti
 
 The practical diagnosis asks what the state *cannot* do. If it may arbitrarily seize property, extinguish livelihood, and criminalize resistance, citizenship collapses toward subjection no matter what the charter says.
 
-Bastiat called law used for expropriation *legal plunder*. Constitutions constrain only through institutions, incentives, and people willing to honor and defend them. Emergency, security, or public-health language cannot substitute for those mechanisms.
+The French economist Frédéric Bastiat called law used for expropriation *legal plunder*.[^bastiat] Constitutions constrain only through institutions, incentives, and people willing to honor and defend them. Emergency, security, or public-health language cannot substitute for those mechanisms.
+
+[^bastiat]: Frédéric Bastiat, *The Law*, 1850. Summary: https://en.wikipedia.org/wiki/The_Law_(Bastiat_book).
 
 ## Enforcement Without Monopoly
 

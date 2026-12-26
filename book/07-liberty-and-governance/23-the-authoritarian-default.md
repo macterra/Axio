@@ -52,7 +52,7 @@ What interrupts the ratchet is a different kind of actor. Principled behavior �
 
 ## Three Axes
 
-Andrew Doyle has argued[^doyle-default] that authoritarianism is humanity's default state, and that liberalism is not truly an ideology at all but the absence of ideological dogmatism — a method for negotiating our flawed and uncertain condition. This chapter defends a bounded version of the first claim: recurring pressures can make authoritarian coordination cheaper unless institutions resist them. The second half is nearly right, and getting it exactly right requires saying what the two orientations actually disagree about. The opposition runs along three axes.
+The writer Andrew Doyle has argued[^doyle-default] that authoritarianism is humanity's default state, and that liberalism is not truly an ideology at all but the absence of ideological dogmatism — a method for negotiating our flawed and uncertain condition. This chapter defends a bounded version of the first claim: recurring pressures can make authoritarian coordination cheaper unless institutions resist them. The second half is nearly right, and getting it exactly right requires saying what the two orientations actually disagree about. The opposition runs along three axes.
 
 [^doyle-default]: Andrew Doyle, discussion of liberalism and authoritarianism, YouTube, https://youtu.be/4Ohmspi6T-E?list=PLRdTugBInz19PmwsPhMjrzABr7yPUl1ry.
 

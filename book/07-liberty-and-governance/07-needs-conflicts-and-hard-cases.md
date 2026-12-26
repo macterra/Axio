@@ -48,7 +48,9 @@ These are not exotic corner cases; they are the ordinary texture of adjacent liv
 
 The collisions demand explicit mechanisms for adjudicating boundaries:
 
-**Coasean bargaining.** Most collisions are bilateral and most are negotiable. Define the property rights clearly and let the parties trade: the smokestack owner can buy an easement, install scrubbers, or compensate; the neighbor can accept payment or hold out. Clear initial boundaries plus voluntary exchange dissolves a remarkable share of conflicts before any third party is needed.
+**Coasean bargaining.** The name comes from the economist Ronald Coase.[^coase] Most collisions are bilateral and most are negotiable. Define the property rights clearly and let the parties trade: the smokestack owner can buy an easement, install scrubbers, or compensate; the neighbor can accept payment or hold out. Clear initial boundaries plus voluntary exchange dissolves a remarkable share of conflicts before any third party is needed.
+
+[^coase]: Ronald Coase, “The Problem of Social Cost,” *Journal of Law and Economics* 3, 1–44, 1960, https://doi.org/10.1086/466560.
 
 **Objective thresholds of harm.** Not every annoyance is an invasion. A working system needs community-recognized standards distinguishing [genuine harm](../05-value-and-ethics/09-what-counts-as-harm.md) — measurable degradation of health, property, or agency — from the frictions of proximity. Your porch light is not a rights violation; your smelter is. The threshold will always have a conventional element, and setting it honestly is better than pretending no line need be drawn.
 

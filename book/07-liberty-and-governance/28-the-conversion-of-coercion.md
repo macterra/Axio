@@ -10,9 +10,11 @@ sources:
   - 165040003.the-hidden-power-of-principles
 ---
 
-There is a line that circulates whenever someone announces they want nothing to do with politics, and it always lands as a mic drop:
+There is a line that circulates whenever someone announces they want nothing to do with politics, and it always lands as a mic drop:[^kpaxs]
 
 > Saying "I don't do politics" is like saying "I don't do gravity." You can ignore it, but it's not going to ignore you.
+
+[^kpaxs]: One recent version: Kpaxs (@Kpaxs), post on X, October 7, 2025, https://x.com/Kpaxs/status/1975558113484030188.
 
 It's clever. It is also wrong, and wrong in a way worth taking apart slowly, because the error it commits is the single most effective rhetorical defense that political power possesses. The line trades on an equivocation — a linguistic sleight of hand that makes cynicism sound like realism. The trick lies in redefining *politics* from its proper meaning — the struggle over coercive power — into a catch-all term for any kind of human coordination. Once you equate politics with coordination, the statement becomes tautological: of course you can't avoid politics if every social interaction counts as politics. But that is a rhetorical illusion, not a philosophical truth.
 

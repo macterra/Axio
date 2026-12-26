@@ -11,7 +11,9 @@ sources:
 
 > There are two kinds of laws: traditional "common" law is there to resolve conflicts that may occur with respect to person or property; the other kind is instituted to create conflict between people and the legislator by disallowing the former from taking certain actions.
 >
-> — Per Bylund
+> — Per Bylund, professor of entrepreneurship at Oklahoma State University[^bylund]
+
+[^bylund]: Per Bylund (@PerBylund), post on X, August 2025. Reproduced in [From Common Law to Command Law](/posts/172049474.from-common-law-to-command-law.html).
 
 Consider two farmers. One has a neighbor whose livestock broke through a fence and trampled his crops: real damage and a dispute over who bears the loss. The other sells raw milk to a willing customer. No one complains, yet in many jurisdictions the seller faces penalties.
 
@@ -47,6 +49,10 @@ That archist position gets its full examination in [The Archist Axiom](29-the-ar
 
 Tax and expenditure aggregates do not by themselves measure the value or burden of particular services. The comparative question is what security, adjudication, infrastructure, capture, waste, and dependency result under available alternatives. Naming the coercion begins that audit; it does not complete it.
 
-Historical Iceland and medieval Irish legal institutions offer cases of comparatively decentralized adjudication, not clean experiments in stateless order. Their scale, hierarchy, enforcement, exclusion, and violence are disputed. They challenge the claim that all law must originate in one legislature; they do not prove universal access, stable enforcement, or defense without concentrated authority.
+Historical Iceland[^iceland] and medieval Irish legal institutions[^early-irish-law] offer cases of comparatively decentralized adjudication, not clean experiments in stateless order. Their scale, hierarchy, enforcement, exclusion, and violence are disputed. They challenge the claim that all law must originate in one legislature; they do not prove universal access, stable enforcement, or defense without concentrated authority.
+
+[^iceland]: “Icelandic Commonwealth,” *Wikipedia*, https://en.wikipedia.org/wiki/Icelandic_Commonwealth.
+
+[^early-irish-law]: “Early Irish law,” *Wikipedia*, https://en.wikipedia.org/wiki/Early_Irish_law.
 
 Centralized authority can produce order, but its economic and ethical costs remain part of the comparison. Conflict-resolution law earns authority by making peace cheaper; command law spends authority making obedience mandatory. Neither institutional source guarantees the result. The next question is who the rules reach — because even well-designed law binds only where power permits it to, the subject of [Law and Power](13-law-and-power.md).

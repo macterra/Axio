@@ -38,7 +38,7 @@ This critique is not aimed at shorthand. Historians and analysts who write "Brit
 
 ## The Vanishing Intersection
 
-Could aggregation rescue the idea? Sean Carroll defines government as "the organized expression of our collective will,"[^carroll-government] the instrument of society's shared priorities.
+Could aggregation rescue the idea? The physicist Sean Carroll, host of the *Mindscape* podcast, defines government as "the organized expression of our collective will,"[^carroll-government] the instrument of society's shared priorities.
 
 [^carroll-government]: Sean Carroll, “AMA | June 2025,” *Mindscape* podcast, June 2, 2025, https://www.preposterousuniverse.com/podcast/2025/06/02/ama-june-2025/.
 

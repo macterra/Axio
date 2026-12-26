@@ -59,9 +59,11 @@ The confusion compounds when inflated words collide: "The Nazis were socialists,
 
 "Fascist" is the most inflated label. When everyone is a fascist, the word means nothing and genuine fascists hide among the falsely accused.
 
-The writer Andrew Doyle has proposed a simple intervention, which I will call Doyle's razor:
+The writer Andrew Doyle has proposed a simple intervention, which I will call Doyle's razor:[^doyle-razor]
 
 > If you condone the murder of your political opponents, you're a fascist.
+
+[^doyle-razor]: Andrew Doyle (@andrewdoyle_com), post on X, September 2025. Reproduced in [Not Everyone Is a Fascist](/posts/173478203.not-everyone-is-a-fascist.html).
 
 This is not exhaustive — historical fascism includes more than political murder — but it is a sharp sufficient condition, cheap to check and indifferent to faction.
 
@@ -80,7 +82,9 @@ I should be clear about what this chapter is and is not claiming. The inflation 
 
 ## A LARPitarian Interlude
 
-Semantic hygiene has a temperamental cousin: hold political identity lightly. Erving Goffman described social life as contextual performance, and political flags, team language, and ritual denunciations are often costume. Call the honest version LARPitarianism: *everybody should be free to LARP; nobody should be forced to LARP.*
+Semantic hygiene has a temperamental cousin: hold political identity lightly. The sociologist Erving Goffman described social life as contextual performance,[^goffman] and political flags, team language, and ritual denunciations are often costume. Call the honest version LARPitarianism: *everybody should be free to LARP; nobody should be forced to LARP.*
+
+[^goffman]: Erving Goffman, *The Presentation of Self in Everyday Life*, 1956. Summary: https://en.wikipedia.org/wiki/The_Presentation_of_Self_in_Everyday_Life.
 
 The first clause protects the right to adopt and discard roles, including ridiculous ones. The second forbids compulsory identities, rituals, and casting strangers as villains. Label inflation is forced LARP: a casting director nobody hired conscripts the public as extras.
 
