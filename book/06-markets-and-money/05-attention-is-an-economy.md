@@ -20,7 +20,9 @@ This makes attention an allocation problem at the root of cognition. Focal proce
 
 ## Relevance Under Scarcity
 
-Cognitive scientist John Vervaeke's concept of relevance realization names the deeper process by which an agent discovers, discloses, and updates what matters. The world does not arrive pre-sorted into the relevant and the irrelevant. The organism must continually determine what deserves cognitive investment given its embodied situation, its skills, its purposes, and the affordances available to it.
+Cognitive scientist John Vervaeke's concept of relevance realization[^relevance] names the deeper process by which an agent discovers, discloses, and updates what matters. The world does not arrive pre-sorted into the relevant and the irrelevant. The organism must continually determine what deserves cognitive investment given its embodied situation, its skills, its purposes, and the affordances available to it.
+
+[^relevance]: John Vervaeke, Timothy P. Lillicrap, and Blake A. Richards, “Relevance Realization and the Emerging Framework in Cognitive Science,” *Journal of Logic and Computation* 22(1), 79–99, 2012, https://doi.org/10.1093/logcom/exp067.
 
 Attention is relevance under scarcity. It is what happens when the space of possible meaning exceeds the resources available to process it. The agent does not merely perceive the world and then choose where to look. Perception is already structured by relevance. The field is already weighted before conscious deliberation arrives.
 

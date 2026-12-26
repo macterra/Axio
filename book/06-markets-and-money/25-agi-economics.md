@@ -12,7 +12,9 @@ In 1817 David Ricardo showed something surprising: mutual gains from trade do no
 
 [^comparative-advantage]: “Comparative advantage,” *Wikipedia*, https://en.wikipedia.org/wiki/Comparative_advantage.
 
-It is also the standard consolation offered against anxiety about artificial general intelligence. Suppose AGIs come to hold absolute advantage in literally every domain — more productive, more creative, more intelligent, better at strategy, and scalable in a way no human is. Ricardo, the optimists say, has already answered this. Even a party that is worse at everything retains a comparative advantage in *something*, so trade with humans will still pay, so humans will still have work, income, and a seat at the economic table. The superior party has better things to do than everything.
+It is also the standard consolation offered against anxiety about artificial general intelligence. Suppose AGIs come to hold absolute advantage in literally every domain — more productive, more creative, more intelligent, better at strategy, and scalable in a way no human is. Ricardo, the optimists say, has already answered this. The economics writer Noah Smith makes the case at length.[^noah-smith] Even a party that is worse at everything retains a comparative advantage in *something*, so trade with humans will still pay, so humans will still have work, income, and a seat at the economic table. The superior party has better things to do than everything.
+
+[^noah-smith]: Noah Smith, “Plentiful, high-paying jobs in the age of AI,” *Noahpinion*, March 17, 2024, https://www.noahpinion.blog/p/plentiful-high-paying-jobs-in-the.
 
 I have spent this volume defending markets against bad indictments, and I am going to spend this chapter explaining why this particular reassurance fails. The theorem is fine. What breaks is a premise underneath it — and when it breaks, comparative advantage stays logically valid while becoming economically meaningless.
 

@@ -30,7 +30,9 @@ In other words, the inevitability of the state is baked in from the start. The m
 
 History supplies counterexamples to universal impossibility and examples of persistent coordination failure. The cases should identify which mechanism did the work.
 
-Exclusion evolves. The British lighthouses are the cleanest case: you cannot bill a ship at sea, but every ship eventually docks, and light dues collected at port funded the beams for generations. Roads and bridges tell the same story — historically toll-based, privately built and maintained turnpikes, exclusion accomplished by nothing more exotic than a gate.
+Exclusion evolves. The British lighthouses, which the economist Ronald Coase made famous as an example,[^coase-lighthouse] are the best-known case: you cannot bill a ship at sea, but every ship eventually docks, and light dues collected at port funded the beams for generations. Roads and bridges tell the same story — historically toll-based, privately built and maintained turnpikes, exclusion accomplished by nothing more exotic than a gate.
+
+[^coase-lighthouse]: Ronald Coase, “The Lighthouse in Economics,” *Journal of Law and Economics* 17(2), 357–376, 1974, https://doi.org/10.1086/466796. Later writers dispute how private the system was; see “The Lighthouse in Economics,” *Wikipedia*, https://en.wikipedia.org/wiki/The_Lighthouse_in_Economics.
 
 Voluntary cooperation scales. Education flourished through churches, guilds, and subscription schools long before governments monopolized it. Law and order — the good statists reach for when all others fail — emerged in frontier zones and in medieval Iceland from voluntary associations and competing legal systems; the Icelandic commonwealth ran on chieftains whose adherents could leave for a rival, and it lasted about three centuries without anything a modern textbook would recognize as an executive state, though its assembly had only moderate success at stopping feuds.[^iceland] Scientific discovery, the paradigm non-rival good, was propelled by prizes, patrons, and voluntary societies — knowledge bought into existence by people who wanted it found, not extracted from people who never asked.
 
@@ -56,8 +58,8 @@ So what looks like underprovision is usually provision in unfamiliar forms: mess
 
 ## Owing at the Margin
 
-The marginalist revolution that McCloskey rightly celebrates[^mccloskey-margin] already contains the refutation of totalist accounting. You can only ever owe *at the margin*, never for the whole past — no one presents you a bill for the entirety of civilization and demands your gratitude in tax. Likewise, markets only ever provide *at the margin*, according to voluntary demand, one willing payment at a time. Labeling marginal, voluntary provision "insufficient" against a totted-up social aggregate is not economics. It is ideology — the pre-marginalist habit of pricing wholes, revived exactly where it flatters the state.
+The marginalist revolution that the economist Deirdre McCloskey rightly celebrates[^mccloskey-margin] already contains the refutation of totalist accounting. You can only ever owe *at the margin*, never for the whole past — no one presents you a bill for the entirety of civilization and demands your gratitude in tax. Likewise, markets only ever provide *at the margin*, according to voluntary demand, one willing payment at a time. Labeling marginal, voluntary provision "insufficient" against a totted-up social aggregate is not economics. It is ideology — the pre-marginalist habit of pricing wholes, revived exactly where it flatters the state.
 
-[^mccloskey-margin]: Deirdre McCloskey (@DeirdreMcClosk), post on X, August 2025, https://x.com/DeirdreMcClosk/status/1962190725711314976.
+[^mccloskey-margin]: Deirdre McCloskey (@DeirdreMcClosk), post on X, August 31, 2025, https://x.com/DeirdreMcClosk/status/1962190725711314976.
 
 Underprovision must not become a blank check for coercion. Nor should the existence of voluntary provision become proof that no important benefit was left unrealized. The disciplined sequence is: define the good and benchmark, identify the free-rider mechanism, inventory voluntary and bundled alternatives, estimate the remaining gap, then compare public and private remedies under the same assumptions about knowledge, capture, enforcement, and error correction.

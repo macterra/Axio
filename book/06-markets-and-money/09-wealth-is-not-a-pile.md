@@ -10,7 +10,9 @@ sources:
   - 164947886.inequality-is-not-the-problempoverty
 ---
 
-There is a nightmare image that haunts every conversation about extreme wealth: the trillionaire in his bunker. Advances in AI, the worry goes, will mint a handful of trillionaires who wall themselves off from a ruined world — hiding their wealth in underground vaults in New Zealand while everyone else fights over the scraps. The image is a modern dragon on a modern hoard, and it does the same work the dragon always did: it makes wealth look like something *withheld*, a pile that could feed the village if only the beast were slain.
+There is a nightmare image that haunts every conversation about extreme wealth: the trillionaire in his bunker. Advances in AI, in a worry voiced by the podcaster Sam Harris,[^harris-bunker] will mint a handful of trillionaires who wall themselves off from a ruined world — hiding their wealth in underground vaults in New Zealand while everyone else fights over the scraps. The image is a modern dragon on a modern hoard, and it does the same work the dragon always did: it makes wealth look like something *withheld*, a pile that could feed the village if only the beast were slain.
+
+[^harris-bunker]: Sam Harris, “A Future for Democrats: A Conversation with Ritchie Torres,” *Making Sense*, episode 418, June 2, 2025, https://samharris.org/episode/SE9C70B54D6.
 
 The image is emotionally provocative and economically incomplete. Modern fortunes are usually claims on firms, real estate, intellectual property, and other assets rather than vaults of idle currency. That matters for accounting and for the consequences of taxation or liquidation. It does not settle who controls the assets, how the claims were acquired, or what alternative deployment would have produced.
 
@@ -30,7 +32,9 @@ Could a trillionaire actually hoard, in the dragon's sense? He would have to liq
 
 ## The Right Question About a Trillionaire
 
-Grant all that, says the objector, and a standing complaint remains: no single person should command more wealth than the bottom half of a nation combined. When a compensation deal threatens to push an individual toward trillionaire status, the objection is not that the wealth is idle but that the *disparity* is obscene — that any sane society would refuse to let one node in the network grow so large. Does anybody think this is sane?
+Grant all that, says the objector, and a standing complaint remains: no single person should command more wealth than most of a nation combined. The objection here concerns the *disparity*, whether or not the wealth is idle: any sane society would refuse to let one node in the network grow so large. When Tesla proposed a pay package for its chief executive, Elon Musk, in September 2025, Senator Bernie Sanders wrote: “Tesla is proposing a deal that could give Elon Musk $2 trillion in wealth, more than the bottom 59% of Americans combined. Does anybody in America think this is sane?”[^sanders]
+
+[^sanders]: Bernie Sanders (@BernieSanders), post on X, September 18, 2025, https://x.com/BernieSanders/status/1968773368225640930.
 
 I do, and the reason is that the objection asks the wrong question. The right question about a trillionaire is never how much wealth he holds. It is what the wealth *does*.
 
