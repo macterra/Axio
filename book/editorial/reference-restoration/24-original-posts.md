@@ -4,7 +4,7 @@ Scope: the original posts in `posts/`. This file records the factual errors, mis
 
 The posts come from a Substack export. The next import will undo these corrections unless Substack is corrected too.
 
-83 edits in 62 posts, oldest first.
+84 edits in 63 posts, oldest first.
 
 - **The Quantum Branching Universe (QBU) ** (`162844036`, 2025-05-04): Deutsch (1999) is about probability. No matching work was identified.
 - **How Quantum Measurement Shapes Cosmic History** (`163285659`, 2025-05-10): The author is Amanda Gefter, and the article is from 2014.
@@ -25,6 +25,7 @@ The posts come from a Substack export. The next import will undo these correctio
 - **When Marx Meets Moloch** (`170886757`, 2025-08-13): The essay is retrospective, and its author was not named.
 - **Begging The Question** (`170918524`, 2025-08-13): The quoted phrase was not found in Parfit.
 - **Great Progress** (`171156280`, 2025-08-16): Several of the countries named were above 5% in 1950. The highest national rates in 2015 were nearer 14%.
+- **Memory-Holed** (`171155815`, 2025-08-16): The August 2021 review reached no agreed answer.
 - **Against Antinatalism** (`171515563`, 2025-08-20): Benatar's own claim is qualified.
 - **Incitement Is Not Coercion** (`171703023`, 2025-08-23): Quotation and formatting were garbled.
 - **Probability Without Collapse** (`171824780`, 2025-08-24): Sebens and Carroll do not use the decision-theoretic argument.
