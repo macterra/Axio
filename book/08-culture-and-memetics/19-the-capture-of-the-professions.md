@@ -48,9 +48,9 @@ Engineering joins universal physical constraints to situated human purposes. A b
 
 The confusion has a name, and it is worth carrying out of this chapter: it is the confusion of **verification with meaning.** A "decolonizing and indigenizing" engineering curriculum risks placing engineering and Indigenous knowledge traditions on the same epistemic plane, as parallel ways of knowing that deserve equal space in the classroom. Where it does, the posture aims at respect and commits a category error. Engineering evaluates a claim by verifying whether it corresponds to outcomes in the physical world. A cultural tradition evaluates a claim by its meaning within a historical and relational context. These are not interchangeable standards. Meaning explains significance; verification explains behavior. Both matter, and they answer different questions. A curriculum that collapses the two deprives engineering of its essential evaluative framework — the capacity to tell a true prediction from a false one.
 
-The concrete case that surfaced this was a real course, flagged by the engineer Paul Raymond-Robichaud[^robichaud-course] and described by the people who created it in a conference paper.[^decolonizing-engineering]
+The concrete case that surfaced this was a real course, flagged on X by Paul Raymond-Robichaud[^robichaud-course] and described by the people who created it in a conference paper.[^decolonizing-engineering]
 
-[^robichaud-course]: Paul Raymond-Robichaud (@PaulRRobichaud), post on X, November 2025, https://x.com/PaulRRobichaud/status/1991680095334068684.
+[^robichaud-course]: Paul Raymond-Robichaud (@PaulRRobichaud), post on X, November 21, 2025, https://x.com/PaulRRobichaud/status/1991680095334068684.
 
 [^decolonizing-engineering]: Jillian Seniuk Cicek, Randy Herrmann, Reed Forrest, and Kyle Monkman, “Decolonizing and Indigenizing Engineering: The Design & Implementation of a New Course,” *Proceedings of the 2022 Canadian Engineering Education Association Conference*, paper 62, https://www.concordia.ca/content/dam/concordia/offices/ctl/docs/Decolonizing/Decolonizin_Engineering_Course_Paper_CEEA-ACEG_2022.pdf.
 

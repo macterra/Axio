@@ -33,7 +33,9 @@ But the machines are amplifiers, not origins. The cultural dynamics they acceler
 
 ## The Living Cave
 
-If the Singularity is behind us, Plato's Cave needs to be reconceived. In the original allegory, the shadows on the wall are inert illusions, cast by cynical puppeteers, and the philosopher's task is to escape into sunlight. Every element of that picture is now wrong.
+If the Singularity is behind us, Plato's Cave needs to be reconceived. In the original allegory, the shadows on the wall are inert illusions, cast by people carrying figures past a fire,[^plato-cave] and the philosopher's task is to escape into sunlight. Every element of that picture is now wrong.
+
+[^plato-cave]: Plato, *Republic*, Book VII, translated by Benjamin Jowett, https://www.gutenberg.org/ebooks/1497. Plato does not say that the people carrying the figures mean to deceive anyone.
 
 The shadows behave as if alive. They are not always projected *at* us by a single manipulator; distributed incentives can arrange many participants into a stable formation. Ideas influence institutions only through people, artifacts, and rules that transmit and enforce them. Whoever you nominate as the cynical manipulator behind the shadow play — the media baron, the party strategist, the algorithm designer — may turn out to be another participant performing an institutionally rewarded role. The shadow play need not be staged deception. It can be the emergent output of a distributed system.
 

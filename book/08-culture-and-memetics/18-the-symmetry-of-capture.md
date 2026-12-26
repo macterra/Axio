@@ -28,7 +28,7 @@ Now hold each one up to a mirror. The term "Woke Right," popularized by the auth
 | **A rewritten past** — history as an unbroken record of oppression | **A rewritten past** — history as a lost golden age to mourn and avenge |
 | **Dogmatic anti-liberalism** — Enlightenment reason held suspect | **Anti-liberal rhetoric** — liberal democracy traded for authoritarian order |
 
-The parallelism is not decorative. Andrew Doyle and others have remarked on it because it keeps holding at every level you test it. Both camps abandon empirical reason for group allegiance. Both convert a political position into an identity you cannot question without becoming an enemy. Both treat the free exchange of arguments not as the way disagreements get resolved but as a threat to be managed. The content is antithetical. The form is identical.
+The parallelism is not decorative. The writer Andrew Doyle and others have noted it, as [an earlier essay](/posts/165721326.the-woke-right.html) records, and it keeps holding at every level you test it. Both camps abandon empirical reason for group allegiance. Both convert a political position into an identity you cannot question without becoming an enemy. Both treat the free exchange of arguments not as the way disagreements get resolved but as a threat to be managed. The content is antithetical. The form is identical.
 
 Which is the point. Fighting wokeism by adopting its methods is akin to battling religious dogmatism by establishing an Inquisition. You may win the local skirmish — you may even be right about the doctrine you are defending — but you have conceded the only thing worth defending, which was the practice of resolving disagreement by evidence and argument rather than by force and anathema. A movement that mirrors its enemy's methods becomes its enemy in every respect that the methods, rather than the doctrines, determine. And the methods determine almost everything about how a movement treats the people inside it who start to doubt.
 
@@ -46,9 +46,9 @@ Naming the thing is genuinely hard, and the labels on offer all leak. "Woke Righ
 
 Here I have to turn the same discipline on the symmetry argument itself — because it, too, can decay into a caricature, and it does so in a way that reveals something important about how this book means to operate.
 
-The temptation, once you have the mirror in hand, is to make it perfect. To insist that Left and Right are not merely structurally parallel but equivalent all the way down, equally absurd in exactly corresponding ways. Lindsay himself supplied the most quotable version of this,[^lindsay-symmetry] framing each side as a tidy syllogism:
+The temptation, once you have the mirror in hand, is to make it perfect. To insist that Left and Right are not merely structurally parallel but equivalent all the way down, equally absurd in exactly corresponding ways. Two tidy syllogisms from Lindsay invite the thought:[^lindsay-symmetry]
 
-[^lindsay-symmetry]: James Lindsay (@ConceptualJames), post on X, August 2025, https://x.com/ConceptualJames/status/1961838359824785584.
+[^lindsay-symmetry]: James Lindsay (@ConceptualJames), post on X, August 30, 2025, https://x.com/ConceptualJames/status/1961838359824785584.
 
 > **Woke Left:** If created equal, then outcomes should be equal. Outcomes are not equal, but people are. Therefore the system is unfair, and people must be treated unequally to fix it.
 >
@@ -60,7 +60,7 @@ Both syllogisms rest on a single equivocation: they slide the word "equal" from 
 
 Watch the two syllogisms fail once the equivocation is exposed.
 
-The Left version, as Lindsay states it, is a straw man. No serious progressive holds that equal creation *logically entails* equal outcomes, such that any disparity is automatic proof of injustice. The defensible progressive claim is weaker and harder to dismiss: if people are equal in moral worth, then large and *persistent* disparities between groups at least deserve an explanation, because one live explanation is a structural barrier that a just society would want to find and remove. Unequal results are not proof of injustice. They are, sometimes, evidence worth investigating. Turning that into "outcomes should be equal, therefore any inequality condemns the system" is refuting a position nobody defends.
+The Left version, read as a picture of progressives in general rather than of the “Woke Left” that Lindsay names, is a straw man. No serious progressive holds that equal creation *logically entails* equal outcomes, such that any disparity is automatic proof of injustice. The defensible progressive claim is weaker and harder to dismiss: if people are equal in moral worth, then large and *persistent* disparities between groups at least deserve an explanation, because one live explanation is a structural barrier that a just society would want to find and remove. Unequal results are not proof of injustice. They are, sometimes, evidence worth investigating. Turning that into "outcomes should be equal, therefore any inequality condemns the system" is refuting a position nobody defends.
 
 The Right version is the inverse error, and it fails the same way. It reads inequality of outcome as proof of inequality of worth: people ended up different, therefore they *are* different in standing, therefore they may rightly be treated differently. But descriptive variation — in ability, effort, luck, circumstance — does not license a normative conclusion about moral status. That two people earn different incomes tells you nothing about whether they are owed different treatment under the law. The syllogism collapses the *is* of unequal results into the *ought* of unequal rights. It is a non sequitur wearing the costume of hard-headed realism.
 

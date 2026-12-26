@@ -17,7 +17,9 @@ Notice what the word has just done. It has not answered you. It has reclassified
 
 ## The Motte
 
-The word "motte-and-bailey" comes from medieval fortification: a bailey of productive but hard-to-defend land, overlooked by a motte — a raised keep that is nearly impregnable but too cramped to live in. You work the bailey; when raiders come, you retreat to the motte; when they leave, you return to the bailey. As a rhetorical maneuver, the structure is the same: an expansive claim you actually want to advance, paired with a modest claim you retreat to under pressure — and a systematic refusal to admit the two are different.
+The word "motte-and-bailey" comes from medieval fortification: a bailey of productive but hard-to-defend land, overlooked by a motte — a raised keep that is nearly impregnable but too cramped to live in. You work the bailey; when raiders come, you retreat to the motte; when they leave, you return to the bailey. The philosopher Nicholas Shackel took it as the name of a rhetorical maneuver with the same structure:[^shackel] an expansive claim you actually want to advance, paired with a modest claim you retreat to under pressure — and a systematic refusal to admit the two are different.
+
+[^shackel]: Nicholas Shackel, “The Vacuity of Postmodernist Methodology,” *Metaphilosophy* 36(3), 295–320, 2005, https://doi.org/10.1111/j.1467-9973.2005.00370.x. Summary: https://en.wikipedia.org/wiki/Motte-and-bailey_fallacy.
 
 The motte of "Islamophobia" is its defensible core: *prejudice against Muslims as people*. Refusing to hire a woman because she wears a hijab. Harassing a man at an airport because of his beard. Vandalizing a mosque. Almost everyone, across the political spectrum, agrees this is wrong. Hostility toward individuals on the basis of their religious identity is prejudice plain and simple, and in many cases indistinguishable from racism. This meaning is safe, obvious, and broadly shared — which is precisely what makes it valuable as a fortress. Grant the motte fully, because it deserves granting: anti-Muslim bigotry is real, it harms real people, and a society needs a word for it.
 
@@ -63,8 +65,8 @@ A trimmed field guide, organized by the community each marker serves:
 | Lived experience | Personal testimony | The doctrine that experience is authoritative over external evidence |
 | Privilege check | Acknowledging one's advantages | Submission to the movement's ritual of self-audit |
 | Problematic | "This has problems" | A verdict of ideological transgression, delivered without specification |
-| Hegemony | Gramsci's theory of cultural dominance | Academic-left training and its conspiratorial reading of norms |
-| Discourse | Language in use | Foucauldian conviction that language is chiefly an instrument of power |
+| Hegemony | The Italian Marxist Antonio Gramsci's theory of cultural dominance | Academic-left training and its conspiratorial reading of norms |
+| Discourse | Language in use | The conviction, drawn from the French philosopher Michel Foucault, that language is chiefly an instrument of power |
 | Praxis | Theory joined to action | Insider standing in activist-academic circles |
 | Degrowth | Reduced production and consumption | Ecological politics fused with anti-capitalism |
 | Mutual aid | Voluntary community support | Anarchist affiliation — charity would be the outsider's word |
