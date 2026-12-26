@@ -60,7 +60,7 @@ Where an entry here disagrees with ledgers 01–16, this one replaces it.
 - 3.19: the account of Searle's later work follows the *Stanford Encyclopedia*.
 - 3.21: the dishes joke has its original wording, and is no longer said to have made the phrase famous.
 - 3.25: the MIT study measured brain connectivity. Only 18 people took part in the session where recall and activation rose.
-- 3.29: three quotations about printing by Turrecremata, Zell, and Erasmus, and three unattributed complaints, could not be traced. Traceable ones replace them. De Strata wrote before the licensing laws, so the text no longer says that the panic came with the crackdown.
+- 3.29: quotations about printing from Turrecremata and Zell, a remark credited to Erasmus, and three unattributed complaints could not be traced. Traceable ones replace them. De Strata wrote before the licensing laws, so the text no longer says that the panic came with the crackdown.
 - 3.30: references to an earlier draft's numbers are gone.
 - 3.31: the Torment Nexus joke is quoted from Blechman's post.
 - 3.32: the eight cruxes are the author's reading of the book.
