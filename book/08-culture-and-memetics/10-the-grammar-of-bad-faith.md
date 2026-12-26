@@ -64,9 +64,13 @@ Now the two case studies, at two scales. The first shows the grammar deployed ag
 
 ## Case One: The Rowling Treatment
 
-No recent episode illustrates motivated misinterpretation at the personal scale better than the sustained campaign against J.K. Rowling.
+No recent episode illustrates motivated misinterpretation at the personal scale better than the sustained campaign against the novelist J.K. Rowling.
 
-Start with what she has actually said, because the distortion only becomes visible against the original. Rowling explicitly affirms the rights and dignity of trans people, supports their freedom from discrimination, and advocates for their well-being. Her central arguments concern safeguarding sex-based rights for women, protecting single-sex spaces, and urging caution about medical transition for minors. One can dispute any of these positions — they involve genuine trade-offs among biological realities, safety considerations, and competing claims — and serious people do dispute them. That is what the positions are: disputable, nuanced, and grounded in stated concerns.
+Start with what she has actually said, because the distortion only becomes visible against the original. Rowling says she respects “every trans person's right to live any way that feels authentic and comfortable to them” and would march with them if they “were discriminated against on the basis of being trans.”[^rowling-post] She has also written that “trans people need and deserve protection.”[^rowling-essay] Her central arguments concern safeguarding sex-based rights for women, protecting single-sex spaces, and urging caution about medical transition for minors. One can dispute any of these positions — they involve genuine trade-offs among biological realities, safety considerations, and competing claims — and serious people do dispute them. That is what the positions are: disputable, nuanced, and grounded in stated concerns.
+
+[^rowling-post]: J.K. Rowling (@jk_rowling), post on X, June 6, 2020, https://x.com/jk_rowling/status/1269407862234775552.
+
+[^rowling-essay]: J.K. Rowling, “J.K. Rowling Writes about Her Reasons for Speaking out on Sex and Gender Issues,” June 10, 2020, https://www.jkrowling.com/opinions/j-k-rowling-writes-about-her-reasons-for-speaking-out-on-sex-and-gender-issues/.
 
 What her most vocal critics dispute is none of it. Instead the positions are routinely compressed into a caricature — *hateful, bigoted, anti-trans* — by the simple device of conflating disagreement over policy and biology with prejudice against persons. The tactic is textbook motivated misinterpretation: ignore the explicit affirmations, strip the qualifications, and read the residue as animus. It is executed through the moral binary — "ally" or "bigot," with no admissible position between — a pair of [weaponized labels](11-weaponized-labels.md) doing the compression work that argument would otherwise have to do.
 
@@ -95,11 +99,15 @@ An NPR/PBS News/Marist poll asks Americans whether they agree that "Americans ma
 | Republicans | 28% | 31% |
 | Independents | 18% | 25% |
 
-*(Source: NPR/PBS News/Marist national polls, March 2024 and September 2025.)*
+*(Source: NPR/PBS News/Marist national polls of 1,305 adults, March 25–28, 2024, and 1,477 adults, September 22–26, 2025.)*[^marist]
+
+[^marist]: Marist Poll, [March 2024 tables](https://maristpoll.marist.edu/wp-content/uploads/2024/04/NPR_PBS-NewsHour_Marist-Poll_USA-NOS-and-Tables_202403291554.pdf) and [September 2025 results](https://maristpoll.marist.edu/polls/the-1st-amendment-in-the-u-s-october-2025/). The share for all adults combines “strongly agree” and “agree.”
 
 The coverage wrote itself: nearly a third of Americans open to political violence, a surging radicalization, one party slightly worse than the other. But look at the question before you look at the answers. There is almost never a good reason to phrase a question this way. It is not a probe of moral conviction; it is a psychological Rorschach — an engineered ambiguity that measures framing effects, not beliefs. Three linguistic tricks do the inflating, each preserving deniability for the instrument's designers.
 
-**Diffused agency.** The subject is "Americans" — not *you*. The word is an absolution: someone else, like you, a member of the moral collective, might have to act. It converts personal responsibility into abstract observation, granting the respondent moral distance while still activating group identification. It is permissioned empathy for hypothetical violence.
+**Diffused agency.** The subject is "Americans" — not *you*. The word is an absolution: someone else, like you, a member of the moral collective, might have to act. The writer Richard Hanania made the same point about this poll: “the word ‘Americans’ makes a difference.”[^hanania-poll] It converts personal responsibility into abstract observation, granting the respondent moral distance while still activating group identification. It is permissioned empathy for hypothetical violence.
+
+[^hanania-poll]: Richard Hanania (@RichardHanania), post on X, October 7, 2025, https://x.com/RichardHanania/status/1975527013109932254.
 
 **Implied necessity.** "May have to" presupposes legitimacy before the respondent weighs in. It encodes inevitability — violence as reluctant duty forced upon good citizens rather than a choice anyone makes. The respondent who agrees is not endorsing anything; he is merely acknowledging a tragic possibility. This is assent laundering.
 

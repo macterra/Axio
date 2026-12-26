@@ -18,7 +18,7 @@ This is one mechanism through which developed agency acquires competence: intern
 
 Open-ended environments demand judgment under variation. No rulebook anticipates every situation; the situations that matter most are precisely the ones the rulebook missed. What stabilizes action under novelty is not a longer rulebook but a reference pattern — a worked example of how someone handles the class of problem well.
 
-An exemplar is an agent whose behavior functions as an attractor in behavioral space. Where [Patterns as Players](03-patterns-as-players.md) distinguished the three scales of attraction this volume tracks, this is the smallest and most intimate: not a Schelling point that coordinates strangers, not a black hole that captures a worldview, but a lived pattern that orients individual action. Exemplars shape what an agent notices, what she expects, what possibilities appear open to her. Around a genuine exemplar, the space of things one might do acquires a gradient.
+An exemplar is an agent whose behavior functions as an attractor in behavioral space. Where [Patterns as Players](03-patterns-as-players.md) distinguished the three scales of attraction this volume tracks, this is the smallest and most intimate: not a [Schelling point](26-the-oldest-attractor.md), the obvious choice on which strangers converge without communicating, not a black hole that captures a worldview, but a lived pattern that orients individual action. Exemplars shape what an agent notices, what she expects, what possibilities appear open to her. Around a genuine exemplar, the space of things one might do acquires a gradient.
 
 An apprentice watches a master carpenter cut a joint. The lesson does not arrive as a proposition. It arrives as posture, timing, pressure, restraint. The pattern embeds itself and later re-emerges through the apprentice's hands — not as a memory of the master, but as a way of being a carpenter. This is the ordinary miracle on which every craft, every profession, and every moral tradition depends.
 
@@ -38,7 +38,9 @@ A pattern that survives centuries does so the way a river survives: by flowing, 
 
 ## Reading "Lord" as Pattern Centrality
 
-Within a lineage, compressed phrases do diagnostic work. When a believer says "Jesus is Lord," a metaphysical reading takes this as a claim about the governance of the cosmos, and the argument immediately becomes one about evidence for supernatural facts — an argument that has been stuck for centuries because the two sides are not discussing the same kind of proposition.
+Within a lineage, compressed phrases do diagnostic work. When a believer says "Jesus is Lord,"[^breedlove] a metaphysical reading takes this as a claim about the governance of the cosmos, and the argument immediately becomes one about evidence for supernatural facts — an argument that has been stuck for centuries because the two sides are not discussing the same kind of proposition.
+
+[^breedlove]: For an example, see Robert ₿reedlove (@Breedlove22), post on X, December 25, 2025, https://x.com/Breedlove22/status/2004286886265888774.
 
 Read functionally, the phrase is a diagnostic of pattern centrality. "Lord" designates salience and gravitational pull within a shared pattern space. The phrase marks a convergence point: it announces that this behavioral pattern serves as the common reference against which action gets evaluated within this lineage — the exemplar of exemplars, the pattern to consult when patterns conflict. That centrality arose through adoption, repetition, reinterpretation, institutions, and inheritance across two thousand years of agents. Its continuation demonstrates durable transmission, not that every carrier found the pattern agency-supporting or freely chose it. Whether it now supports agency is a separate question for the Criterion this chapter is about.
 

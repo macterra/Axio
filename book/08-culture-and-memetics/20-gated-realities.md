@@ -9,9 +9,9 @@ sources:
   - 169479666.the-progressive-exodus
 ---
 
-The evolutionary biologist Colin Wright reported something striking about his BlueSky timeline:[^wright-bluesky] when Israeli hostages walked free — an event some would celebrate, some mourn, most argue about — his feed showed no condemnation, no celebration, no argument, no acknowledgment it had happened at all. A whole category of the world seemed curated out of view. One timeline is not a platform, though, and the claim requires a test: choose news likely to divide a genuinely mixed audience, define a time window and comparison feed, and measure whether the space argues, acknowledges, or goes quiet. If repeated samples show systematic absence after exposure and ranking are considered, self-selection and curation become mechanisms to investigate.
+The evolutionary biologist Colin Wright reported something striking about his BlueSky timeline:[^wright-bluesky] when Israeli hostages walked free — an event some would celebrate, some mourn, most argue about — his feed showed no condemnation, no celebration, no argument, no acknowledgment it had happened at all. Wright found no mention of it among the trending topics, on the Explore tab, or in hundreds of posts. A whole category of the world seemed curated out of view. One user's search is not a measurement, though, and the claim requires a test: choose news likely to divide a genuinely mixed audience, define a time window and comparison feed, and measure whether the space argues, acknowledges, or goes quiet. If repeated samples show systematic absence after exposure and ranking are considered, self-selection and curation become mechanisms to investigate.
 
-[^wright-bluesky]: Colin Wright (@SwipeWright), post on X, October 2025, https://x.com/SwipeWright/status/1977888782897512843.
+[^wright-bluesky]: Colin Wright (@SwipeWright), post on X, October 14, 2025, https://x.com/SwipeWright/status/1977888782897512843.
 
 Every mechanism this volume has described so far runs on someone acting on someone else — the label deployed, the category corrupted, the dissenter erased. Gated reality is a possible inward version: people can select an information environment that reduces unwanted contact and experience the reduction as relief. One sharp comparison is white flight, but the analogy must be earned at the level of mechanism rather than declared identical.
 
@@ -25,7 +25,9 @@ Exit can be redescribed as liberation, and migration across informational space 
 
 ## The Mind That Flees
 
-Why can exposure to disagreement feel like something a person needs protection from? One interpretive model is developmental. Robert Kegan's Socialized Mind describes identity and self-worth as strongly constituted by relationships and group membership, so disagreement can be experienced as a threat to belonging rather than only an intellectual event. The model offers a candidate mechanism, not a diagnosis licensed by platform choice.
+Why can exposure to disagreement feel like something a person needs protection from? One interpretive model is developmental. The Socialized Mind is Stage 3 in the developmental psychologist Robert Kegan's account of [how adults grow up](../09-meaning/13-growing-up.md).[^kegan] It describes identity and self-worth as strongly constituted by relationships and group membership, so disagreement can be experienced as a threat to belonging rather than only an intellectual event. The model offers a candidate mechanism, not a diagnosis licensed by platform choice.
+
+[^kegan]: Robert Kegan, *The Evolving Self*, Harvard University Press, 1982. I summarize the stages in [The Evolution of Adult Minds](/posts/169459023.the-evolution-of-adult-minds.html).
 
 Sanctuary platforms can supply relational reassurance and lower exposure to contradiction. That affordance does not establish what every platform is for, what every user seeks, or whether reported harassment was merely disagreement. Testing the developmental hypothesis would require evidence about users' experiences, exposure, motives, and behavior rather than an inference from migration alone.
 

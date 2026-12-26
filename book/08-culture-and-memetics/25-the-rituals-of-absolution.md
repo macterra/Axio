@@ -41,13 +41,13 @@ That sentence at least strips the perfume. It exposes the real institutional pos
 
 The second ritual keeps race at the center of institutional decision-making and calls that anti-racism.
 
-A Canadian federal career award illustrates the issue without relying on a second-hand job posting. The CIHR Research Excellence, Diversity, and Independence Early Career Transition Award limits eligibility to researchers who self-identify as Black, regardless of gender, or as racialized women.[^redi]
+A Canadian federal career award illustrates the issue without relying on a second-hand job posting. In its 2022 competition, the Research Excellence, Diversity, and Independence Early Career Transition Award of the Canadian Institutes of Health Research (CIHR) limited eligibility to researchers who self-identify as Black, regardless of gender, or as racialized women.[^redi]
 
 [^redi]: University of Lethbridge, “CIHR Research Excellence, Diversity, and Independence (REDI) Early Career Transition Award,” https://www.ulethbridge.ca/research/grants/cihr-research-excellence-diversity-and-independence-redi-early-career-transition. The official page states both the eligibility rule and the program's remedial rationale.
 
-The program states a remedial rationale: addressing systemic racism and sexism, improving participation, and supporting transitions into independent research positions. The operative rule is nevertheless categorical. Some combinations of racial identity and sex are eligible; others are excluded before their research can be assessed.
+The program stated a remedial rationale: addressing systemic racism and sexism, improving participation, and supporting transitions into independent research positions. The operative rule was nevertheless categorical. Some combinations of racial identity and sex were eligible; others were excluded before their research could be assessed.
 
-That is an explicit race- and sex-conscious allocation rule for a public benefit. Calling it *racism* at the outset would bundle description and moral verdict into one contested word. The motive is remedial, and Canadian law may authorize such programs; those facts belong in the analysis. Legal authorization settles what a body *may* do, not whether this classification is the best or most proportionate remedy.
+That was an explicit race- and sex-conscious allocation rule for a public benefit. Calling it *racism* at the outset would bundle description and moral verdict into one contested word. The motive is remedial, and Canadian law may authorize such programs; those facts belong in the analysis. Legal authorization settles what a body *may* do, not whether this classification is the best or most proportionate remedy.
 
 “Racialized” signals that racial categories are socially imposed rather than biological essences. In this award it also functions as an administrative category with material consequences. That tension should be named plainly: a term developed to criticize social sorting can still be used to implement a sorting rule.
 
@@ -75,7 +75,9 @@ The adjudicative question is local: what happened here, which current institutio
 
 Symbolic reform is not always empty. There is a symbolic change I endorse, and setting it beside the others shows exactly where the line runs.
 
-"Middle East" is a term of transparently Eurocentric origin, tethered to the colonial maps and strategic calculations of the British Empire; geographically it makes sense only from a European vantage, naming a region that lies between Europe (the "West") and Asia (the "East"). "West Asia" is available, accurate, and neutral — it locates the region within the continent it occupies, intelligibly to anyone on Earth regardless of vantage. There is precedent: "Oriental," once entrenched, was largely replaced by "Asian," a term more accurate and more neutral, which shows that embedded labels can evolve when better alternatives win acceptance. I think the change is worth making.
+"Middle East" is a term of transparently Eurocentric origin,[^middle-east] tethered to the colonial maps and strategic calculations of the British Empire; geographically it makes sense only from a European vantage, naming a region that lies between Europe (the "West") and Asia (the "East"). "West Asia" is available, accurate, and neutral — it locates the region within the continent it occupies, intelligibly to anyone on Earth regardless of vantage. There is precedent: "Oriental," once entrenched, was largely replaced by "Asian," a term more accurate and more neutral, which shows that embedded labels can evolve when better alternatives win acceptance. I think the change is worth making.
+
+[^middle-east]: “Middle East,” *Wikipedia*, https://en.wikipedia.org/wiki/Middle_East. The term may have originated in the British India Office in the 1850s, and the American naval strategist Alfred Thayer Mahan made it widely known in 1902.
 
 Why does this pass when an empty acknowledgment fails? Because the test was never “symbolic versus material.” It is whether the symbolic act *makes a claim it can keep* or *substitutes for a claim it refuses to keep*. Renaming “Middle East” to “West Asia” is justified by accuracy, and it delivers exactly what it promises: a different geographic label, at the cost of a word. It does not invoke a debt it declines to pay. The targeted award is a different kind of case: it is material rather than symbolic, and must be judged by evidence, proportionality, individual burden, alternatives, and review rather than by the ritual test.
 

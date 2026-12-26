@@ -9,7 +9,9 @@ sources:
   - 167614945.beyond-gender-balance
 ---
 
-Some cross-national studies report that countries scoring higher on gender equality have lower female representation in parts of STEM. The result is commonly called the *gender-equality paradox*. It is an association, not a natural experiment. National wealth, educational systems, occupational payoffs, migration, field definitions, cultural expectations, and measurement choices move together, so the correlation cannot tell us that liberty simply reveals an intrinsic preference. It does tell us something narrower and important: formal equality does not mechanically produce occupational parity.
+Some cross-national studies report that countries scoring higher on gender equality have lower female representation in parts of STEM.[^stoet-geary] The result is commonly called the *gender-equality paradox*. It is an association, not a natural experiment. National wealth, educational systems, occupational payoffs, migration, field definitions, cultural expectations, and measurement choices move together, so the correlation cannot tell us that liberty simply reveals an intrinsic preference. It does tell us something narrower and important: formal equality does not mechanically produce occupational parity.
+
+[^stoet-geary]: Gijsbert Stoet and David C. Geary, “The Gender-Equality Paradox in Science, Technology, Engineering, and Mathematics Education,” *Psychological Science* 29(4), 581–593, 2018, https://doi.org/10.1177/0956797617741719, corrected in December 2019. For a challenge to the finding, see Sarah S. Richardson et al., “Is There a Gender-Equality Paradox in Science, Technology, Engineering, and Math (STEM)?,” *Psychological Science* 31(3), 338–341, 2020, https://doi.org/10.1177/0956797619872762, and the authors' reply, https://doi.org/10.1177/0956797620904134.
 
 That much is now familiar, at least among people willing to look at it. What is almost never said aloud is that the paradox has a mirror image, and the mirror is where the argument lives.
 

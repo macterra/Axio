@@ -28,7 +28,9 @@ This posture is now so natural that it rarely announces itself. Modern discourse
 
 These moves feel sophisticated because Freud trained the culture to equate depth with truth. Surface explanations register as crude; hidden explanations register as serious. The preference is aesthetic before it is evidential, and it survives regardless of whether any particular hidden mechanism is accepted. The form of explanation remains Freudian even when its contents are replaced.
 
-Freud belongs here alongside Marx and Nietzsche, grouped by Paul Ricoeur as the *school of suspicion*. Marx taught us to distrust institutions; Nietzsche taught us to distrust values; Freud taught us to distrust our own explanations. His is the most intimate branch of the school, and that intimacy explains its reach: Marx's suspicion required a theory of history, Nietzsche's a revaluation of morals, but Freud's could be practiced on your own family at dinner. The externally directed branch — suspicion of institutions and motives as an all-purpose epistemology of power — has its own career in this volume, anatomized in [Anatomy of Capture](17-anatomy-of-capture.md). This chapter follows the branch that turned inward.
+Freud belongs here alongside Marx and Nietzsche, grouped by the French philosopher Paul Ricoeur as the *school of suspicion*.[^ricoeur] Marx taught us to distrust institutions; Nietzsche taught us to distrust values; Freud taught us to distrust our own explanations. His is the most intimate branch of the school, and that intimacy explains its reach: Marx's suspicion required a theory of history, Nietzsche's a revaluation of morals, but Freud's could be practiced on your own family at dinner. The externally directed branch — suspicion of institutions and motives as an all-purpose epistemology of power — has its own career in this volume, anatomized in [Anatomy of Capture](17-anatomy-of-capture.md). This chapter follows the branch that turned inward.
+
+[^ricoeur]: Paul Ricoeur, *Freud and Philosophy: An Essay on Interpretation*. Summary: “Hermeneutics of suspicion,” *Wikipedia*, https://en.wikipedia.org/wiki/Hermeneutics_of_suspicion.
 
 ## Freud as Meme Engineer
 
@@ -41,7 +43,6 @@ What follows is not a taxonomy of psychoanalysis but an inventory of replicators
 - **The unconscious** — hidden mental causation beneath awareness
 - **Repression** — motivated forgetting rather than accident
 - **Projection** — attributing one's own motives or traits to others
-- **Rationalization** — post-hoc justification presented as reason
 - **Freudian slip** — error treated as revelation
 - **Narcissism / narcissist** — self-directed psychic investment
 - **Ego** — the mediating self-structure
@@ -51,20 +52,23 @@ What follows is not a taxonomy of psychoanalysis but an inventory of replicators
 - **Oral fixation** — dependency translated into habit
 - **Acting out** — behavior as discharge rather than deliberation
 - **Denial** — refusal of acknowledgment
-- **Talk therapy** — speech as a privileged causal surface
-- **Depth psychology** — truth located beneath articulation
 
 Each compresses a causal story into a single word. To invoke one is to assert depth without having to narrate a theory.
 
 **Freudian-ecosystem memes.** Not Freud's personally, but intelligible only inside the conceptual environment he built.
 
-- **Inferiority complex** — Alfred Adler
+- **Rationalization** — post-hoc justification presented as reason; brought into psychoanalysis by Freud's colleague Ernest Jones
+- **Talk therapy** — speech as a privileged causal surface; “talking cure” was the phrase of Bertha Pappenheim, a patient of Josef Breuer
+- **Depth psychology** — truth located beneath articulation; named by the psychiatrist Eugen Bleuler[^freud-origins]
+- **Inferiority complex** — the psychiatrist Alfred Adler, once Freud's colleague
 - **Compensation** — Adlerian in origin, culturally merged with Freud
-- **Defense mechanisms** — systematized by Anna Freud
+- **Defense mechanisms** — systematized by Freud's daughter, the psychoanalyst Anna Freud
 - **Subconscious** — popularized despite Freud's own later rejection of the term
 - **Mommy issues / daddy issues** — vulgarized family-dynamic shorthand
 - **Attention-seeking** — motivational suspicion as a framing
 - **Ego maniac** — journalistic hybrid of ego theory and pathology
+
+[^freud-origins]: *Wikipedia* on [rationalization](https://en.wikipedia.org/wiki/Rationalization_(psychology)), which Jones introduced in 1908, the [talking cure](https://en.wikipedia.org/wiki/Talking_cure), and [depth psychology](https://en.wikipedia.org/wiki/Depth_psychology).
 
 Attribution in this tier is routinely wrong, in textbooks and conversation alike, and the errors all run one direction: toward Freud. That is itself evidence of gravitational pull. He built the stage on which other people's ideas became legible, and the culture credits the stage.
 
@@ -94,7 +98,7 @@ Look at what any one of these memes does in use, and the fitness advantage becom
 
 This is compression of a kind selection loves. The meme is cheap to transmit (one word), cheap to deploy (no argument required), and pays its user immediately (status as the deeper observer, victory in the exchange). Whether it is *true* in any given case never enters the reproductive arithmetic. The incentive environment of ordinary conversation rewards exactly this bundle, and so the bundle spread — through people who believed the theory, then through people who doubted it, then through people who had never heard of it.
 
-Taken together, the four tiers show why Freud's influence outlived his theories by a century and counting. He did not merely propose explanations; he seeded language with replicators. Once embedded, they no longer required psychoanalysis to survive.
+Taken together, the four tiers show why Freud's influence has long outlived his theories. He did not merely propose explanations; he seeded language with replicators. Once embedded, they no longer required psychoanalysis to survive.
 
 ## The Moral Reorientation
 
