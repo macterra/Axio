@@ -35,7 +35,7 @@ This makes your archive completely self-contained and independent of Substack's 
 ## Directory Structure
 
 - `posts/` - Original HTML files from Substack export (not published to site)
-- `memeplex/` - DIDs of Memeplex imports from outside the blog; `artx_machina-dids.json` maps @artx_machina tweet IDs to their posts, and the first tweet of each thread to its collection
+- `memeplex/` - Topic tags for the Memeplex posts and papers (`tags.csv`, using the tags in `tag-vocabulary.csv`), and DIDs of Memeplex imports from outside the blog; `artx_machina-dids.json` maps @artx_machina tweet IDs to their posts, and the first tweet of each thread to its collection
 - `book/` - Markdown source for *The Architecture of Agency* (manifest, catalog, volume/chapter files) — built into `docs/book/`; see `plans/book-roadmap.md`
 - `docs/` - Built site for GitHub Pages (auto-generated)
   - `docs/index.html` - Main landing page with search functionality
@@ -60,6 +60,7 @@ This makes your archive completely self-contained and independent of Substack's 
 - `generate-index.py` - Generates index.html from posts.csv (called by build-site.py)
 - `build-book.py` - Builds *The Architecture of Agency* from `book/` into `docs/book/` (navigation, status badges, cross-link validation; requires pandoc)
 - `memeplex-sequences.py` - Builds and publishes the Memeplex collections for the blog sequences (run `build` after editing a sequence index post or `posts/sequence-additions.json`)
+- `memeplex-tags.py` - Checks the topic tags in `memeplex/` (run `check` after editing them or adding a post or paper)
 - `verify-book.py` - Verifies book metadata, archived sources, internal authority routes, glossary/navigation integrity, and byte-for-byte reproducibility
 - `verify-external-links.py` - Runs the opt-in, network-dependent external URL health audit
 - `update-site.sh` - Convenience wrapper that cleans up and runs the build (site, then book)
