@@ -60,7 +60,7 @@ This makes your archive completely self-contained and independent of Substack's 
 - `generate-index.py` - Generates index.html from posts.csv (called by build-site.py)
 - `build-book.py` - Builds *The Architecture of Agency* from `book/` into `docs/book/` (navigation, status badges, cross-link validation; requires pandoc)
 - `memeplex-sequences.py` - Builds and publishes the Memeplex collections for the blog sequences (run `build` after editing a sequence index post or `posts/sequence-additions.json`)
-- `memeplex-tags.py` - Checks the topic tags in `memeplex/` (run `check` after editing them or adding a post or paper)
+- `memeplex-tags.py` - Checks the topic tags in `memeplex/` and publishes them to Memeplex (run `check` after editing them or adding a post or paper)
 - `verify-book.py` - Verifies book metadata, archived sources, internal authority routes, glossary/navigation integrity, and byte-for-byte reproducibility
 - `verify-external-links.py` - Runs the opt-in, network-dependent external URL health audit
 - `update-site.sh` - Convenience wrapper that cleans up and runs the build (site, then book)

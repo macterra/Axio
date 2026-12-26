@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
 """
-Check the topic tags for the Memeplex editions of the posts and papers
+Check and publish the topic tags for the Memeplex editions of the posts and papers
 
 Files:
     memeplex/tag-vocabulary.csv     the tags in use, with what each one covers
     memeplex/tags.csv               the tags of each post and paper, separated
                                     by spaces
-    posts/memeplex-dids.json        the posts that need tags
-    papers/memeplex-dids.json       the papers that need tags
+    posts/memeplex-dids.json        the posts that need tags, with their DIDs
+    papers/memeplex-dids.json       the papers that need tags, with their DIDs
 
 Usage:
     python3 memeplex-tags.py check  # fail if the tags break a rule
     python3 memeplex-tags.py count  # list how often each tag is used
+    python3 memeplex-tags.py publish [--live] [--limit N]
+                                    # set the tags on Memeplex
 
 Every post and paper needs 1 to 5 different tags, all from the vocabulary. A tag
 used on fewer than 3 publications is too narrow to keep.
+
+publish only prints what it would do unless --live is given. It skips what is
+already done, so it can be rerun. It needs a local Archon node, and --live needs
+ARCHON_ADMIN_API_KEY in the environment. Each edit makes a new version of the post
+or paper, anchored on BTC:mainnet.
 """
 
 import argparse
@@ -23,7 +30,11 @@ import json
 import re
 import sys
 from collections import Counter
+from importlib import import_module
 from pathlib import Path
+
+# The file name has a hyphen, so it can't be imported by statement.
+node = import_module('memeplex-sequences')
 
 VOCABULARY_PATH = Path('memeplex/tag-vocabulary.csv')
 TAGS_PATH = Path('memeplex/tags.csv')
@@ -79,7 +90,7 @@ def find_problems(vocabulary, rows):
     return problems
 
 
-def check(vocabulary, rows):
+def check(vocabulary, rows, args):
     problems = find_problems(vocabulary, rows)
     for problem in problems:
         print(problem, file=sys.stderr)
@@ -89,7 +100,7 @@ def check(vocabulary, rows):
     return 0
 
 
-def count(vocabulary, rows):
+def count(vocabulary, rows, args):
     uses = {kind: Counter(tag for row in rows if row['kind'] == kind
                           for tag in row['tags'].split())
             for kind in DIDS_PATHS}
@@ -99,13 +110,57 @@ def count(vocabulary, rows):
     return 0
 
 
+def set_tags(did, memeplex, tags):
+    """Publish a version of the post or paper that differs only in its tags."""
+    wanted = {**memeplex, 'tags': tags}
+    body = node.request('GET', f"{node.GATEKEEPER}/ipfs/text/{memeplex['content']['cid']}")
+    obj = {k: v for k, v in wanted.items() if k not in ('v', 'author', 'content', 'grant')}
+    result = json.loads(node.request('PUT', f'{node.KEYMASTER}/memeplex/objects/{did}',
+                                     {'object': obj, 'options': {'body': body}}))
+    if not result.get('ok'):
+        sys.exit(f'{did}: edit was not accepted: {result}')
+    if node.resolve_did(did)['didDocumentData']['memeplex'] != wanted:
+        sys.exit(f'{did}: the edit changed more than the tags')
+
+
+def publish(vocabulary, rows, args):
+    if check(vocabulary, rows, args):
+        return 1
+    if args.live:
+        node.require_lab_identity()
+
+    dids = {kind: json.loads(path.read_text(encoding='utf-8'))
+            for kind, path in DIDS_PATHS.items()}
+    done = 'tagged' if args.live else 'to tag'
+    pending = 0
+    for row in rows:
+        did = dids[row['kind']][row['identifier']]
+        tags = row['tags'].split()
+        memeplex = node.resolve_did(did)['didDocumentData']['memeplex']
+        if set(memeplex.get('tags', [])) == set(tags):
+            continue
+        if args.limit is not None and pending >= args.limit:
+            print(f'stopped at the limit of {args.limit}')
+            return 0
+        pending += 1
+        if args.live:
+            set_tags(did, memeplex, tags)
+        print(f"{done}  {memeplex['title']}: {' '.join(tags)}", flush=True)
+    print(f'{pending} publication(s) {done}')
+    return 0
+
+
 def main():
-    parser = argparse.ArgumentParser(
-        description='Check the topic tags for the Memeplex posts and papers')
-    parser.add_argument('command', choices=['check', 'count'])
+    parser = argparse.ArgumentParser(description='Topic tags for the Memeplex posts and papers')
+    commands = parser.add_subparsers(dest='command', required=True)
+    commands.add_parser('check').set_defaults(run=check)
+    commands.add_parser('count').set_defaults(run=count)
+    publishing = commands.add_parser('publish')
+    publishing.add_argument('--live', action='store_true')
+    publishing.add_argument('--limit', type=int)
+    publishing.set_defaults(run=publish)
     args = parser.parse_args()
-    command = {'check': check, 'count': count}[args.command]
-    return command(read_csv(VOCABULARY_PATH), read_csv(TAGS_PATH))
+    return args.run(read_csv(VOCABULARY_PATH), read_csv(TAGS_PATH), args)
 
 
 if __name__ == '__main__':
