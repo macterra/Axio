@@ -36,7 +36,7 @@ This is where the functional view becomes a design brief. Refuting a metaphysica
 
 ## The Church of Virus
 
-The Church of Virus[^church-virus] was not an atheist club and it was not a parody. Parody churches — the ones that worship flying monsters or kitchen implements — are arguments in costume; their point is to make theism look ridiculous by imitation, and once you get the joke there is nothing left to do. The Church of Virus was the opposite. It took religion seriously as engineering. The premise was a straight functional wager: *if religions succeed because they deliver meaning, then a rational, transparent, memetically literate religion should be able to deliver the same meaning — cleaner, and without the metaphysical debt.* The whole project was an attempt to collect on that wager.
+The Church of Virus[^church-virus] was not an atheist club and it was not a parody. Parody churches, such as the Church of the Flying Spaghetti Monster, with its colander headgear,[^fsm] are arguments in costume; their point is to make theism look ridiculous by imitation, and once you get the joke there is nothing left to do. The Church of Virus was the opposite. It took religion seriously as engineering. The premise was a straight functional wager: *if religions succeed because they deliver meaning, then a rational, transparent, memetically literate religion should be able to deliver the same meaning — cleaner, and without the metaphysical debt.* The whole project was an attempt to collect on that wager.
 
 So we engineered the memeplex deliberately, component by component, the way you would design any system whose job you understood. The core of it was a moral architecture built out of two lists.
 
@@ -44,7 +44,7 @@ The **virtues** were Reason, Empathy, and Vision.[^virus-virtues] These were the
 
 The **sins** were Faith, Apathy, and Hypocrisy.[^virus-sins] This is where the design shows its teeth. Some traditions and communities praise faith in senses ranging from trust and fidelity to conviction beyond evidence. The Church of Virus used the word in the narrower [epistemic sense](../02-conditionalism/10-against-faith.md) and named it a sin: not because belief is bad, but because *belief insulated from relevant correction* is the mechanism its design meant to resist. A system that claims to protect adherents' agency needs safeguards against its own capture. The sins served as proposed cognitive antibodies: Faith against surrendered judgment, Apathy against collapsed engagement, and Hypocrisy against a split between profession and practice. Where the virtues said *identify with this*, the sins named failure modes for recognition and resistance.
 
-Around that moral core the rest of the apparatus was rebuilt on the same principle: keep the function, change the mechanism. A tradition of exemplary figures — analogues to saints — gave the community models of the virtues without asking anyone to believe those figures were more than human. Community tools were structured to avoid priestly capture, so that no one accrued the standing to declare doctrine settled and dissent heretical. Where a traditional religion offers eschatology — a cosmic ending that gives the present its weight — the Church substituted long-term human and posthuman flourishing, a future that could be worked toward. Ritual, which does the real labor of binding a group, was not abolished but recast as structured discourse: sustained shared inquiry in place of synchronized obedience. Community formed the way it always forms, around a common practice — but the practice was thinking together rather than kneeling together.
+Around that moral core the rest of the apparatus was rebuilt on the same principle: keep the function, change the mechanism. A list of saints, among them Hypatia, Charles Darwin, and Alan Turing,[^virus-saints] gave the community models of the virtues without asking anyone to believe those figures were more than human. Community tools were structured to avoid priestly capture, so that no one accrued the standing to declare doctrine settled and dissent heretical. Where a traditional religion offers eschatology — a cosmic ending that gives the present its weight — the Church substituted long-term human and posthuman flourishing, a future that could be worked toward. Ritual, which does the real labor of binding a group, was not abolished but recast as structured discourse: sustained shared inquiry in place of synchronized obedience. Community formed the way it always forms, around a common practice — but the practice was thinking together rather than kneeling together.
 
 ## The Immune System That Shows Its Own Blueprint
 
@@ -67,3 +67,7 @@ Which leaves the single sentence the whole functional turn hangs on, the one I w
 [^virus-virtues]: Church of Virus, “Virtues,” http://www.churchofvirus.org/virtues.html.
 
 [^virus-sins]: Church of Virus, “Sins,” http://www.churchofvirus.org/sins.html.
+
+[^fsm]: “Flying Spaghetti Monster,” *Wikipedia*, https://en.wikipedia.org/wiki/Flying_Spaghetti_Monster.
+
+[^virus-saints]: Church of Virus, “Virian Saints,” http://www.churchofvirus.org/saints.html.

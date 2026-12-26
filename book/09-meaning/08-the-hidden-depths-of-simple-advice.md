@@ -53,7 +53,7 @@ And at the bottom, the same structural fact surfaces from the other side. If eac
 
 ## Apollo's Inscriptions
 
-The folk maxims descend from the everyday into the philosophical. The Greeks worked in the other direction: they took the philosophical and compressed it until it would fit on a temple wall. Three maxims were inscribed in the forecourt of the Temple of Apollo at Delphi, and between them they form a triad of restraint — each one a guardrail against a distinct human folly.
+The folk maxims descend from the everyday into the philosophical. The Greeks worked in the other direction: they took the philosophical and compressed it until it would fit on a temple wall. Three maxims were inscribed at the entrance to the Temple of Apollo at Delphi,[^delphic-maxims] and between them they form a triad of restraint — each one a guardrail against a distinct human folly.
 
 **Γνῶθι σεαυτόν — *know thyself.*** This is the demand for self-examination: honest recognition of your own nature, capacities, and limits. It comes first because it is the precondition for everything else. An agent ignorant of his own capabilities and desires is not free; he is enslaved by delusion, moved by forces he has not troubled to name. Socrates' famous line — that the unexamined life is not worth living — is a later echo of this older, terser call to clarity. You cannot govern what you have not looked at, and the first thing to look at is yourself.
 
@@ -87,3 +87,5 @@ And in the last stage it turns toward completion. *Wake up* is the honest apprai
 The same four words, revisited across a life, describe [the work of continually re-authoring the self](13-growing-up.md) that the rest of this volume calls growing up in earnest. This is why the mantra is cyclical rather than linear: you never finish waking up, and the version of showing up that a child can manage is not the version a dying person is asked for. It is a structured framework that stays flexible precisely because its terms refill with new content each time you return to them.
 
 Which returns us to where a mother started us, chasing a toddler down a sidewalk. The wisdom a culture compresses into its shortest sayings is not simple; it is *compressed*, which is the opposite. Look where you are going, and mind your own business, and know yourself, and want nothing to excess, and do not pledge past your strength — and wake, show, level, and grow, again and again, for as long as you last. None of it is metaphysics. All of it is the discipline of a finite agent learning to point his one available instrument, attention, at the things that are actually his to move. That the instructions fit on a temple wall, or into the mouth of a tired parent, is not a sign that they are shallow. It is a sign that they are true enough to have survived.
+
+[^delphic-maxims]: “Delphic maxims,” *Wikipedia*, https://en.wikipedia.org/wiki/Delphic_maxims. Ancient sources disagree about exactly where at the temple they stood.
