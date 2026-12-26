@@ -10,7 +10,9 @@ sources:
   - 163285659.how-quantum-measurement-shapes-cosmic
 ---
 
-Half a second before a coin flip, the flipper sets the coin heads-up on her thumb. Nobody's beliefs change — the spectators still call it fifty-fifty, and they are right to. But something about the world has already changed. Empirically, a flipped coin lands the same side up it started slightly more often than not — about 51% of the time — so the objective probability of heads just moved from 0.500 to roughly 0.51 while every rational observer's confidence stayed put at 0.5.
+Half a second before a coin flip, the flipper sets the coin heads-up on her thumb. Nobody's beliefs change — the spectators still call it fifty-fifty, and they are right to. But something about the world has already changed. Empirically, a flipped coin lands the same side up it started slightly more often than not — about 51% of the time[^coin] — so the objective probability of heads just moved from 0.500 to roughly 0.51 while every rational observer's confidence stayed put at 0.5.
+
+[^coin]: František Bartoš et al., “Fair coins tend to land on the same side they started: Evidence from 350,757 flips,” arXiv, 2023, https://arxiv.org/abs/2310.04153.
 
 Moved *relative to what?* That is the question this chapter answers. "The probability of heads" is not a free-floating number attached to the coin. It is a quantity anchored at a point — this coin, this thumb, this instant, these initial conditions — and computed over a definite set of futures flowing out of that point. Most confusion about probability, and nearly all confusion about counterfactuals, comes from leaving the anchor and the set implicit. The [Quantum Branching Universe (QBU)](08-the-quantum-branching-universe.md) lets us make both explicit. This chapter defines the three pieces of machinery — **Measure**, **Vantage**, **Branchcone** — and then puts them to work on counterfactuals, on the coin, and on a photon that has been in flight for billions of years.
 
@@ -50,7 +52,9 @@ This is the same conditional Measure with its horizon stated explicitly. The res
 
 ## Counterfactuals Without Ghosts
 
-The machinery pays for itself immediately on the most notoriously slippery constructions in language: counterfactuals. "If I had taken aspirin, my headache would be gone." What could make such a claim true? I didn't take the aspirin. The classical options are unattractive: treat the claim as meaningless, or follow David Lewis and evaluate it at the "nearest possible world" where I did — leaving *possible world* and *nearest* as primitives floating free of physics.
+The machinery pays for itself immediately on the most notoriously slippery constructions in language: counterfactuals. "If I had taken aspirin, my headache would be gone." What could make such a claim true? I didn't take the aspirin. The classical options are unattractive: treat the claim as meaningless, or follow the philosopher David Lewis[^lewis] and evaluate it at the "nearest possible world" where I did — leaving *possible world* and *nearest* as primitives floating free of physics.
+
+[^lewis]: “David Lewis,” *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/david-lewis/, on Lewis's *Counterfactuals* (1973).
 
 The QBU supplies physically represented alternatives, but it does not by itself choose a similarity metric or fix the contrast. Evaluating a counterfactual still requires a causal model:
 

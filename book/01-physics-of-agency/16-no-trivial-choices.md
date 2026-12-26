@@ -9,11 +9,13 @@ sources:
   - 178313983.the-illusion-of-the-trivial-choice
 ---
 
-In the summer of 1579, Francis Drake sailed the *Golden Hind* up the west coast of North America and passed, without ever seeing it, the mouth of one of the greatest natural harbors on Earth. Dense coastal fog hid the entrance to San Francisco Bay. Had the fog thinned for even an hour, Drake would have found the harbor, England might have planted its colonies on the Pacific centuries early, and the geopolitical history of the world would have run down a different channel. The hinge of continents was a patch of weather on a single day.
+In the summer of 1579, Francis Drake sailed the *Golden Hind* up the west coast of North America and passed, without ever seeing it, the mouth of one of the greatest natural harbors on Earth. Dense coastal fog probably hid the entrance to San Francisco Bay.[^drake-fog] Had it lifted at the right moment, Drake might have found the harbor, England might have planted its colonies on the Pacific centuries early, and the geopolitical history of the world would have run down a different channel. The hinge of continents may have been a patch of weather.
+
+[^drake-fog]: “The Discovery of San Francisco Bay (1542–1769),” *FoundSF*, https://foundsf.org/The_Discovery_of_San_Francisco_Bay_%281542-1769%29.
 
 Everyone accepts stories like this one. Everyone has a private version — the train missed by seconds that led to a meeting, a friendship, a career. And nearly everyone files these stories under *rare exception*: charming flukes at the margin of a history that mostly absorbs small differences and moves on. Big causes for big effects; the trivia washes out.
 
-This chapter argues for a narrower correction. Tiny differences can sometimes amplify into large consequences, and we often cannot know in advance which ones will. Brian Klaas makes the empirical case in *Fluke: Chance, Chaos, and Why Everything We Do Matters*.[^klaas] The physics supports sensitivity in particular regimes, not the universal claim that every small cause inevitably reshapes the world. The practical lesson is uncertainty about causal reach, not the impossibility of inconsequential acts.
+This chapter argues for a narrower correction. Tiny differences can sometimes amplify into large consequences, and we often cannot know in advance which ones will. The political scientist Brian Klaas makes a stronger case in *Fluke: Chance, Chaos, and Why Everything We Do Matters*:[^klaas] such divergences are inevitable. The physics supports sensitivity in particular regimes, not the universal claim that every small cause inevitably reshapes the world. The practical lesson is uncertainty about causal reach, not the impossibility of inconsequential acts.
 
 ## The Rubber-Band Model
 
@@ -29,7 +31,9 @@ But the rubber-band model becomes unreliable when it assumes that all relevant d
 
 Two facts of physics, taken together, make radical contingency compulsory rather than occasional.
 
-The first is classical chaos: sensitive dependence on initial conditions. In a chaotic system, a difference too small to measure grows exponentially until it dominates the trajectory. This is why weather forecasts die at two weeks — not for lack of data or computing power, but because the atmosphere manufactures macroscopic divergence out of microscopic difference as a matter of course.
+The first is classical chaos: sensitive dependence on initial conditions. In a chaotic system, a difference too small to measure grows exponentially until it dominates the trajectory. This is why detailed weather forecasts for the middle latitudes lose their skill after about ten days, and why far better measurements would add only about five more:[^forecast] the atmosphere manufactures macroscopic divergence out of microscopic difference as a matter of course.
+
+[^forecast]: Fuqing Zhang et al., “What Is the Predictability Limit of Midlatitude Weather?” *Journal of the Atmospheric Sciences* 76(4), 1077–1091, 2019, https://doi.org/10.1175/JAS-D-18-0269.1.
 
 The second is quantum branching. In the [Quantum Branching Universe (QBU)](08-the-quantum-branching-universe.md), unitary evolution and decoherence support emergent record histories at a declared grain; specified outcome sectors carry objective [Measure](09-measure-vantage-branchcone.md) without branches becoming countable worlds. And as [Everett's Demon](14-everetts-demon.md) showed, some microscopic differences do not stay microscopic: neural noise, molecular collisions, and thermal fluctuations can amplify quantum differences into divergent macroscopic outcomes — different chess moves, different sentences, different decisions — across ordinary life.
 

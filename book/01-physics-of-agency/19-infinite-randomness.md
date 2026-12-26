@@ -37,7 +37,9 @@ Start with the size of the thing to be contained. Take a complete digital record
 
 A real number is **normal** in a given base if every finite digit sequence appears with its expected limiting frequency. Normality is widely conjectured, though not proven, for π. If π is normal in base 2, then any specified finite digital record occurs in its binary expansion infinitely often. So do encodings of every book, genome, and finite dataset. This is syntactic containment only: digits that encode a video, connectome, or program do not thereby display, embody, or execute it.
 
-Two caveats keep this honest. First, the existence is implicit, not practical: *locating* your life's bitstring in π is computationally intractable in a way that shades into impossibility, so this is a fact about what π contains, not a retrieval scheme. Second, π's normality is a conjecture. Émile Borel proved in 1909 that almost all real numbers — in the precise measure-theoretic sense — are normal in every base; pick a real at random and it contains everything finite with probability one. Yet not a single familiar constant — π, $e$, $\sqrt{2}$ — has been proven normal in any base. Normality is simultaneously generic and unexhibited: nearly every number has the property, and we can barely point to one that provably does.
+Two caveats keep this honest. First, the existence is implicit, not practical: *locating* your life's bitstring in π is computationally intractable in a way that shades into impossibility, so this is a fact about what π contains, not a retrieval scheme. Second, π's normality is a conjecture. Émile Borel proved in 1909 that almost all real numbers — in the precise measure-theoretic sense — are normal in every base;[^normal] pick a real at random and it contains everything finite with probability one. Yet not a single familiar constant — π, $e$, $\sqrt{2}$ — has been proven normal in any base. Normality is simultaneously generic and unexhibited: nearly every number has the property, and we can barely point to one that provably does.
+
+[^normal]: “Normal number,” *Wikipedia*, https://en.wikipedia.org/wiki/Normal_number.
 
 ## The Vulcan Number
 
@@ -55,7 +57,7 @@ Prefix a binary point and you have an infinite binary constant:
 0.0100011011000001...
 ```
 
-Every finite bit pattern appears, exactly on schedule, because the construction walks through all of them by brute enumeration. No conjecture stands between the definition and the property. And unlike some celebrated constructions in this neighborhood (Chaitin's Ω is a normal number you provably cannot compute), the Vulcan Number is explicit, deterministic, and simple enough for an introductory programming course:
+Every finite bit pattern appears, exactly on schedule, because the construction walks through all of them by brute enumeration. No conjecture stands between the definition and the property. And unlike some celebrated constructions in this neighborhood (Chaitin's Ω, the probability that a randomly chosen program halts, is a normal number you provably cannot compute), the Vulcan Number is explicit, deterministic, and simple enough for an introductory programming course:
 
 ```python
 from decimal import Decimal, getcontext

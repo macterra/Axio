@@ -199,7 +199,7 @@ Phenomenal consciousness is the condition in which there is something it is like
 
 ### Constructor
 
-A system capable of repeatedly causing a class of transformations while retaining its capacity to do so. The book distinguishes constructor theory's technical term from its broader extensions into life, culture, and agency.
+A system capable of repeatedly causing a class of transformations while retaining its capacity to do so. The book distinguishes the technical term of constructor theory, due to the physicists David Deutsch and Chiara Marletto, from its broader extensions into life, culture, and agency.
 
 **Read:** [Constructors](../01-physics-of-agency/22-constructors.md).
 
@@ -397,7 +397,7 @@ The normalized Born weight of a specified event or record sector relative to a q
 
 ### Meme
 
-Optional shorthand for a culturally transmitted variant tracked in a particular selection analysis. The word does not prove that culture contains discrete gene-like replicators; the variant, carrier, transmission path, comparison, and outcome still need to be named.
+Optional shorthand for a culturally transmitted variant tracked in a particular selection analysis. The biologist Richard Dawkins coined the word in *The Selfish Gene* (1976). It does not prove that culture contains discrete gene-like replicators; the variant, carrier, transmission path, comparison, and outcome still need to be named.
 
 **Read:** [The Story-Telling Ape](../08-culture-and-memetics/01-the-story-telling-ape.md) and [Patterns as Players](../08-culture-and-memetics/03-patterns-as-players.md).
 

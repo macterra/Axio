@@ -41,7 +41,7 @@ Relational quantum mechanics deflates in a different direction — making realit
 
 The second engagement comes from the opposite flank. QBism attacks the realism of the branching picture; a longer tradition attacks its *locality*. Bell's theorem is routinely glossed as proving that no local-realistic account of quantum mechanics is possible — that entanglement forces a choice between locality and realism, and any interpretation claiming both is cheating somewhere.
 
-Paul Raymond-Robichaud's mathematical construction challenges a simple gloss on Bell by exhibiting a generalized local-realistic model under its own definitions. Bell's theorem still rules out broad classes of local hidden-variable models satisfying its assumptions; the construction does not by itself show which ontology nature has.
+In a 2021 paper, Paul Raymond-Robichaud, then at the ISI Foundation in Turin, challenges a simple gloss on Bell by exhibiting a generalized local-realistic model under its own definitions. Bell's theorem still rules out broad classes of local hidden-variable models satisfying its assumptions; the construction does not by itself show which ontology nature has.
 
 His construction distinguishes a complete **noumenal** state from an observable **phenomenal** state and links them by structure-preserving maps. This resembles the book's distinction between an ontic model and an agent's information, but it is not the Measure/Credence distinction itself: Measure and Credence are probability quantities, while noumenal and phenomenal states are levels in a particular formal construction.
 
@@ -69,4 +69,4 @@ The evidence reviewed here does not settle the interpretation wars. A branching 
 
 - Fuchs, C. A., Mermin, N. D., & Schack, R. (2014). An introduction to QBism with an application to the locality of quantum mechanics. *American Journal of Physics*, 82(8), 749–754.
 - Mermin, N. D. (2014). QBism puts the scientist back into science. *Nature*, 507(7493), 421–423.
-- Raymond-Robichaud, P. (2021). A local-realistic model for quantum theory. *Proceedings of the Royal Society A*, 477(2250), 20200897.
+- Raymond-Robichaud, P. (2021). A local-realistic model for quantum theory. *Proceedings of the Royal Society A*, 477(2250), 20200897. https://royalsocietypublishing.org/doi/10.1098/rspa.2020.0897

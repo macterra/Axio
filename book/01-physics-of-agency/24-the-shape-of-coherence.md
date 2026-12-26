@@ -9,7 +9,9 @@ sources:
   - 177311215.order-from-contrast
 ---
 
-Draw a distinction. That is the whole instruction with which Spencer-Brown opens *Laws of Form*, and it is the minimal act there is — the first cut that separates this from that. Before the distinction there is only continuity; after it there are edges, forms, opposites. A distinction establishes a boundary condition, formalizable as a binary partition — $A$ / not-$A$ — and it is the unit act of information creation, the origin of every bit. To draw a distinction, Spencer-Brown said, is to bring a world into being.
+“Draw a distinction” is the first command in *Laws of Form* (1969), by the English polymath George Spencer-Brown.[^laws-of-form] It is the minimal act there is — the first cut that separates this from that. Before the distinction there is only continuity; after it there are edges, forms, opposites. A distinction establishes a boundary condition, formalizable as a binary partition — $A$ / not-$A$ — and it is the unit act of information creation, the origin of every bit. To draw a distinction, on this view, is to bring a world into being.
+
+[^laws-of-form]: “Laws of Form,” *Wikipedia*, https://en.wikipedia.org/wiki/Laws_of_Form.
 
 But it isn't, quite. A single distinction is not yet a world. A lone cut, made once and never again, is indistinguishable from noise; it flickers and is gone. Something more must be added before there are forms rather than flashes — and the surprising thing is what that something is *not*. It is not truth: no one is around yet to be right. It is not logic: nothing is being inferred. It is not meaning: nothing is being interpreted. What must be added is recurrence — the same cut appearing again, surviving from one moment to the next, holding its shape under change. Something must *persist* before anything can be true, valid, or meaningful about it.
 

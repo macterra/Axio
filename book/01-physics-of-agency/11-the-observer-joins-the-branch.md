@@ -42,7 +42,9 @@ Which is why "the observer creates reality" is exactly the wrong lesson. The obs
 
 ## The Friend Inside the Lab
 
-Wigner's friend pushes on the same point until it cannot be ignored. Wigner waits outside a sealed laboratory. Inside, his friend measures a quantum system and gets a definite result — spin up, say. She sees it, writes it down, remembers it. For her, the event has happened, full stop.
+A thought experiment by the physicist Eugene Wigner, known as Wigner's friend,[^wigner] pushes on the same point until it cannot be ignored. Wigner waits outside a sealed laboratory. Inside, his friend measures a quantum system and gets a definite result — spin up, say. She sees it, writes it down, remembers it. For her, the event has happened, full stop.
+
+[^wigner]: “Wigner's friend,” *Wikipedia*, https://en.wikipedia.org/wiki/Wigner%27s_friend.
 
 For Wigner outside, treating the entire lab quantum-mechanically, the friend together with her apparatus and notebook may still be represented as a superposition of "friend saw up" and "friend saw down." That looks like a flat contradiction. She says there is already a definite result. He says the lab is still in superposition. Who is right?
 
@@ -66,7 +68,9 @@ The one-branch intuition comes from casting our observed branch as the target of
 
 ## Why Not Just Go Relational?
 
-A nearby interpretation draws a similar moral from Wigner's friend. Relational quantum mechanics makes states relative to physical systems: the friend has a definite result relative to herself while Wigner, outside, describes the lab differently. The resemblance to the language used here is real and worth admitting.
+A nearby interpretation draws a similar moral from Wigner's friend. Relational quantum mechanics, first set out by the physicist Carlo Rovelli,[^relational] makes states relative to physical systems: the friend has a definite result relative to herself while Wigner, outside, describes the lab differently. The resemblance to the language used here is real and worth admitting.
+
+[^relational]: “Relational quantum mechanics,” *Wikipedia*, https://en.wikipedia.org/wiki/Relational_quantum_mechanics.
 
 But the QBU commits to more. It treats the branching structure and the Born weights of specified record sectors as objective features of the state relative to a declared decomposition. Credence is relative to evidence; those physical weights are not. The friend and Wigner know different things because they are differently located inside one physical structure that is there for both of them. Relational quantum mechanics declines that global ontology, and the refusal is not free — it pays elsewhere, by giving up the observer-independent global state that the QBU takes seriously. Leaner-feeling is not the same as simpler. The starlight point lands here too: avoiding unseen branches is not automatically parsimony, and may be nothing more than discomfort with unseen consequences. If the global state evolves into separated macroscopic records, then calling those records real is not adding structure. It is declining to delete structure the theory already produced.
 
@@ -90,4 +94,4 @@ That single distinction blocks both errors. The mystical one: mind creates the o
 
 The cat was never half alive. The friend was never waiting on Wigner to make her measurement real. The seeming contradictions came entirely from demanding a single absolute fact of the form "the result has happened" without saying which physical observer-state has access to it. Strip that demand and the tension is gone, and the mystery stops pointing toward collapse, or consciousness, or a watcher at the top of the chain. It points where the equations had been pointing the whole time: observers are physical systems inside the wavefunction, not judges standing outside it — eyes catching a little of the light, not the reason the star shines.
 
-[^davies]: Paul Davies, “Quantum realism is impossible,” IAI TV, https://iai.tv/articles/quantum-realism-is-impossible-auid-3432.
+[^davies]: Paul Davies, interviewed by Omari Edwards, “Quantum realism is impossible,” *IAI News*, December 2, 2025, https://iai.tv/articles/quantum-realism-is-impossible-auid-3432.

@@ -14,7 +14,9 @@ Force the coin. By the accounting of [the kybit](03-the-kybit.md), changing a fa
 
 Now run the same intervention in the Quantum Branching Universe (QBU) — the branching ontology mapped in [its own chapter](08-the-quantum-branching-universe.md). An imperfect controller will usually leave some nonzero Measure on tails; a model that assigns tails zero does not secretly restore it through branch abundance. So what did the joules buy? If the causal comparison is sound, they helped implement a policy associated with a different conditional distribution of later records than the stated baseline.
 
-The volume's two halves — physical control and the branching model — meet here. David Wallace's *The Emergent Multiverse* supplies the most developed version of the relevant picture: branches emerge through decoherence, worlds are patterns rather than fundamental furniture, and rational decision is formulated for agents inside the quantum state. Set that machinery beside the proposed agency laws and a translation becomes possible. Whether the translation is a derivation is the question this chapter must keep open.
+The volume's two halves — physical control and the branching model — meet here. The philosopher of physics David Wallace's *The Emergent Multiverse*[^wallace] supplies the most developed version of the relevant picture: branches emerge through decoherence, worlds are patterns rather than fundamental furniture, and rational decision is formulated for agents inside the quantum state. Set that machinery beside the proposed agency laws and a translation becomes possible. Whether the translation is a derivation is the question this chapter must keep open.
+
+[^wallace]: David Wallace, *The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*, Oxford University Press, 2012, https://doi.org/10.1093/acprof:oso/9780199546961.001.0001.
 
 ## Control in a Branching Model
 
@@ -22,7 +24,9 @@ Start with the first law: physical control requires a resource-consuming impleme
 
 In Wallace's picture an agent and its decision process are physical components of unitary evolution. The agent does not stand outside the wavefunction and choose amplitudes. What can be compared are conditional distributions: the Measure of outcomes correlated with policy A versus the Measure correlated with policy B, from a declared [Vantage](09-measure-vantage-branchcone.md). If a causal model supplies an appropriate inactive or alternative-policy baseline, the divergence between those distributions can be measured in kybits. That makes it a possible unit of agent-relative control in the QBU. It does not yet show that an agent literally redistributes global Measure or that the work cost is determined by the divergence.
 
-Wallace's quantum decision theory argues that agents satisfying specific rationality axioms should maximize Measure-weighted expected utility. The Deutsch–Wallace program thereby offers a decision-theoretic route to Born weighting, whose epistemic counterpart is developed in [Probability Without Collapse](../02-conditionalism/14-probability-without-collapse.md). This is a normative connection between rational preference and Measure, not a thermodynamic proof that accurate Credence minimizes joules per kybit. Better models often reduce wasted action in real systems; the theorem itself does not establish an energy optimum.
+Wallace's quantum decision theory argues that agents satisfying specific rationality axioms should maximize Measure-weighted expected utility. The Deutsch–Wallace program thereby offers a decision-theoretic route to Born weighting,[^deutsch-decisions] whose epistemic counterpart is developed in [Probability Without Collapse](../02-conditionalism/14-probability-without-collapse.md). This is a normative connection between rational preference and Measure, not a thermodynamic proof that accurate Credence minimizes joules per kybit. Better models often reduce wasted action in real systems; the theorem itself does not establish an energy optimum.
+
+[^deutsch-decisions]: David Deutsch, “Quantum Theory of Probability and Decisions,” arXiv, 1999, https://arxiv.org/abs/quant-ph/9906015.
 
 ## Decoherence Underwrites Decay
 
