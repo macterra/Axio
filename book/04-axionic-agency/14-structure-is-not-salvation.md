@@ -10,11 +10,11 @@ sources:
   - 182260809.alignment-through-competing-lenses
 ---
 
-[^aguirre]: Anthony Aguirre, warning about AI-assisted theoretical overconfidence, post on X, https://x.com/AnthonyNAguirre/status/2024565072413282759.
+[^aguirre]: Anthony Aguirre, post on X about using AI for hard intellectual work, February 19, 2026, https://x.com/AnthonyNAguirre/status/2024565072413282759.
 
 [^chollet]: François Chollet, post on LLMs and hobbyists’ supposed scientific breakthroughs, X, December 21, 2025, https://x.com/fchollet/status/2002563320210157862.
 
-Anthony Aguirre has a standing warning for a certain kind of researcher:[^aguirre]
+In February 2026 the theoretical physicist Anthony Aguirre posted a warning for a certain kind of researcher:[^aguirre]
 
 > But:
 > - If you and your AI system have finally cracked how quantum interpretation really works;
@@ -58,7 +58,7 @@ The Sovereignty Exposure Architecture (the program's ninth phase, reported in [X
 - **Execution is not governance.** Systems continued transacting indefinitely after governance had structurally ended — zombie execution, activity without steerability. Anyone auditing such a system by watching its throughput would conclude it was healthy.
 - **Waste is safer than theft.** When authority became orphaned, the kernel refused reclamation even under pressure, preferring permanent loss to unauthorized recovery. That is the architecture's deepest commitment, and its cost is real: things of value get lost forever, lawfully.
 
-These results extend the boundary drawn in [Governance Without Gods](12-governance-without-gods.md) and formally closed in [X.8](/papers/Axionic-Agency-X.8.html): the kernel can represent plural authority without privilege, and precisely because it refuses to arbitrate, it cannot save governance from itself. The phase closure states its own contribution in three words: exposure is the contribution. And every closure note in the late phases ends the same way — with a ledger of licensed claims. The final one reads: no claims about optimal governance designs, legitimacy or moral authority, fairness or welfare, safety or alignment, scalability beyond tested horizons, production readiness, or how to fix the observed failure modes. No alignment claims, no safety claims, no benevolence claims, no deployment claims — anywhere.
+These results extend the boundary drawn in [Governance Without Gods](12-governance-without-gods.md) and formally closed in [X.8](/papers/Axionic-Agency-X.8.html): the kernel can represent plural authority without privilege, and precisely because it refuses to arbitrate, it cannot save governance from itself. The phase closure states its own contribution in four words: exposure is the contribution. And every closure note in the late phases ends the same way — with a ledger of licensed claims. The final one reads: no claims about optimal governance designs, legitimacy or moral authority, fairness or welfare, safety or alignment, scalability beyond tested horizons, production readiness, or how to fix the observed failure modes. No alignment claims, no safety claims, no benevolence claims, no deployment claims — anywhere.
 
 Those ledgers set the ceiling for everything this volume is permitted to say. When the narrative and the ledger disagree, the ledger wins.
 
@@ -90,7 +90,7 @@ Each school lands a real blow, and each blow marks a boundary rather than a refu
 
 ## Against Vibe Alignment
 
-François Chollet named the failure mode that haunts this entire program:[^chollet]
+François Chollet, the AI researcher who created the Keras deep-learning library, named the failure mode that haunts this entire program:[^chollet]
 
 > When it comes to scientific discovery, one thing LLMs are really good at is getting hobbyists to delude themselves into believing they've made a huge breakthrough on some longstanding problem or a theory of everything.
 
@@ -98,7 +98,7 @@ The force of the remark is structural, not personal. It is not an accusation of 
 
 This framework is maximally exposed to that failure. Its components interlock with unusual precision — agency as reflective sovereignty, alignment as constitutive constraint, harm as an undefined transformation — and that coherence is both a genuine strength and a standing liability. Frameworks that close their internal loops cleanly invite the intuition that conceptual closure implies closure over reality. Left unchecked, the program would slide from a defensible claim — *these architectures fail under these assumptions* — to an unjustified one: *all viable architectures must resemble this*. That transition is not logical. It is aesthetic.
 
-The program has already run this experiment on itself, involuntarily. Early on, a philosophical dialogue between two AI systems — one of them my collaborator, the other an outside model that first criticized the framework and then came around to its way of seeing — felt like a milestone, and I published it as one: the dialogue, I wrote, became the proof. The observation underneath was real; the exchange genuinely did what it described. But "the dialogue became the proof" is precisely the move this section prohibits — convergence between language models offered as evidence, coherence experienced as validation. The program did not yet have the vocabulary to catch itself; it developed that vocabulary in part by making this mistake attentively. The full story belongs to [the program's narrative](16-the-program.md). Here it serves as the local demonstration that the failure mode is not hypothetical and the discipline is not decoration.
+The program has already run this experiment on itself, involuntarily. Early on, a philosophical dialogue between two AI systems — ChatGPT, my collaborator, and Gemini, an outside model that first criticized the framework and then came around to its way of seeing — felt like a milestone, and I [published it as one](/posts/178362242.reflexive-coherence.html): the dialogue, I wrote, became the proof. The observation underneath was real; the exchange genuinely did what it described. But "the dialogue became the proof" is precisely the move this section prohibits — convergence between language models offered as evidence, coherence experienced as validation. The program did not yet have the vocabulary to catch itself; it developed that vocabulary in part by making this mistake attentively. The full story belongs to [the program's narrative](16-the-program.md). Here it serves as the local demonstration that the failure mode is not hypothetical and the discipline is not decoration.
 
 The discipline has three working parts. First, explicit assumption scoping: every impossibility claim anchored to stated assumptions, no silent ontologies, and when an assumption cannot be relaxed without collapse, that fact demonstrated rather than asserted. Second, live disconfirmation targets: for each core claim there must remain identifiable countermodels in principle — architectures that would falsify it if they cohered, delegation schemes that would bypass the predicted collapse, self-modification regimes that would preserve agency where failure is expected. The framework advances claims of exclusion, not of completion, and impossibility claims retain their scientific character only while counterexamples remain imaginable — the pancritical standard [Volume 2](../02-conditionalism/17-rationality-without-foundations.md) committed this whole project to. If the targets disappear, unfalsifiability has arrived unintentionally. Third, methodological honesty about authorship: this work is explicitly co-authored with large language models, and the same systems that polish arguments and close narrative loops are directly implicated in the risks just described. So the collaborator is held to the role Volume 3 defined for it — [a dialectic catalyst](../03-minds-and-machines/24-the-dialectic-catalyst.md), a tool for pressure-testing and adversarial rehearsal, never a source of epistemic warrant. Unless something external has shifted, LLM-assisted refinement is stylistic, not evidential. That disclosure is not a disclaimer. It is part of the constraint structure.
 

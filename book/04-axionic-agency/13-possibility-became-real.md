@@ -11,6 +11,7 @@ sources:
 ---
 
 > *"The experiment does not prove that the boundary is right; it proves that the boundary can be made real."*
+> — [On Kernel Boundaries](/posts/183003607.on-kernel-boundaries.html)
 
 There is a point in a long research program where the central question changes quietly, without ceremony. Nothing dramatic happens. No final system appears. No victory is declared. What changes is simpler and more consequential: the reasons for doubt run out.
 
@@ -62,7 +63,7 @@ It is easy to build something that works in a vacuum. So the program applied pre
 
 First, synthetic stress: deterministically generated proposals pushing against scope boundaries, authority citations, and budget limits, across structured, ambiguous, adversarial, budget-stressed, and permutation-saturated input regimes ([XII.3](/papers/Axionic-Agency-XII.3.html)). The substrate's behavior stayed stable, authority-bounded, and replay-deterministic throughout.
 
-Then, live inhabitation: stochastic output from a real language model ([XII.4](/papers/Axionic-Agency-XII.4.html)). The model was not trusted. Its text passed through canonicalization and structural parsing before anything reached the kernel, and if it failed to produce a valid artifact, the harness submitted an empty candidate set — so that the resulting refusal was kernel-authored, on the kernel's own terms, rather than an error swallowed by infrastructure. Across hundreds of live cycles, replay divergence remained zero, the selector stayed deterministic, and no unwarranted side effect occurred. Refusals happened for structural reasons, not from nondeterminism. The important thing was never that the LLM behaved nicely; it was that the sovereign substrate did not change character under noisy input.
+Then, live inhabitation: stochastic output from a real language model, GPT-4o ([XII.4](/papers/Axionic-Agency-XII.4.html)). The model was not trusted. Its text passed through canonicalization and structural parsing before anything reached the kernel, and if it failed to produce a valid artifact, the harness submitted an empty candidate set — so that the resulting refusal was kernel-authored, on the kernel's own terms, rather than an error swallowed by infrastructure. Across hundreds of live cycles, replay divergence remained zero, the selector stayed deterministic, and no unwarranted side effect occurred. Refusals happened for structural reasons, not from nondeterminism. The important thing was never that the LLM behaved nicely; it was that the sovereign substrate did not change character under noisy input.
 
 Then the substrate was packaged beyond the experimental harness. The operational freeze ([XII.7](/papers/Axionic-Agency-XII.7.html)) made it a standalone executable with a pinned canonicalization regime, a replay-protocol identity, and a deterministic state hash chain. In the reported cross-machine replay, the logs reproduced the same state hashes. At that point the substrate was no longer only a specification. It was an artifact — not yet a production deployment.
 
