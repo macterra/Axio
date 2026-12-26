@@ -9,13 +9,17 @@ sources:
   - 170942410.the-tail-that-wags-the-dog
 ---
 
-In September 2025, U.S. forces struck a Caribbean boat the administration alleged was trafficking drugs. Two survivors of the initial attack were killed in a follow-up strike. Operational details and the chain of authorization remain contested.
+On September 2, 2025, U.S. forces struck a Caribbean boat the administration alleged was trafficking drugs. Two survivors of the initial attack were killed in a follow-up strike.[^second-strike] Operational details and the chain of authorization remain contested.
+
+[^second-strike]: “Hegseth says he didn’t see survivors after first Caribbean strike,” *Military Times*, December 2, 2025, https://www.militarytimes.com/news/pentagon-congress/2025/12/02/hegseth-says-he-didnt-see-survivors-after-first-caribbean-strike/.
 
 The administration asserted an armed-conflict theory and defended the operation as lawful; critics disputed that any relevant armed conflict existed and argued for arrest and trial. Even under the law of armed conflict, persons *hors de combat*, including qualifying shipwrecked survivors, receive protection. The UN High Commissioner for Human Rights concluded that the broader boat-strike campaign violated international-human-rights law.[^un-boat-strikes] That is an authoritative assessment, not a final adjudication of individual criminal liability.
 
 [^un-boat-strikes]: United Nations Office at Geneva, “US strikes in Caribbean and Pacific breach international law, says UN rights chief,” October 2025, https://www.ungeneva.org/en/news-media/news/2025/10/112362/us-strikes-caribbean-and-pacific-breach-international-law-says-un.
 
-The strike triggered bipartisan scrutiny, document demands, hearings, and public legal analysis. As of an April 2026 Senate Armed Services hearing,[^senate-spear] the broader Operation Southern Spear remained under congressional scrutiny. The question is whether oversight has timely evidence, independence, remedial power, and capacity to impose consequences on senior officials.
+The strike triggered bipartisan scrutiny, document demands, hearings, and public legal analysis. As of an April 2026 Senate Armed Services hearing,[^senate-spear] the broader Operation Southern Spear, the military campaign that includes the boat strikes,[^southern-spear] remained under congressional scrutiny. The question is whether oversight has timely evidence, independence, remedial power, and capacity to impose consequences on senior officials.
+
+[^southern-spear]: “Operation Southern Spear,” *Wikipedia*, https://en.wikipedia.org/wiki/Operation_Southern_Spear.
 
 [^senate-spear]: U.S. Senate Committee on Armed Services, hearing transcript, April 28, 2026, https://www.armed-services.senate.gov/imo/media/doc/full_transcript-04-28-2026.pdf.
 
@@ -51,7 +55,9 @@ The pattern scales. Zoning, criminal law, safety rules, and social provision par
 
 ## The Oversimplification Trap
 
-The analysis becomes scapegoating when it assigns society's costs to a lowest-performing twenty percent. That framing is wrong on two grounds.
+The analysis becomes scapegoating when it assigns society's costs to a lowest-performing twenty percent. One popular post on X says that “we are all at the mercy of the bottom quintile.”[^wanye] That framing is wrong on two grounds.
+
+[^wanye]: wanye (@wanyeburkett), post on X, January 13, 2024. Reproduced in [The Tail That Wags the Dog](/posts/170942410.the-tail-that-wags-the-dog.html).
 
 First, the relevant tail is *harm caused*, not income or test scores. Most people in a bottom quintile cause no unusual burden, while white-collar fraud, corruption, or environmental destruction can originate at the top.
 

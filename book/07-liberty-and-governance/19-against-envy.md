@@ -28,9 +28,11 @@ Envy skips creation and mechanism. It asks how the comparison feels.
 
 ## Status Is Local
 
-Arguments about historical living standards rarely land with people animated by envy. It may be true that ordinary people today live with conveniences and medical protections that kings could not buy five centuries ago. That observation is useful as economic history. It is almost useless as moral therapy. Antonio García Martínez put the point with appropriate bluntness:
+Arguments about historical living standards rarely land with people animated by envy. It may be true that ordinary people today live with conveniences and medical protections that kings could not buy five centuries ago. That observation is useful as economic history. It is almost useless as moral therapy. The author and tech entrepreneur Antonio García Martínez put the point with appropriate bluntness:[^garcia-martinez]
 
 > Inb4 some economist pipes up about how even the poorest now live better than the wealthy in the past. Nobody gives a shit how well they're doing against 16th-cent. royalty. Humans care how well they're doing against three cohorts: their parents, their peer group, whatever despised Other they consider beneath themselves. That's it.
+
+[^garcia-martinez]: Antonio García Martínez (@antoniogm), post on X, May 2, 2026. Reproduced in [Against Envy](/posts/196270509.against-envy.html).
 
 He is right as psychology. People compare themselves with parents, peers, rivals, visible elites, and groups they expected to outrank. Status is local, aspiration social, humiliation comparative.
 
@@ -90,7 +92,9 @@ Those questions distinguish builders from parasites and platforms from cartels. 
 
 Inequality is static; agency is dynamic. The same distribution can describe radically different societies depending on whether movement is possible.
 
-A *Nature* meta-analysis of 168 studies covering some eleven million people found no reliable link between economic inequality and well-being or mental health. Nassim Nicholas Taleb's gloss was blunt:[^taleb-mobility] people living with consequences worry about mobility.
+A *Nature* meta-analysis of 168 studies covering some eleven million people found no reliable link between economic inequality and well-being or mental health.[^sommet] The gloss from Nassim Nicholas Taleb, author of *Skin in the Game*, was blunt:[^taleb-mobility] people living with consequences worry about mobility.
+
+[^sommet]: Nicolas Sommet et al., “No meta-analytical effect of economic inequality on well-being or mental health,” *Nature* 649, 926–937, 2025, https://doi.org/10.1038/s41586-025-09797-z.
 
 [^taleb-mobility]: Nassim Nicholas Taleb (@nntaleb), post on X, January 2026, https://x.com/nntaleb/status/2006820422222802990.
 

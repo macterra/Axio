@@ -47,7 +47,9 @@ This gives us a funding inquiry rather than a semantic veto. Voluntary payment i
 
 The test is easiest to apply to institutions you already distrust. The instructive cases are the ones you love. So consider science — and permit me, for this one section, the older and hotter vocabulary, because the case study is precisely about what the neutral taxonomy looks like from inside the pasture.
 
-A cartoon shows a cow standing on a crate and pointing toward the meat-packer building while another mutters, "I see Mr. Conspiracy Theory is at it again." That is how dependence on an extraction-funded institution can look from inside: the fence feels protective until the allocation changes.
+An uncredited cartoon shows a cow standing on a crate and pointing toward the meat-packer building while another mutters, "I see Mr. Conspiracy Theory is at it again."[^cow-cartoon] That is how dependence on an extraction-funded institution can look from inside: the fence feels protective until the allocation changes.
+
+[^cow-cartoon]: Cartoon, artist not identified. Reproduced in [When Plunder Funds Physics](/posts/165340454.when-plunder-funds-physics.html).
 
 Science is the instructive case because its product carries deserved cultural prestige. Researchers, like farmers, manufacturers, and weapons contractors, still organize politically for state funding. A funding cut can harm knowledge production without changing the mechanism by which the original appropriation was financed. Defending a favored allocation is therefore not yet a defense of the levy that funds it.
 
@@ -59,7 +61,9 @@ Crowdfunded research, open-source data, voluntary patronage, and decentralized g
 
 Now step back out of the hot register, because the final case shows why the neutral one is the right one: extraction does not require a villain. It does not even require intent.
 
-A meme summarizes the mechanism in a whisper: *if we tax them with inflation, we get them with capital gains as well.* The satire identifies a real possibility, but money creation and consumer-price inflation are not identical. Purchasing power falls when nominal claims expand relative to real output and money demand through a transmission process shaped by credit, velocity, supply, expectations, distribution, and policy. To the extent new spending occurs before prices adjust, recipients can gain purchasing power while later holders lose it; the incidence is empirical, not one uniform levy on every unit. (The monetary machinery belongs to [What Is Money?](../06-markets-and-money/03-what-is-money.md); the classification needed here is narrower: policy-driven dilution can extract real purchasing power without a line-item tax.) That is the first harvest.
+A meme summarizes the mechanism in a whisper: *if we tax them with inflation, we get them with capital gains as well.*[^inflation-meme] The satire identifies a real possibility, but money creation and consumer-price inflation are not identical. Purchasing power falls when nominal claims expand relative to real output and money demand through a transmission process shaped by credit, velocity, supply, expectations, distribution, and policy. To the extent new spending occurs before prices adjust, recipients can gain purchasing power while later holders lose it; the incidence is empirical, not one uniform levy on every unit. (The monetary machinery belongs to [What Is Money?](../06-markets-and-money/03-what-is-money.md); the classification needed here is narrower: policy-driven dilution can extract real purchasing power without a line-item tax.) That is the first harvest.
+
+[^inflation-meme]: Worship Bitcoin (@WorshipBitcoin), meme, with the wording tidied here. Reproduced in [Legalized Double Plunder](/posts/176921623.legalized-double-plunder.html).
 
 Savers respond to a weakening currency by moving into assets. If those assets rise only nominally and the tax code taxes the nominal gain, purchasing power is reduced first by dilution and again by taxation of the inflation adjustment. A saver who merely preserved real wealth can be billed as though she increased it.
 

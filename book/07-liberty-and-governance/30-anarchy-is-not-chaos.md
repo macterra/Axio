@@ -9,13 +9,17 @@ sources:
   - 172427377.global-anarchy
 ---
 
-There is a genre of political conversion story that circulates endlessly, and it always has the same shape. One version I encountered ran like this:
+There is a genre of political conversion story that circulates endlessly, and it always has the same shape. One version, posted on X by rue, ran like this:[^rue]
 
 > I really thought communism was the answer to all of society's problems until I tried to run a community garden.
 
-To which another writer added:
+[^rue]: rue (@Ruesavatar), post on X, about October 1, 2025. Reproduced in [Anarchy and Order](/posts/174977942.anarchy-and-order.html).
+
+To which Vivid Void, another writer on X, added:[^vivid-void]
 
 > When I was younger, anarchy looked a lot more feasible to me until I ran a Burning Man theme camp for a few years. Interpersonally, I still like treating everyone like they're sovereign, but anything I'm in charge of is now a benevolent dictatorship.
+
+[^vivid-void]: Vivid Void (@VividVoid_), post on X, about October 1, 2025. Reproduced in [Anarchy and Order](/posts/174977942.anarchy-and-order.html).
 
 My reply was short:
 

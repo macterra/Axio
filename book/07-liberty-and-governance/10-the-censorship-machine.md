@@ -11,7 +11,9 @@ sources:
   - 174036036.the-mirage-of-equilibrium
 ---
 
-A British local paper, BirminghamLive, ran a headline worth reading slowly: "Man jailed over possession of 'extreme' music." Its subheading noted more than two thousand records.
+A British local paper, BirminghamLive, ran a headline worth reading slowly: "Man jailed over possession of 'extreme' music."[^birmingham-live] Its subheading noted more than two thousand records.
+
+[^birmingham-live]: Isabelle Bates, “Man jailed over possession of 'extreme' music,” *BirminghamLive*, November 28, 2025. Reproduced in [The Thought Police](/posts/180658803.the-thought-police.html).
 
 The man was Norbert Gyurcsik, and there was more to the case than the headline said.[^gyurcsik] He pleaded guilty to one count of distributing recordings and two counts of possessing them. The recordings were “intended to incite racial hatred,” he had bought and sold them across the UK and Europe, reportedly earning more than £200,000, and he was sentenced to forty months. He was a dealer, and the possession offence in British law requires a view to distributing or playing the material.
 
@@ -31,7 +33,9 @@ The third mistakes prevention for sufficient justification. Predictive models of
 
 ## The Bureaucratic Gradient
 
-Risk-minimizing institutions carry an asymmetric incentive. Under the UK's Prevent Strategy, forwarding suspicion is safe while discounting a case that later matters is career-threatening. Multiplied across desks and years, precaution becomes an interpretive habit. What looks like ideological policing outside can be a rational response to institutional design inside.
+Risk-minimizing institutions carry an asymmetric incentive. Under the UK's Prevent strategy, a programme to stop people from becoming terrorists or supporting terrorism,[^prevent] forwarding suspicion is safe while discounting a case that later matters is career-threatening. Multiplied across desks and years, precaution becomes an interpretive habit. What looks like ideological policing outside can be a rational response to institutional design inside.
+
+[^prevent]: Home Office, “Prevent duty guidance: England and Wales (2023),” GOV.UK, https://www.gov.uk/government/publications/prevent-duty-guidance.
 
 The system reasons consistently from false premises. Model expression as a precursor to violence and monitoring, classification, and intervention accumulate into illiberal outcomes without a malicious decision.
 
@@ -67,7 +71,11 @@ The alternative is transparent exposure: make censorship visible and answer it t
 
 ## Selective Courage
 
-Clarity, though, has a price, and the machine's last component is the human reluctance to pay it. Consider a standing exhibit from the same country as the headline this chapter opened with. Keir Starmer, as prime minister, declared: "We must all be free to debate openly and freely without fear — there can be no justification for political violence." The words are unimpeachable. J.K. Rowling replied with the case of Rosie Duffield. In 2021 Duffield was a Labour MP, and Starmer led the party. According to Rowling, police had warned Duffield not to attend Labour's conference because of threats from activists enraged by her views on sex and biology, and the leadership gave her no protection. Duffield's own account at the time was milder: she had discussed the abuse with the Speaker, Labour's chief whip, and local police, and “just thought it was better for everyone if I quietly stayed away.”[^duffield] She left the party in 2024. On either account, an elected member under abuse for her views stayed away from her own party's conference. The principle came easily where it was safe. Where it would have cost something, a member of the party went without it.
+Clarity, though, has a price, and the machine's last component is the human reluctance to pay it. Consider a standing exhibit from the same country as the headline this chapter opened with. Keir Starmer, as prime minister, declared after the killing of Charlie Kirk in September 2025: "We must all be free to debate openly and freely without fear — there can be no justification for political violence."[^starmer] The words are unimpeachable. The novelist J.K. Rowling replied with the case of Rosie Duffield.[^rowling] In 2021 Duffield was a Labour MP, and Starmer led the party. According to Rowling, police had warned Duffield not to attend Labour's conference because of threats from activists enraged by her views on sex and biology, and the leadership gave her no protection. Duffield's own account at the time was milder: she had discussed the abuse with the Speaker, Labour's chief whip, and local police, and “just thought it was better for everyone if I quietly stayed away.”[^duffield] She left the party in 2024. On either account, an elected member under abuse for her views stayed away from her own party's conference. The principle came easily where it was safe. Where it would have cost something, a member of the party went without it.
+
+[^starmer]: Keir Starmer (@Keir_Starmer), post on X, September 2025. Reproduced in [Selective Courage](/posts/173353837.selective-courage.html).
+
+[^rowling]: J.K. Rowling (@jk_rowling), reply on X, September 2025. Reproduced in [Selective Courage](/posts/173353837.selective-courage.html).
 
 [^duffield]: “Labour MP Rosie Duffield to skip party's conference ‘due to threats,’” *Yahoo News UK*, September 19, 2021, https://uk.news.yahoo.com/labour-mp-rosie-duffield-skip-164300580.html.
 

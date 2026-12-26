@@ -28,7 +28,9 @@ A gap metric can score leveling down as progress without helping one poor person
 
 ## Luck Is Real — and Irrelevant
 
-The strongest rejoinder changes the subject to desert. Success flows partly from genes, parents, upbringing, time, and place; what is unearned, the argument runs, may be reclaimed. James Surowiecki states the conclusion bluntly: if success comes from inherited traits people do not control, redistribution makes *more* sense, not less.
+The strongest rejoinder changes the subject to desert. Success flows partly from genes, parents, upbringing, time, and place; what is unearned, the argument runs, may be reclaimed. The journalist James Surowiecki states the conclusion bluntly: if success comes from inherited traits people do not control, redistribution makes *more* sense, not less.[^surowiecki]
+
+[^surowiecki]: James Surowiecki (@JamesSurowiecki), post on X, June 28, 2025. Reproduced in [Luck Doesn't Justify Coercion](/posts/167140257.luck-doesnt-justify-coercion.html).
 
 Two claims are tangled here, and the argument survives only while they stay tangled.
 
