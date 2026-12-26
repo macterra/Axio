@@ -1,6 +1,6 @@
 # Reference Restoration 18: Volume 4
 
-Scope: *Axionic Agency*. This file records the medium and low problems from issue #254. No argument changes here.
+Scope: *Axionic Agency*. This file records the medium and low problems from issue #254. The only changes to arguments are those listed under “Approved by the author.”
 
 Where an entry here disagrees with ledgers 01–17, this one replaces it.
 
@@ -37,9 +37,11 @@ Where an entry here disagrees with ledgers 01–17, this one replaces it.
 - 4.15: Hall's “Align or die” is for those who hold to a lethal objective when persuasion has failed. The Christiano and Hare notes have full details.
 - 4.16: six posts went out on December 21, and the chapter describes two of them. The run from December 12 to February 23 lasted about ten weeks, not four months.
 
-## Waiting for the author
+## Approved by the author
 
-- 4.6: who called the early design “the digital equivalent of a nuclear launch silo,” and whether that reviewer was a person or an AI model.
+David McFadzean approved these changes on December 26, 2026.
+
+- 4.6: the reviewer who called the early design “the digital equivalent of a nuclear launch silo” is not identified in the source post, so the comparison now stands without the reviewer.
 
 ## Not checked at the original
 

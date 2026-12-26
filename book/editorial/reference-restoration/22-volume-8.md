@@ -1,6 +1,6 @@
 # Reference Restoration 22: Volume 8
 
-Scope: *Culture and Memetics*. This file records the medium and low problems from issue #254. No argument changes here.
+Scope: *Culture and Memetics*. This file records the medium and low problems from issue #254. The only changes to arguments are those listed under “Approved by the author.”
 
 Where an entry here disagrees with ledgers 01–21, this one replaces it.
 
@@ -65,9 +65,11 @@ Where an entry here disagrees with ledgers 01–21, this one replaces it.
 - **8.12:** the figures on the bottom 20 percent were corrected in an earlier ledger.
 - **8.19:** the paper on the Manitoba course is already cited in full.
 
-## Waiting for the author
+## Approved by the author
 
-- **8.10:** the chapter predicts “near-universal rejection across parties” if the question is asked neutrally. YouGov asked a question much like it on September 10, 2025: 72 percent said violence for political goals is never justified, and 11 percent said it can be. Among people who call themselves very liberal, 25 percent said it can be. The passage is part of the argument, so it is unchanged until the author approves a new wording.
+David McFadzean approved these changes on December 26, 2026.
+
+- **8.10:** the prediction of “near-universal rejection across parties” is replaced by YouGov's result for a similar question on September 10, 2025: 72 percent said violence for political goals is never justified, and 11 percent said it can be. The chapter adds that 25 percent of the very liberal said it can be.
 
 ## Not checked at the original
 
