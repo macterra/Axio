@@ -52,7 +52,7 @@ The temptation, once you have the mirror in hand, is to make it perfect. To insi
 
 > **Woke Left:** If created equal, then outcomes should be equal. Outcomes are not equal, but people are. Therefore the system is unfair, and people must be treated unequally to fix it.
 >
-> **Woke Right:** If created equal, then outcomes would be equal. Outcomes are not equal. Therefore people are not equal and should not be treated equally.
+> **Woke Right:** If created equal, then outcomes would be equal. Outcomes are not equal. Therefore people aren't equal and shouldn't be treated equally.
 
 It is a beautiful piece of rhetoric. Two mirror-image fallacies, each collapsing under its own logic, both dispatched with the same economical shrug. And it is analytically wrong, in a way that matters more than its cleverness.
 

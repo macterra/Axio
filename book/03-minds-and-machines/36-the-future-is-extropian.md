@@ -29,7 +29,7 @@ Listing the figures is not nostalgia; it is historiography. These are the indivi
 
 **Tom W. Bell** — the legal engineer. Co-founder of *Extropy*, later the creator of Ulex[^ulex] and an originator of post-state governance frameworks. I collaborated with Tom on Ulex, his open-source polycentric legal framework.
 
-**Hal Finney** — the cryptographic engineer. First person to run Bitcoin, architect of reusable proof-of-work, proto-AGI thinker. More important than Satoshi in some dimensions.
+**Hal Finney** — the cryptographic engineer. First person to receive a Bitcoin transaction, architect of reusable proof-of-work, proto-AGI thinker. More important than Satoshi in some dimensions.
 
 **Wei Dai** — the cryptographic philosopher. Creator of *b-money*, the direct conceptual predecessor to Bitcoin.
 

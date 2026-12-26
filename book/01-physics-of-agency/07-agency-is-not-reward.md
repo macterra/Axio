@@ -50,4 +50,4 @@ Agency is layered. Basal agency is modeled, evaluated steering rather than rewar
 
 Ramírez-Ruiz and Moreno-Bote outgrew reward. The next task is to outgrow blind expansion — an open future matters only if an agent can keep it open while remaining recognizably itself. Physics cannot supply that admissibility test. With reward dethroned and admissibility named, the volume turns to what a "future" physically *is* — the branching structure of the world itself, and [the Quantum Branching Universe](08-the-quantum-branching-universe.md).
 
-[^occupancy]: J. Ramírez-Ruiz and R. Moreno-Bote, “Complex behavior from intrinsic motivation to occupy future action-state path space,” *Nature Communications*, 2024, https://www.nature.com/articles/s41467-024-49711-1.
+[^occupancy]: Jorge Ramírez-Ruiz, Dmytro Grytskyy, Chiara Mastrogiuseppe, Yamen Habib, and Rubén Moreno-Bote, “Complex behavior from intrinsic motivation to occupy future action-state path space,” *Nature Communications* 15, 6368, July 29, 2024, https://www.nature.com/articles/s41467-024-49711-1.

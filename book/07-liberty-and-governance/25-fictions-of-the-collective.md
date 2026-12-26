@@ -9,7 +9,7 @@ sources:
   - 165264123.the-myth-of-the-collective-will
 ---
 
-> *"The 'realist' view of international affairs is false. People don't, and can't, act in their interests because they don't know what those are until they have a world view."*
+> *"The 'realist' view of international affairs is false. People don't, and can't, 'act in their interests' because they don't know what those are until they have a world view."*
 > — David Deutsch[^deutsch-interests]
 
 [^deutsch-interests]: David Deutsch (@DavidDeutschOxf), post on X, January 2026, https://x.com/DavidDeutschOxf/status/2007808783662084219.

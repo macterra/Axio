@@ -47,11 +47,13 @@ Turing showed that a computation is a finite mechanical process operating on sym
 
 ## Tarski's Bridge
 
-Tarski supplied the somewhere else. His formal definition of truth reads:
+Tarski supplied the somewhere else. He first defined truth for particular formal languages in 1933. In the modern, model-theoretic form that grew out of his later work with Robert Vaught,[^tarski] the definition reads:
+
+[^tarski]: Wilfrid Hodges, “Tarski’s Truth Definitions,” *Stanford Encyclopedia of Philosophy*, 2001, revised 2022, https://plato.stanford.edu/entries/tarski-truth/.
 
 > A statement 'P' is true under an interpretation I if and only if P holds in the model I.
 
-That semantic schema illustrates one premise Conditionalism emphasizes: truth in a formal language is defined relative to an interpretation or model. Even Tarski's “snow is white” schema distinguishes the mentioned sentence in one language from the condition stated in a metalanguage. Formally, the model-relative idea can be written:
+That semantic schema illustrates one premise Conditionalism emphasizes: truth in a formal language is defined relative to an interpretation or model. Even Tarski's earlier “snow is white” schema distinguishes the mentioned sentence in one language from the condition stated in a metalanguage. Formally, the model-relative idea can be written:
 
 $$\mathrm{Truth}(P \mid I)$$
 

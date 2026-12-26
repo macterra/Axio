@@ -86,9 +86,9 @@ This is the personal-scale weapon in full: motivated misinterpretation as deterr
 
 The second case moves from person to institution, and from rhetoric to measurement. Bad faith at this scale no longer looks like an argument at all. It looks like data.
 
-An NPR/PBS News/Marist poll asks Americans whether they agree that "Americans may have to resort to political violence to get the country back on track." The headline results, from the March 2024 and September 2025 waves:
+An NPR/PBS News/Marist poll asks Americans whether they agree that "Americans may have to resort to violence in order to get the country back on track." The headline results, from the March 2024 and September 2025 waves:
 
-| Agree that Americans "may have to resort to political violence" | Mar 2024 | Sep 2025 |
+| Agree that Americans "may have to resort to violence" | Mar 2024 | Sep 2025 |
 |---|---|---|
 | All adults | 20% | 30% |
 | Democrats | 12% | 28% |

@@ -99,4 +99,4 @@ The QBU dissolves the retrocausal reading with the Vantage. There is no collapse
 
 So the delayed choice does not alter history; it determines which compatible classical record the present interaction establishes. The underlying quantum history need not contain the determinate classical property the later record expresses. What looks like the present reaching backward is a demand for a measurement-independent classical narrative that the formalism does not supply.
 
-[^wheeler]: John A. Wheeler, “The ‘Past’ and the ‘Delayed-Choice’ Double-Slit Experiment,” in *Mathematical Foundations of Quantum Theory*, 1978; background in Nautilus, “Haunted by His Brother, He Revolutionized Physics,” 2022, https://nautil.us/haunted-by-his-brother-he-revolutionized-physics-234736/.
+[^wheeler]: John A. Wheeler, “The ‘Past’ and the ‘Delayed-Choice’ Double-Slit Experiment,” in *Mathematical Foundations of Quantum Theory*, 1978; background in Amanda Gefter, “Haunted by His Brother, He Revolutionized Physics,” *Nautilus*, January 10, 2014, https://nautil.us/haunted-by-his-brother-he-revolutionized-physics-234736/.

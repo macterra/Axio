@@ -10,7 +10,7 @@ sources:
   - 182274824.axions-as-a-unit-of-agency
 ---
 
-[^corvid]: Study of uncertainty monitoring in New Caledonian crows, PubMed record 40372593, https://pubmed.ncbi.nlm.nih.gov/40372593/.
+[^corvid]: M. Loconsole, A. K. Schnell, E. Garcia-Pelegrin, and N. S. Clayton, “Uncertainty monitoring in Eurasian jays (Garrulus glandarius),” *Animal Cognition* 28, May 15, 2025, https://pubmed.ncbi.nlm.nih.gov/40372593/.
 
 [^rcog]: Royal College of Obstetricians and Gynaecologists, *Fetal Awareness: Updated Review of Research and Recommendations for Practice*, https://www.rcog.org.uk/guidance/browse-all-guidance/other-guidelines-and-reports/fetal-awareness-updated-review-of-research-and-recommendations-for-practice/.
 
