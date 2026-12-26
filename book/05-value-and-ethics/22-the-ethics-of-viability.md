@@ -34,7 +34,9 @@ Axio declines to legislate character. Virtues are optional tools, not moral obli
 
 ## Contractualism
 
-Contractualism derives wrongness from principles no one could reasonably reject, not from a prediction that everyone would agree. It is one of the subtler universalist projects, and Parfit spent his final decades constructing a convergence with Kantian and consequentialist formulations; I have examined [why that convergence does not by itself establish realism](16-the-near-misses.md).
+Contractualism, in the philosopher T. M. Scanlon's version, derives wrongness from principles no one could reasonably reject, not from a prediction that everyone would agree.[^scanlon] It is one of the subtler universalist projects, and Parfit spent his final decades constructing a convergence with Kantian and consequentialist formulations; I have examined [why that convergence does not by itself establish realism](16-the-near-misses.md).
+
+[^scanlon]: T. M. Scanlon, *What We Owe to Each Other*, Harvard University Press, 1998. Summary: https://plato.stanford.edu/entries/contractualism/.
 
 Axio rejects reasonable rejectability as a source of unconditional duty. Obligation within this framework arises through **actual commitments** — promises, contracts, explicit agreements — through wrongfully caused harm and assumed relations, or through its avowed reciprocal-protection premise. A contractualist can argue that a principle is justifiable to each person without claiming actual consent; Axio's disagreement is that such justifiability does not erase the normative premise or independently authorize enforcement.
 

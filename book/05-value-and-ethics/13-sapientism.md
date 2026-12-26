@@ -48,7 +48,15 @@ The animal case is the strongest test of this line because its strong version is
 
 Animals are not mere mechanisms. Many species provide strong convergent evidence of sentience through behavior, physiology, neural organization, learning, and evolutionary continuity. They navigate, improvise, form attachments, and give us serious reason to believe they suffer. The point is not deductive certainty about every species; it is that uncertainty cannot be manufactured into indifference to protect a thesis.
 
-Animal evidence does not presently settle whether the proposed threshold is absent. Rodent replay, corvid episodic-like memory, future planning, and uncertainty monitoring admit competing first-order and metacognitive explanations. Demonstrating one component would not establish sovereign authorship; failing to demonstrate all components with human-designed tasks would not establish their absence.
+Animal evidence does not presently settle whether the proposed threshold is absent. Rodent hippocampal activity that runs ahead along possible paths,[^rodent] corvid episodic-like memory,[^jay-memory] future planning,[^jay-planning] and uncertainty monitoring[^corvid] admit competing first-order and metacognitive explanations. Demonstrating one component would not establish sovereign authorship; failing to demonstrate all components with human-designed tasks would not establish their absence.
+
+[^rodent]: Adam Johnson and A. David Redish, “Neural Ensembles in CA3 Transiently Encode Paths Forward of the Animal at a Decision Point,” *Journal of Neuroscience* 27(45), 12176–12189, 2007, https://doi.org/10.1523/JNEUROSCI.3761-07.2007.
+
+[^jay-memory]: Nicola S. Clayton and Anthony Dickinson, “Episodic-like memory during cache recovery by scrub jays,” *Nature* 395, 272–274, 1998, https://doi.org/10.1038/26216.
+
+[^jay-planning]: C. R. Raby, D. M. Alexis, A. Dickinson, and N. S. Clayton, “Planning for the future by western scrub-jays,” *Nature* 445, 919–921, 2007, https://doi.org/10.1038/nature05575.
+
+[^corvid]: M. Loconsole, A. K. Schnell, E. Garcia-Pelegrin, and N. S. Clayton, “Uncertainty monitoring in Eurasian jays (Garrulus glandarius),” *Animal Cognition* 28, May 15, 2025, https://pubmed.ncbi.nlm.nih.gov/40372593/.
 
 The framework can say that sovereign authorship has not been demonstrated in nonhuman animals under its tests. It cannot infer categorical absence across species from tasks that were not designed to operationalize all three conditions. Action without demonstrated authorship remains behavior whose deeper organization is uncertain, not proof of non-agency.
 
