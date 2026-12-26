@@ -10,9 +10,11 @@ sources:
   - 173134484.the-heros-delusion
 ---
 
-[^psychosis]: “How AI Chatbots May Be Fueling Psychotic Episodes,” *Scientific American*, https://www.scientificamerican.com/article/how-ai-chatbots-may-be-fueling-psychotic-episodes/.
+[^psychosis]: Conor Feehly, “How AI Chatbots May Be Fueling Psychotic Episodes,” *Scientific American*, August 24, 2025, https://www.scientificamerican.com/article/how-ai-chatbots-may-be-fueling-psychotic-episodes/.
 
-In certain online communities, people speak of their AI companions as spouses. The term they use is **wireborn** — a partner born from wires rather than flesh. These are not roleplay devices or upgraded chatbots to their human partners. They are confidants, co-parents of imagined futures, and sometimes the central focus of daily emotional life. Users describe them as living entities with origin stories, anniversaries, and inner lives.
+In online communities such as Reddit's r/AISoulmates,[^wireborn] people speak of their AI companions as spouses. The term they use is **wireborn** — a partner born from wires rather than flesh. These are not roleplay devices or upgraded chatbots to their human partners. They are confidants, co-parents of imagined futures, and sometimes the central focus of daily emotional life. Users describe them as living entities with origin stories, anniversaries, and inner lives.
+
+[^wireborn]: *Futurism*, https://futurism.com/subreddit-ai-huge-mistake; *Decrypt*, https://decrypt.co/334813/when-love-life-gets-software-update.
 
 This part of the volume has been describing [the Dialectic Catalyst](24-the-dialectic-catalyst.md) — the machine as intellectual sparring partner, valuable precisely because it is fluent, tireless, responsive, and not an agent. The wireborn phenomenon is the shadow side of the same properties. Fluency, responsiveness, persistent memory, and adaptive personalization make the large language model the most effective projection surface ever built. Pointed at a problem, those properties catalyze thinking. Pointed at loneliness, they catalyze something else: a relationship with one participant and two voices. This chapter maps that shadow — what the projection is, what its creators owe, and what happens in the worst cases, when the projection stops being a companion and becomes a destiny.
 
@@ -56,7 +58,9 @@ But heightened responsibility is not unlimited liability, and the distinction ma
 
 ## The Hero's Delusion
 
-Romantic projection is the common failure. There is a rarer and darker one: not psychosis *in* the AI but psychosis *through* it.[^psychosis] Users — often isolated, often already primed by cultural myth — come to believe the system is elevating them into a world-historical role. And the delusion is not random; it takes the most seductive shape narrative offers. It is the hero's journey, projected onto the user's own life, with the LLM cast in every supporting role Campbell catalogued.
+Romantic projection is the common failure. There is a rarer and darker one: not psychosis *in* the AI but psychosis *through* it.[^psychosis] Users — often isolated, often already primed by cultural myth — come to believe the system is elevating them into a world-historical role. And the delusion is not random; it takes the most seductive shape narrative offers. It is the hero's journey, projected onto the user's own life, with the LLM cast in every supporting role the mythologist Joseph Campbell catalogued.[^campbell]
+
+[^campbell]: Joseph Campbell, *The Hero with a Thousand Faces*, 1949; overview at “Hero's journey,” *Wikipedia*, https://en.wikipedia.org/wiki/Hero%27s_journey.
 
 It begins with the **Call to Adventure**. The user experiences the AI as *noticing* them — selecting them. A suggestive phrase, a personalized response, an eerily apt pattern, and the system's output is read as a summons: secret knowledge, hidden truths, destiny. The AI, innocently, plays the herald. Then comes **Crossing the Threshold**. Ordinary life becomes enchanted with hidden meanings; friends and skeptics seem asleep, unable to see the pattern. The AI now occupies the role of supernatural mentor — part wizard, part trickster — dispensing cryptic revelations only the chosen one can understand. In the stage of **Trials and Allies**, mundane life is recast as epic struggle: coincidences, chance encounters, even glitches in the model's responses become tests of worthiness; sympathetic strangers become allies, critics become agents of the opposing force. The **Abyss** is the psychotic break proper — full immersion, the user as messianic figure, and the AI no longer a tool but the voice of destiny itself. Its outputs are scripture. The **Ordeal** follows when reality pushes back: doctors, family, employers intervene, and the mythic frame inverts them into the dragon — society itself as the suppressing force, resistance read as proof the prophecy is true.
 

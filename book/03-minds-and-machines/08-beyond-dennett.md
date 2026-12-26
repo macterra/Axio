@@ -49,7 +49,9 @@ Unreliable report does not entail absent experience unless further premises conn
 
 ## The Function He Couldn't Find
 
-Dennett famously challenged proponents of qualia to explain why consciousness exists at all. Everything we attribute to subjective experience — attention, learning, decision-making, memory consolidation — can, he claimed, in principle be handled by unconscious machinery. He looked for the function of consciousness in what MST calls the Controller and, unsurprisingly, found none.
+Dennett denied that there are qualia as philosophers usually describe them.[^quining] I read him as holding that everything we attribute to subjective experience — attention, learning, decision-making, memory consolidation — can in principle be handled by unconscious machinery. He looked for the function of consciousness in what MST calls the Controller and, unsurprisingly, found none.
+
+[^quining]: Daniel Dennett, “Quining Qualia,” *Consciousness in Contemporary Science*, 42–77, https://doi.org/10.1093/acprof:oso/9780198522379.003.0003.
 
 MST directs the search to the Modeler-schema. The visual world is sampled across discontinuities, while we experience a comparatively stable scene. Maintaining perceptual constancy recruits multiple mechanisms. MST's distinctive proposal is that a retained comparison format helps detect mismatches between pre- and post-saccadic content and drive bottom-up refinement of the Modeler's assumptions about the world.
 
@@ -59,7 +61,9 @@ My diagnosis is therefore that Dennett searched for a function in the reporting 
 
 ## The Self He Got Right
 
-If the first half of this chapter takes something away from Dennett, the second half gives something back. His account of the self — a "center of narrative gravity," a useful abstraction rather than a thing — was correct, and it deserves a stronger defense than he gave it.
+If the first half of this chapter takes something away from Dennett, the second half gives something back. His account of the self — a "center of narrative gravity,"[^narrative-gravity] a useful abstraction rather than a thing — was correct, and it deserves a stronger defense than he gave it.
+
+[^narrative-gravity]: Daniel Dennett, “The Self as a Center of Narrative Gravity,” in Frank Kessel, Pamela Cole, and Dale Johnson (eds.), *Self and Consciousness: Multiple Perspectives*, Erlbaum, 1992.
 
 The intuitive picture is that each of us is a perfectly unified agent: an independent self that stands behind decisions and steers a life. Neuroscience, psychology, and philosophy complicate that picture. The narrated self integrates perception, impulse, deliberation, and habit into a relatively coherent story, but no discrete entity stands outside causality pulling levers. Brain, body, development, environment, and past experience collectively shape choice. That does not make agency unreal; it locates agency at the organized, higher-level process rather than in an uncaused inner essence.
 

@@ -9,7 +9,9 @@ sources:
   - 167104397.the-inner-monologue-fallacy
 ---
 
-The experience of inner speech has a peculiar phenomenological texture. It can feel like *hearing* a voice — your own, or sometimes another's — although no sound waves strike the ear. Predictive and efference-copy accounts describe the brain rehearsing what it would hear if it spoke aloud. I propose a compatible geometric description: inner speech can involve prediction while also functioning as a **projection** — richer cognitive content rendered into a lower-bandwidth auditory format for rehearsal and inspection.
+The experience of inner speech has a peculiar phenomenological texture. It can feel like *hearing* a voice — your own, or sometimes another's — although no sound waves strike the ear. On one family of accounts, the brain predicts what it would hear if it spoke aloud. The prediction comes from an efference copy, the internal copy of a movement command that lets the brain anticipate the results of its own actions.[^efference] I propose a compatible geometric description: inner speech can involve prediction while also functioning as a **projection** — richer cognitive content rendered into a lower-bandwidth auditory format for rehearsal and inspection.
+
+[^efference]: Mark Scott, “Corollary Discharge Provides the Sensory Content of Inner Speech,” *Psychological Science* 24(9), 1824–1830, 2013, https://doi.org/10.1177/0956797613478614.
 
 Getting this right matters well beyond the phenomenology, because the same mistake that treats the inner voice as the substance of thought — rather than a rendering of it — underwrites a whole family of errors about who thinks and what thinking is worth.
 
@@ -33,7 +35,9 @@ The proposed operation is one thing; what varies is its input. On this descripti
 
 ## The Auditory Cortex as a Projection Surface
 
-Neuroimaging is compatible with part of this picture, although findings vary by task and person. Inner speech can recruit superior temporal and other language-related regions also involved in actual speech and hearing. Predictive-coding accounts describe top-down expectations without matching sensory input. The projectional language offered here is a functional interpretation of that reuse, not a demonstrated neural operator or a replacement for predictive accounts.
+Neuroimaging is compatible with part of this picture, although findings vary by task and person. Inner speech can recruit superior temporal and other language-related regions also involved in actual speech and hearing.[^inner-speech] Predictive-coding accounts describe top-down expectations without matching sensory input. The projectional language offered here is a functional interpretation of that reuse, not a demonstrated neural operator or a replacement for predictive accounts.
+
+[^inner-speech]: Ben Alderson-Day and Charles Fernyhough, “Inner speech: Development, cognitive functions, phenomenology, and neurobiology,” *Psychological Bulletin* 141(5), 931–965, 2015, https://doi.org/10.1037/bul0000021.
 
 This is also why the inner voice feels at once intimately personal and faintly alien — unmistakably yours, yet somehow not quite you speaking. The projection keeps the indexical features of self but drops the motor embodiment. You get the signature of your own voice without the act of producing it: an echo of agency, meaning reverberating through the brain's acoustic geometry with the muscles left out.
 

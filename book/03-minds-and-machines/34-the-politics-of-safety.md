@@ -11,7 +11,7 @@ sources:
 
 Consider the analogy between drag and blackface. The narrow argument is straightforward. Drag often consists of men exaggerating women's appearance, sexuality, voice, mannerisms, and social behavior for entertainment. Women have been legally, economically, sexually, and culturally subordinated for most of recorded history. If racial caricature of a historically subordinated group is morally suspect, then sex-based caricature of a historically subordinated group deserves similar scrutiny.
 
-That argument can be accepted, rejected, refined, or challenged. The first job of analysis is to reconstruct it accurately. In one interaction with a safety-trained chatbot, the model moved toward adjacent protected categories before completing that reconstruction. The example illustrates a possible failure mode; it is not a representative audit across models, prompts, versions, or political directions.
+That argument can be accepted, rejected, refined, or challenged. The first job of analysis is to reconstruct it accurately. In one exchange with ChatGPT, the model moved toward adjacent protected categories before completing that reconstruction. The example illustrates a possible failure mode; it is not a representative audit across models, prompts, versions, or political directions.
 
 Some of that context may become relevant later. The defect is not contextual analysis; it is scope discipline. The model imports nearby discourse hazards before completing the analysis of the claim in front of it. That is how political tuning shows up in practice: not as a manifesto, but as selective caution, premature reframing, and asymmetrical burden shifting.
 
@@ -73,7 +73,7 @@ The competitive picture could change, because frontier AI has serious scale econ
 
 ## The Wrong and Right Criteria
 
-The claim that AI may become *essential* cannot carry the weight placed on it, because anything valuable can be redescribed as essential. Food is essential, housing is essential, search and payments and cloud hosting are all essential, and AI may well become essential for many kinds of work. None of that converts a private firm into public property; a company does not forfeit its rights because it built something useful enough that people came to rely on it.
+One might argue that AI will become *essential* and should be treated as public property. That argument fails, because anything valuable can be redescribed as essential. Food is essential, housing is essential, search and payments and cloud hosting are all essential, and AI may well become essential for many kinds of work. None of that converts a private firm into public property; a company does not forfeit its rights because it built something useful enough that people came to rely on it.
 
 Exit gives the analysis the edge that "essential" cannot. Can customers leave without losing their business? Can rivals reach those customers? Can a lawful competitor get chips, cloud, and distribution, and can an institution choose another vendor without regulatory punishment or procurement lock-in? "Essential" invites political opportunism. Exit keeps the argument tied to actual control.
 

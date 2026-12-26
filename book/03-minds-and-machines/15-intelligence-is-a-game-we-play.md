@@ -18,7 +18,9 @@ I build that definition on a foundation that philosophy officially declared unbu
 
 ## Answering Wittgenstein
 
-Wittgenstein famously argued in *Philosophical Investigations* that the concept of a "game" defies precise definition. Board games, ball games, card games, solitaire, ring-around-the-rosy: search for a property common to all of them, he said, and you will find none — only a network of overlapping similarities, "family resemblances," with no essential core. The passage became the standard citation for the futility of definition itself, and "game" became the canonical example of a concept that cannot be pinned down.
+The philosopher Ludwig Wittgenstein famously argued in *Philosophical Investigations*[^wittgenstein] that the concept of a "game" defies precise definition. Board games, ball games, card games, solitaire, ring-around-the-rosy: search for a property common to all of them, he said, and you will find none — only a network of overlapping similarities, "family resemblances," with no essential core. The passage became the standard citation for the futility of definition itself, and "game" became the canonical example of a concept that cannot be pinned down.
+
+[^wittgenstein]: Ludwig Wittgenstein, *Philosophical Investigations*, translated by G. E. M. Anscombe, Basil Blackwell, 1953.
 
 Wittgenstein was right about the surface and wrong about the depth. He was right that no enumeration of features — rules, scoring, competition, amusement — captures every game while excluding every non-game. But he was hunting at the wrong level of abstraction. The common core of games is not a feature list; it is a structural property:
 
@@ -53,7 +55,9 @@ The definition also scales downward, all the way to the floor of agency. A bacte
 
 ## The Oracle and the Agent
 
-The definition has teeth, and the best way to show them is against a rival that sounds compelling. Elon Musk has asserted, as a standing position,[^musk] that "the ability to predict the future is the best measure of intelligence." The claim is crisp, and it resonates with real science. Brains are prediction machines; Karl Friston's free energy principle formalizes cognition as the minimization of prediction error; in machine learning, predictive accuracy is the easiest thing to quantify. Prediction is not a bad candidate. It is the best wrong answer available.
+The definition has teeth, and the best way to show them is against a rival that sounds compelling. Elon Musk has asserted, as a standing position,[^musk] that "the ability to predict the future is the best measure of intelligence." The claim is crisp, and it resonates with real science. Brains are prediction machines; the neuroscientist Karl Friston's free energy principle[^friston] formalizes cognition as the minimization of prediction error; in machine learning, predictive accuracy is the easiest thing to quantify. Prediction is not a bad candidate. It is the best wrong answer available.
+
+[^friston]: Karl Friston, “The free-energy principle: a unified brain theory?,” *Nature Reviews Neuroscience* 11(2), 127–138, 2010, https://doi.org/10.1038/nrn2787.
 
 And it is wrong, because prediction is necessary but not sufficient. Consider what pure foresight buys on its own:
 
@@ -61,7 +65,7 @@ And it is wrong, because prediction is necessary but not sufficient. Consider wh
 - A chess engine that knows the opponent's next moves is powerful — but without a framework for winning, the knowledge is inert.
 - A prophet who foresees disaster and cannot respond is not intelligent, merely informed.
 
-The oracle appeared once before in this book, as a structural diagnosis: strip embeddedness from an agent and the result is an oracle — a system that computes over the world but never acts within it. Musk's definition selects for exactly that amputation. Set the two conceptions side by side and the difference runs through every element of the game:
+The oracle appeared once before in this book, as a structural diagnosis in [Minimal and Maximal Agents](../01-physics-of-agency/05-minimal-and-maximal-agents.md): strip embeddedness from an agent and the result is an oracle — a system that computes over the world but never acts within it. Musk's definition selects for exactly that amputation. Set the two conceptions side by side and the difference runs through every element of the game:
 
 | Feature | Game-Based Intelligence (Axio) | Prediction-Based Definition |
 |---|---|---|
@@ -84,7 +88,9 @@ There is a final move to make, and it guards the definition against its own succ
 
 This is why the rival theories of intelligence correlate so stubbornly without converging. Cognitive science, philosophy, neuroscience, and AI research have each staked a claim: intelligence is predictive inference; it is goal-directed problem-solving; it is an adaptation for evolutionary fitness; it is an organ of social coordination. Each theory is compelling and each is incomplete, because each has fixed its instruments on a different region of the same enormous object.
 
-The right lens here is Timothy Morton's concept of a **hyperobject**: an entity so vast, distributed, and multidimensional that it cannot be fully grasped from any single perspective — climate is the canonical example. Intelligence matches the description point for point:
+The right lens here is the philosopher Timothy Morton's concept of a **hyperobject**[^morton]: an entity so vast, distributed, and multidimensional that it cannot be fully grasped from any single perspective — climate is the canonical example. Intelligence fits the idea well, on five counts of my own:
+
+[^morton]: Timothy Morton, *Hyperobjects: Philosophy and Ecology after the End of the World*, University of Minnesota Press, 2013.
 
 - **High dimensionality.** It integrates cognition, perception, emotion, computation, and social interaction.
 - **Non-locality.** It is distributed across brains, bodies, environments, and cultural systems — no skull contains it.

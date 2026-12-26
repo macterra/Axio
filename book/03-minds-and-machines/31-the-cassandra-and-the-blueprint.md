@@ -11,15 +11,23 @@ sources:
 
 At a Foresight Institute conference in California, circa 2001, I was one of five people in the room for Eliezer Yudkowsky's first public talk. Five. The man who would become Silicon Valley's most famous prophet of AI doom, whose arguments would shape Musk and Altman and DeepMind and seed the entire AI-safety discourse, gave his debut to an audience that would fit in a minivan.
 
-And the proposal he brought was not doom. It was startling in the opposite direction: build a global "Sysop" — an artificial superintelligence with absolute control, acting as a system operator for humanity. The Sysop would enforce safety, prevent rogue AIs, and manage civilization from above. Alignment solved by coronation.
+And the proposal he brought was not doom. It was startling in the opposite direction: build a global "Sysop"[^sysop] — an artificial superintelligence with absolute control, acting as a system operator for humanity. The Sysop would enforce safety, prevent rogue AIs, and manage civilization from above. Alignment solved by coronation.
+
+[^sysop]: Yudkowsky also set out the scenario in *Creating Friendly AI*, 2001, “Interlude: Of Transition Guides and Sysops,” https://www.lesswrong.com/tag/creating-friendly-ai.
 
 The mood in the room was both amused and critical. We pushed back hard, but in a spirit of fun. Even in embryo, the authoritarian implications were glaring: a benevolent dictator is still a dictator, even if it runs on silicon. We challenged him on whether such a scheme was desirable, let alone feasible. The exchange was lively and respectful — exactly the kind of constructive skepticism the Extropian and Foresight cultures prized, and exactly the milieu from which so much of the modern AI world would later emerge ([The Extropian Crucible](36-the-future-is-extropian.md) tells that fuller history from the inside).
 
-I keep returning to that room because of what happened over the next quarter century. The self-taught wunderkind from the Extropians orbit became the prophet of "Friendly AI," and then the fatalist of *If Anyone Builds It, Everyone Dies*, urging a global ban on superintelligence and insisting with near-certainty that AI development means human extinction. That public arc is accurately told, and I do not dispute the outline. But having been there at the beginning, I can see two things in it that the standard telling misses. The first is structural: what decades of doom argument actually *did* to the world. The second is diagnostic: what the first answer and the last answer have in common.
+I keep returning to that room because of what happened over the next quarter century. The self-taught wunderkind from the Extropians orbit became the prophet of "Friendly AI," and then the fatalist of *If Anyone Builds It, Everyone Dies*, written with Nate Soares,[^doom-book] urging a global ban on superintelligence and insisting with near-certainty that AI development means human extinction. A 2025 *New York Times* profile tells that public arc accurately,[^nyt-profile] and I do not dispute the outline. But having been there at the beginning, I can see two things in it that the standard telling misses. The first is structural: what decades of doom argument actually *did* to the world. The second is diagnostic: what the first answer and the last answer have in common.
+
+[^doom-book]: Eliezer Yudkowsky and Nate Soares, *If Anyone Builds It, Everyone Dies*, Goodreads, https://www.goodreads.com/book/show/228646231-if-anyone-builds-it-everyone-dies.
+
+[^nyt-profile]: *The New York Times*, September 12, 2025, https://www.nytimes.com/2025/09/12/technology/ai-eliezer-yudkowsky-book.html.
 
 ## The Torment Nexus
 
-The "Torment Nexus" began as a joke — a satirical trope about a sci-fi author who writes a cautionary tale about a device that destroys the world, only for a tech company to announce: *"At long last, we have created the Torment Nexus from classic sci-fi novel Don't Create The Torment Nexus."*
+The "Torment Nexus" began as a joke posted on Twitter in November 2021 by Alex Blechman, a writer for *The Onion*.[^torment-nexus] A sci-fi author explains, *"In my book I invented the Torment Nexus as a cautionary tale,"* and a tech company announces: *"At long last, we have created the Torment Nexus from classic sci-fi novel Don't Create The Torment Nexus."*
+
+[^torment-nexus]: *Quote Investigator*, January 14, 2025, https://quoteinvestigator.com/?p=447502.
 
 It was meant to dramatize a moral absurdity. Instead, it described a mechanism. Warn people not to build a dangerous technology, and the warning itself becomes proof that the technology is possible, valuable, and powerful. The blueprint survives; the taboo dissolves. Civilizations are often shaped by the warnings they ignore, but they are defined by the warnings they misinterpret.
 
