@@ -35,6 +35,7 @@ This makes your archive completely self-contained and independent of Substack's 
 ## Directory Structure
 
 - `posts/` - Original HTML files from Substack export (not published to site)
+- `memeplex/` - DIDs of Memeplex imports from outside the blog; `artx_machina-dids.json` maps @artx_machina tweet IDs to their posts, and the first tweet of each thread to its collection
 - `book/` - Markdown source for *The Architecture of Agency* (manifest, catalog, volume/chapter files) — built into `docs/book/`; see `plans/book-roadmap.md`
 - `docs/` - Built site for GitHub Pages (auto-generated)
   - `docs/index.html` - Main landing page with search functionality
