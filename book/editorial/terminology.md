@@ -747,7 +747,7 @@ The pursuit or experience of self-transcendence, depth, unity, and orientation t
 
 ### Semantic meaning
 
-Interpreted aboutness: a sign, representation, state, or practice stands for something to an interpretant within a use, causal history, or inferential system.
+Interpreted aboutness: a sign, representation, state, or practice stands for something to an interpreter within a use, causal history, or inferential system.
 
 **Canonical home:** Volume 3, Chapter 5.
 

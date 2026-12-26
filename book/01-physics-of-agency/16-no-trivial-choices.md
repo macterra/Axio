@@ -17,7 +17,9 @@ This chapter argues for a narrower correction. Tiny differences can sometimes am
 
 ## The Rubber-Band Model
 
-The intuition worth naming before killing: call it the rubber-band model of history. Michael Shermer holds it explicitly, and most people hold it implicitly. On this model, history has a shape — broad currents of economics, demography, technology, geography — and small perturbations stretch it briefly before it snaps back. Delay a battle by a day, and the war ends the same way. Swap one inventor for another, and the lightbulb arrives on schedule. Contingency is real but *local*: it jiggles the details while the equilibrium reasserts itself. On the rubber-band model, Drake's fog is a genuine fork, but forks like it are scarce — most of the fog on most of the days changed nothing.
+The intuition worth naming before killing: call it the rubber-band model of history. Michael Shermer, who interviewed Klaas on his podcast, seems to hold it implicitly, as most people do.[^shermer] On this model, history has a shape — broad currents of economics, demography, technology, geography — and small perturbations stretch it briefly before it snaps back. Delay a battle by a day, and the war ends the same way. Swap one inventor for another, and the lightbulb arrives on schedule. Contingency is real but *local*: it jiggles the details while the equilibrium reasserts itself. On the rubber-band model, Drake's fog is a genuine fork, but forks like it are scarce — most of the fog on most of the days changed nothing.
+
+[^shermer]: *The Michael Shermer Show*, no. 400, with Brian Klaas, January 27, 2024, https://www.youtube.com/watch?v=0bgLfFI5Akc.
 
 The model has obvious appeal. It matches how the world *feels*: I switched the song before leaving the house this morning, and the world looks exactly as it would have looked otherwise. It also flatters our moral bookkeeping, which reserves seriousness for the big decisions — careers, marriages, votes — and writes the rest off as noise.
 

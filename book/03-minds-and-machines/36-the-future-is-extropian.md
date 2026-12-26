@@ -41,7 +41,7 @@ Listing the figures is not nostalgia; it is historiography. These are the indivi
 
 **Eric Drexler** — the nanotech prophet. Laid the intellectual groundwork for molecular manufacturing and long-term technological forecasting.
 
-**Robin Hanson** — the economic radical. Father of prediction markets, originator of AGI takeoff economics, architect of em economics.
+**Robin Hanson** — the economic radical. Pioneer of prediction markets, originator of AGI takeoff economics, architect of em economics.
 
 **Nick Bostrom** — the philosopher of the deep future. Took Extropian intuition, formalized it, and built existential risk studies.
 

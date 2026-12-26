@@ -11,7 +11,7 @@ sources:
 
 Open any airport bookshop and you will find Stoicism repackaged as a productivity supplement. The pitch is always the same: some things are up to you, others are not, so stop wasting energy on the others and you will be calmer, tougher, more effective. Epictetus gets quoted, Marcus Aurelius gets quoted, and the reader walks away with a single mental move — the dichotomy of control — and the impression that this move is the whole of the philosophy.
 
-It is not. The dichotomy of control is the doorway, not the house. Reducing Stoicism to it is what the Stoic philosopher Gregory Lopez calls "freshman-level Stoicism":[^lopez-stoicism] a real insight amputated from the ethical structure that gave it meaning. Before I can say what Stoicism gets right — and it gets a great deal right — I have to rescue it from its own fans. And once it is rescued, I have to say plainly where even the rich version falls short, because the shortfall is not incidental. It is structural, and it is exactly the gap the rest of this volume exists to fill.
+It is not. The dichotomy of control is the doorway, not the house. Gregory Lopez, co-author of *A Handbook for New Stoics*, says that people who reduce Stoicism to it have stopped at the “freshman level.”[^lopez-stoicism] What they have is a real insight amputated from the ethical structure that gave it meaning. Before I can say what Stoicism gets right — and it gets a great deal right — I have to rescue it from its own fans. And once it is rescued, I have to say plainly where even the rich version falls short, because the shortfall is not incidental. It is structural, and it is exactly the gap the rest of this volume exists to fill.
 
 ## Past the Freshman Course
 
@@ -75,4 +75,4 @@ That dimension is what [Phosphorism](../05-value-and-ethics/06-phosphorism.md) i
 
 The deepest question the Stoic cannot answer — *what, in the end, is worth wanting?* — turns out to bottom out not in physics or in duty but in [beauty](11-ultimate-beauty.md), and that is where this volume is going. Stoicism gets you to the threshold undefeated. It does not walk you through the door. For that you need a philosophy of what is on the other side.
 
-[^lopez-stoicism]: Gregory Lopez, “The rival philosophies to Stoicism that you’ve never heard about,” *Clearer Thinking* podcast, https://podcast.clearerthinking.org/episode/267/greg-lopez-the-rival-philosophies-to-stoicism-that-you-ve-never-heard-about/.
+[^lopez-stoicism]: Gregory Lopez, “The rival philosophies to Stoicism that you’ve never heard about,” interview by Spencer Greenberg, *Clearer Thinking* podcast, episode 267, June 19, 2025, https://podcast.clearerthinking.org/episode/267/greg-lopez-the-rival-philosophies-to-stoicism-that-you-ve-never-heard-about/.

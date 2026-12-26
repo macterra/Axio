@@ -16,7 +16,9 @@ That exchange, multiplied by thousands, is the practice this part of the volume 
 
 ## The Practice
 
-Dialectic is the oldest technology for improving ideas. Plato's dialogues test a thesis by interrogation until its hidden commitments surface; Hegel's method drives thought forward through thesis, antithesis, and synthesis. The core of both is the same discipline: clarity and precision are not achieved in a single act of composition. They emerge through structured, iterative dialogue in which claims are stated, challenged, and reformulated — assumptions made explicit, inconsistencies exposed, vague intuitions forced into articulate form.
+Dialectic is the oldest technology for improving ideas. Plato's dialogues test a thesis by interrogation until its hidden commitments surface; Hegel's method drives thought forward through contradiction, in a movement usually summarized, though not by Hegel, as thesis, antithesis, and synthesis.[^dialectic] The core of both is the same discipline: clarity and precision are not achieved in a single act of composition. They emerge through structured, iterative dialogue in which claims are stated, challenged, and reformulated — assumptions made explicit, inconsistencies exposed, vague intuitions forced into articulate form.
+
+[^dialectic]: “Dialectic,” *Wikipedia*, https://en.wikipedia.org/wiki/Dialectic.
 
 Large language models turn out to be extraordinarily good at supplying the other half of that dialogue. The practice I adopted has four movements, and they repeat in cycles:
 

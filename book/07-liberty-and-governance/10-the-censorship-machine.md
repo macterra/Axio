@@ -13,13 +13,17 @@ sources:
 
 A British local paper, BirminghamLive, ran a headline worth reading slowly: "Man jailed over possession of 'extreme' music." Its subheading noted more than two thousand records.
 
-A man was imprisoned for owning recordings — not for a threat, plot, or incitement, but for possessing music classified as dangerous. The headline appeared as an ordinary court report, and the country continued to understand itself as a liberal democracy.
+The man was Norbert Gyurcsik, and there was more to the case than the headline said.[^gyurcsik] He pleaded guilty to one count of distributing recordings and two counts of possessing them. The recordings were “intended to incite racial hatred,” he had bought and sold them across the UK and Europe, reportedly earning more than £200,000, and he was sentenced to forty months. He was a dealer, and the possession offence in British law requires a view to distributing or playing the material.
+
+[^gyurcsik]: “Hate music peddler jailed for three years,” *Searchlight*, November 28, 2025, https://searchlightmagazine.com/2025/11/hate-music-peddler-jailed-for-three-years; on possession, *Public Order Act 1986*, section 23, https://www.legislation.gov.uk/ukpga/1986/64/section/23.
+
+I still think the case belongs here. The goods were songs. Two of the three counts were for possession, and all three were about what the recordings might stir up in a listener. None was for a threat, a plot, or a part in an attack. The headline presented possession of music as the crime, it appeared as an ordinary court report, and the country continued to understand itself as a liberal democracy.
 
 That is the problem. Liberal democracies erode when interpretive machinery misclassifies symbolic patterns as operational threats. The British cases expose a general failure mode: false premises about harm and agency, followed consistently through bureaucracy, can produce cognitive regulation without a coup.
 
 ## Three Category Errors
 
-The first error treats expression as latent action: joke as signal, song as manifesto, book as plan. Once patterns are treated as agency, the collector becomes a threat vector caught early.
+The first error treats expression as latent action: joke as signal, song as manifesto, book as plan. Once patterns are treated as agency, a stock of records becomes an attack caught early.
 
 The second substitutes offense, ideological tension, or emotional disturbance for [harm](../05-value-and-ethics/09-what-counts-as-harm.md). Offensive speech then becomes assault, dangerous ideas become preparation, and preemption becomes obligatory. The category expands by turning difficulty into an agency violation.
 
@@ -35,7 +39,7 @@ The result is soft totalitarianism: constraint normalized through protocols, ref
 
 A liberal order therefore depends on maintaining the boundary between expressive patterns and interventions by agents. Regulatory escalation is the consequence of letting that classification error propagate.
 
-[Where Speech Ends](09-where-speech-ends.md) owns the alternative: classify an utterance by demonstrated causal function, not sentiment or predicted risk. Records, books, and memes remain expression. A risk score attached to a symbol replaces every rung of the causal ladder with prediction and collapses it into a dragnet. Criminalizing possession then injures both possessor and [listener](08-the-listeners-right.md) by warping the informational substrate of deliberation.
+[Where Speech Ends](09-where-speech-ends.md) owns the alternative: classify an utterance by demonstrated causal function, not sentiment or predicted risk. Records, books, and memes remain expression. A risk score attached to a symbol replaces every rung of the causal ladder with prediction and collapses it into a dragnet. Criminalizing the possession or sale of recordings then injures both the owner and the [listener](08-the-listeners-right.md) by warping the informational substrate of deliberation.
 
 ## Not Up for Debate
 
@@ -53,16 +57,20 @@ Debate is a violence-reduction technology: it channels conflict into argument an
 
 ## The Game-Theoretic Temptation
 
-Three responses recur. *Purists* make free speech overriding. *Partisans* protect allies only. *Game theoreticians* answer censorship with proportional retaliatory censorship, hoping reciprocal deterrence stabilizes open discourse.
+The pseudonymous writer Gummi sorts the free-speech coalition into three factions.[^gummi] *Purists* make free speech overriding. *Partisans* protect allies only. *Game theoreticians*, Gummi's own camp, answer censorship with proportional retaliatory censorship, hoping reciprocal deterrence stabilizes open discourse.
 
-The strategic view starts from a truth: asymmetric tolerance is exploitable. But retaliation patrols neither the coercion boundary nor the separate delegated-violence boundary. It normalizes suppression, each act justifies the next, and equilibrium becomes spiral. "Censor them now so they respect speech later" is partisan logic in strategic vocabulary.
+[^gummi]: Gummi (@gummibear737), post on X, September 19, 2025, https://x.com/gummibear737/status/1969019043207118849.
+
+Gummi proposes “calibrated tit-for-tat, where violations trigger proportional responses,” such as boycotts, firings, and regulatory nudges, and says of it, “This isn’t vengeance; it’s vaccination.” The view starts from a truth: asymmetric tolerance is exploitable. But tit-for-tat stabilizes cooperation only when both sides agree on what counts as a violation and what counts as a proportional reply, and in a fight over speech they agree on neither. Each side sees its own act as the reply and the other's as the violation. Retaliation then normalizes suppression, each act justifies the next, and equilibrium becomes spiral. Nor does it patrol the coercion boundary or the separate delegated-violence boundary, which are the ones that matter.
 
 The alternative is transparent exposure: make censorship visible and answer it through evidence, criticism, appeal, and proportionate refusal of association. Identify threats and operational participation precisely rather than conceding suppression as an ordinary political tool.
 
 ## Selective Courage
 
-Clarity, though, has a price, and the machine's last component is the human reluctance to pay it. Consider a standing exhibit from the same country as the headline this chapter opened with. Keir Starmer, as prime minister, declared: "We must all be free to debate openly and freely without fear — there can be no justification for political violence." The words are unimpeachable. Yet, as J.K. Rowling pointed out in reply, Rosie Duffield — an elected MP of his own party — had been warned by police not to attend her own party's conference because of threats from activists enraged by her views on sex and biology. The leadership offered her no protection; she was left isolated and criticized by colleagues for saying inconvenient things. The principle was proclaimed where it was safe and abandoned where it would have cost something.
+Clarity, though, has a price, and the machine's last component is the human reluctance to pay it. Consider a standing exhibit from the same country as the headline this chapter opened with. Keir Starmer, as prime minister, declared: "We must all be free to debate openly and freely without fear — there can be no justification for political violence." The words are unimpeachable. J.K. Rowling replied with the case of Rosie Duffield. In 2021 Duffield was a Labour MP, and Starmer led the party. According to Rowling, police had warned Duffield not to attend Labour's conference because of threats from activists enraged by her views on sex and biology, and the leadership gave her no protection. Duffield's own account at the time was milder: she had discussed the abuse with the Speaker, Labour's chief whip, and local police, and “just thought it was better for everyone if I quietly stayed away.”[^duffield] She left the party in 2024. On either account, an elected member under abuse for her views stayed away from her own party's conference. The principle came easily where it was safe. Where it would have cost something, a member of the party went without it.
 
-A principle applied only when convenient is a rhetorical shield. A party that cannot protect internal dissenters from intimidation abandons debate in practice. The category errors supply the license, bureaucracy the motion, and selective courage the personnel. Leadership is tested when the attack comes from one's own supporters.
+[^duffield]: “Labour MP Rosie Duffield to skip party's conference ‘due to threats,’” *Yahoo News UK*, September 19, 2021, https://uk.news.yahoo.com/labour-mp-rosie-duffield-skip-164300580.html.
 
-Watch how a liberal order treats symbolic artifacts. Jailing a person for a record collection accepts the premises needed to police thought. The path back rejects three confusions — expression is not latent action, offense is not harm, prevention is not justification — keeps policy debatable, refuses retaliation, and applies the principle when it costs. [Civilizational Infrastructure](11-civilizational-infrastructure.md) turns that discipline into design.
+A principle applied only when convenient is a rhetorical shield. A party whose dissenters stay home for fear of intimidation has abandoned debate in practice. The category errors supply the license, bureaucracy the motion, and selective courage the personnel. Leadership is tested when the attack comes from one's own supporters.
+
+Watch how a liberal order treats symbolic artifacts. Jailing a person for what is on his records, whether he keeps them or sells them, accepts the premises needed to police thought. The path back rejects three confusions — expression is not latent action, offense is not harm, prevention is not justification — keeps policy debatable, refuses retaliation, and applies the principle when it costs. [Civilizational Infrastructure](11-civilizational-infrastructure.md) turns that discipline into design.

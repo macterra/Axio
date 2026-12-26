@@ -21,7 +21,7 @@ Forged does not mean arbitrary. A sword and a shackle are forged too. This chapt
 
 A justified moral claim can precede its protection, but no boundary remains stable without resistance. Enforcement may be personal, social, or institutional and may use persuasion, coordination, refusal, threat, or force. Each mechanism needs its own classification and justification. The claim and its reciprocal principle make a candidate right; embodiment makes it effective.
 
-Patri Friedman's compression — "there are no rights, only mechanisms"[^friedman-mechanisms] — captures the need for rules, detection, enforcement, and consequence. It cannot distinguish a rights regime from well-mechanized slavery, apartheid, or tyranny. A standard beyond effectiveness is required even to ask whether the mechanism is just.
+Patri Friedman, a co-founder of the Seasteading Institute, puts it this way: “To a first approximation, there are no rights, only mechanisms.”[^friedman-mechanisms] The line captures the need for rules, detection, enforcement, and consequence. Taken alone, it cannot distinguish a rights regime from well-mechanized slavery, apartheid, or tyranny. Friedman does not leave it alone. The post goes on to say that some outcomes of mechanisms, “like life, property,” are “pretty universally desirable & achievable and map decently onto what people think of as natural rights.” That supplies a standard beyond effectiveness, and one is needed even to ask whether a mechanism is just. Mine is reciprocity rather than wide desirability, because a majority can desire what it takes from a minority.
 
 [^friedman-mechanisms]: Patri Friedman (@patrissimo), post on X, September 2025, https://x.com/patrissimo/status/1964773590731296777.
 

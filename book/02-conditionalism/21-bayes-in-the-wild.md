@@ -23,7 +23,7 @@ This matters because it sets the terms of success. We are not trying to discover
 
 ## The Current Evidential Baseline
 
-The World Health Organization's Scientific Advisory Group for the Origins of Novel Pathogens reported in June 2025 that all major hypotheses remained on the table because essential data had not been provided. SAGO judged that the weight of the evidence it could review suggested zoonotic spillover, while emphasizing that the animal source and transmission chain had not been established. Crucially, it also said that it could not assess a laboratory-biosafety breach because the necessary laboratory records and source materials were unavailable. That is SAGO's assessment of an incomplete public record, not an authority the book asks readers to trust in place of evidence. See the WHO summary and SAGO report[^who-sago].
+The World Health Organization's Scientific Advisory Group for the Origins of Novel Pathogens reported in June 2025 that essential data had not been provided, and the organization's Director-General said that all hypotheses must remain on the table. SAGO judged that the weight of the evidence it could review suggested zoonotic spillover, while emphasizing that the animal source and transmission chain had not been established. Crucially, it also said that a laboratory incident could be neither confirmed nor ruled out, because the necessary laboratory records and source materials were unavailable. That is SAGO's assessment of an incomplete public record, not an authority the book asks readers to trust in place of evidence. See the WHO summary[^who-sago] and SAGO's report[^sago].
 
 The record changed again on June 18, 2026. Director of National Intelligence Tulsi Gabbard released communications, analytic material, and whistleblower allegations while asserting that U.S.-funded WIV research caused the pandemic and that earlier intelligence assessments had been manipulated. That release is too consequential to omit, especially because it challenges the independence of some evidence previously presented as consensus. But the press release is an attributed institutional claim, not by itself a documented precursor-virus chain or a coordinated analytic estimate. Its underlying materials require claim-by-claim review: what do they establish about funding, influence on analysis, WIV capabilities, a specific pre-pandemic virus, and an actual accident? See the ODNI release[^odni-release] and its document index[^odni-index].
 
@@ -41,7 +41,7 @@ The old ledger compressed the dispute into *natural* versus *laboratory-associat
 
 The last claim is normally a subset of engineered laboratory origin. It appears as a separate cell here only because $H_E$ has been defined to exclude it; otherwise adding probabilities for $H_E$ and $H_D$ would double-count. The partition also makes evidential work visible. WIV's location and research program bear on all three research-associated pathways. A detectable engineering signature bears more strongly on $H_E$ and $H_D$ than on $H_C$ or $H_A$. The DEFUSE proposal and questions about whether related work proceeded bear especially on $H_D$. Market clustering and susceptible-animal material bear most directly on $H_Z$, while leaving open whether the market amplified an infection introduced by another route.
 
-The specific $H_D$ allegation appears in an August 2021 memo preserved in the Department of Defense FOIA reading room[^dod-memo]. Official hosting verifies that the memo exists and made the allegation; it does not verify the allegation. The public DEFUSE proposal[^defuse] and its DARPA rejection document[^darpa-rejection] establish that closely relevant work was proposed and not funded by DARPA. They do not, without further records, establish that the proposed work proceeded elsewhere or produced SARS-CoV-2. That gap is exactly why $H_D$ must not inherit the full probability assigned to broader laboratory association.
+The specific $H_D$ allegation appears in an August 2021 memo preserved in the Department of Defense FOIA reading room[^dod-memo]. Official hosting verifies that the memo exists and made the allegation; it does not verify the allegation. The public DEFUSE proposal[^defuse] and a summary of DARPA's rejection, published by the group DRASTIC,[^darpa-rejection] indicate that closely relevant work was proposed and not funded by DARPA. They do not, without further records, establish that the proposed work proceeded elsewhere or produced SARS-CoV-2. That gap is exactly why $H_D$ must not inherit the full probability assigned to broader laboratory association.
 
 ## Reconstructing the Earlier Prior
 
@@ -105,6 +105,8 @@ I do not assign a replacement point estimate here. The public record contains su
 
 [^who-sago]: World Health Organization, “WHO Scientific Advisory Group issues report on origins of COVID-19,” June 2025, https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19.
 
+[^sago]: SAGO, *Independent assessment of the origins of SARS-CoV-2*, World Health Organization, June 27, 2025, https://www.who.int/publications/m/item/independent-assessment-of-the-origins-of-sars-cov-2-from-the-scientific-advisory-group-for-the-origins-of-novel-pathogens.
+
 [^odni-release]: Office of the Director of National Intelligence, COVID-19 origins release, June 2026, https://www.odni.gov/index.php/newsroom/press-releases/press-releases-2026/4166-pr-11-26.
 
 [^odni-index]: Office of the Director of National Intelligence, COVID-19 release document index, June 2026, https://www.odni.gov/files/documents/Newsroom/Reports%20and%20Pubs/COVID-19_Release_DNI_Gabbard_6-18_Index.pdf.
@@ -117,4 +119,4 @@ I do not assign a replacement point estimate here. The public record contains su
 
 [^defuse]: EcoHealth Alliance, “Project DEFUSE” proposal, DocumentCloud, https://www.documentcloud.org/documents/21066966-defuse-proposal/.
 
-[^darpa-rejection]: Defense Advanced Research Projects Agency, Project DEFUSE rejection document, https://assets.ctfassets.net/syq3snmxclc9/5OjsrkkXHfuHps6Lek1MO0/5e7a0d86d5d67e8d153555400d9dcd17/defuse-project-rejection-by-darpa.pdf.
+[^darpa-rejection]: DRASTIC, “Rejection of DEFUSE Project Proposal,” https://assets.ctfassets.net/syq3snmxclc9/5OjsrkkXHfuHps6Lek1MO0/5e7a0d86d5d67e8d153555400d9dcd17/defuse-project-rejection-by-darpa.pdf.

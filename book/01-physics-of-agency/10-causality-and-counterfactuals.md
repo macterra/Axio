@@ -58,7 +58,9 @@ A definition earns its keep by what it settles. Here are two questions it settle
 
 ## Do Ideas Move Atoms?
 
-In our brains, do ideas push around atoms, or do the atoms push the ideas? The question sounds like a koan, and centuries of dualist and epiphenomenalist hand-wringing have treated it as one. The inherited premise treats ideas as nonphysical while allowing only physical things to cause physical things. Ideas then become inert passengers unless something spooky is going on.
+Carlos De la Guardia asked on X: “In our brains, do our ideas push around the atoms, or do the atoms push the ideas?”[^delaguardia] The question sounds like a koan, and centuries of dualist and epiphenomenalist hand-wringing have treated it as one. The inherited premise treats ideas as nonphysical while allowing only physical things to cause physical things. Ideas then become inert passengers unless something spooky is going on.
+
+[^delaguardia]: Carlos De la Guardia, post on X, May 26, 2025, https://x.com/dela3499/status/1926871788455137658.
 
 Apply the definition at the right grain. Ideas are higher-level patterns implemented by neural activity. If a matched contrast that preserves the relevant background while changing whether pattern A is instantiated systematically changes the Measure of later neural or behavioral outcome B, then A is causally relevant at that level. The contrast may be experimental, computational, or counterfactual; what matters is that the macrovariable supports stable difference-making rather than merely redescribing the outcome after the fact.
 
@@ -70,7 +72,9 @@ The atomic and semantic descriptions need not compete for one causal slot. They 
 
 ## Probabilities for Things That Don't Happen
 
-The second question is a standing objection to the whole counterfactual program: if causation is predicated on counterfactuals, it cannot be probabilistic, because we cannot assign probabilities to things that don't happen. A probability of an event that never occurs, the objection runs, is a number about nothing.
+The second question comes from an objection by the physicist Sara Imari Walker: “If causation is predicated on counterfactuals, then it cannot be probabilistic: we cannot assign probabilities to things that don’t happen.”[^walker] A probability of an event that never occurs, the objection runs, is a number about nothing.
+
+[^walker]: Sara Imari Walker, post on X, June 2, 2025, https://x.com/Sara_Imari/status/1929406178657997041.
 
 The objection confuses non-actual with measureless. Standard causal models assign probabilities under such contrasts without requiring that every alternative be a concrete world. The QBU offers a stronger ontological reading: alternative decoherent outcomes are components of the quantum state and carry Born Measure. On that reading, “Had Alice not flipped the switch, the lamp would probably still have been off” reports $\mu_V(\text{off}\mid \neg\text{flip}, C, M)$.
 
