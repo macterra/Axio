@@ -1,6 +1,6 @@
 # Reference Restoration 17: Volume 3
 
-Scope: *Minds and Machines*. This file records the medium and low problems from issue #254. No argument changes here.
+Scope: *Minds and Machines*. This file records the medium and low problems from issue #254. The only changes to arguments are those listed under “Approved by the author.”
 
 Where an entry here disagrees with ledgers 01–16, this one replaces it.
 
@@ -67,16 +67,16 @@ Where an entry here disagrees with ledgers 01–16, this one replaces it.
 - 3.33: Naam offers an estimate, and takes the threshold from Cunningham and colleagues. That bottlenecks accumulate faster than AI relaxes them is the author's inference from Hanson, as is the strongest reply.
 - 3.34: the view that AI should be public property because it is essential is put as one that someone might hold.
 
-## Waiting for the author
+## Approved by the author
 
-Each of these would touch an argument, so the text is unchanged until David McFadzean approves a wording.
+David McFadzean approved these changes on December 26, 2026.
 
-- 3.20: open-endedness is credited to Deutsch and Hall without a source for Hall.
-- 3.21: Grok's answer to Wishart also praised Elon Musk, whose company built it.
-- 3.23: Suleyman says that breaks in the illusion may have to be required by law, so the charge of naivety is unfair.
-- 3.25: “Same tool, opposite outcomes” rests on the 18-person session.
-- 3.27: the man in the suicide case was shot by police after charging at them with a knife, and had been diagnosed with bipolar disorder and schizophrenia.
-- 3.35: Amodei proposes defenses against each risk.
+- 3.20: the open-endedness objection is no longer credited to Hall, as in 1.18.
+- 3.21: adds that Grok's answer to Wishart also praised Elon Musk, whose company built it.
+- 3.23: adds that Suleyman says breaks in the illusion may have to be required by law.
+- 3.25: “Same tool, opposite outcomes” now depends on the 18-person session holding up.
+- 3.27: the man in the case was shot by police, and did not die by suicide as the chapter had said. The chapter keeps its standard for liability and no longer rules on whether OpenAI met it.
+- 3.35: adds that Amodei proposes defenses against each risk.
 
 ## Not checked at the original
 

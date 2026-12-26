@@ -53,7 +53,7 @@ For this book, the construction is a useful compatibility result, not a load-bea
 
 ## Projection, Not Foundation
 
-In Raymond-Robichaud's construction, the universal wavefunction is not the complete noumenal description; additional noumenal structure supplies the model's locality and subsystem individuation. This shows what that construction requires, not that every Everettian ontology is incomplete by theorem.
+In Raymond-Robichaud's construction, the universal wavefunction is not the complete noumenal description; additional noumenal structure supplies the model's locality and subsystem individuation. The paper proves this for any local-realistic model with more than one system. An Everettian can escape it only by giving up locality in the paper's sense.
 
 The construction motivates a question for the QBU: can a universal state plus emergent records supply all the subsystem and Vantage structure agency needs, or is additional ontology required? Raymond-Robichaud's operations have suggestive analogies with the QBU's mappings, but identifying them with ancestry, branching, or Measure would require an explicit formal correspondence not supplied here.
 

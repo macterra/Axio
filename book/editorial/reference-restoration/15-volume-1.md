@@ -1,6 +1,6 @@
 # Reference Restoration 15: Volume 1
 
-Scope: *The Physics of Agency*, the Introduction, and the Glossary. This file records the medium and low problems from issue #254. No argument changes here. Three passages that need the author's approval are listed at the end.
+Scope: *The Physics of Agency*, the Introduction, and the Glossary. This file records the medium and low problems from issue #254. The only changes to arguments are the three listed at the end, which the author approved.
 
 Where an entry here disagrees with ledgers 01–14, this one replaces it.
 
@@ -44,11 +44,13 @@ Where an entry here disagrees with ledgers 01–14, this one replaces it.
 - 1.26: the CTMU page is a community page, not Langan's own text. Robin Hanson's reply was to Charles Murray's post.
 - 1.26: the argument against computability uses theorems of Gödel, Tarski, and Chaitin, and is credited to its authors.
 
-## Waiting for the author
+## Approved by the author
 
-- 1.7: whether the occupancy measure “can only count.”
-- 1.12: what Raymond-Robichaud's paper proves about the universal wavefunction.
-- 1.18: which critics hold the open-endedness objection.
+David McFadzean approved these changes on December 26, 2026.
+
+- 1.7: the text no longer says only that the occupancy measure can count. It adds what the paper's authors show about giving up options for another agent.
+- 1.12: states what Raymond-Robichaud's paper proves about the universal wavefunction.
+- 1.18: the open-endedness objection is no longer credited to Hall. Deutsch is credited with doubting that artificial evolution has ever created knowledge.
 
 ## Not checked at the original
 
