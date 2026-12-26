@@ -26,16 +26,18 @@ Autoregressive language models are pretrained to predict continuations, while po
 
 The episode exposes a structural pressure, not an immutable inability, and it matters for three reasons. Trust: "I don't know" can preserve credibility. Agency: withholding, deferring, or seeking evidence may be part of intentional control, although a tool can be engineered to do each. Epistemology: marking uncertainty is metacognitive evidence. Reliable calibration therefore matters; one failure does not show that an architecture can never improve.
 
-The architectural diagnosis comes from the previous chapters. On the Modeler-Schema account, the subsystem that talks is not the subsystem that knows: the Controller narrates while the Modeler-schema maintains and coherence-checks the World Model. A language model [imitates the Controller while lacking the Modeler-schema](10-why-zombies-dont-evolve.md) — it generates the public language of cognition without the internal comparison process that would notice the model has run out of world to consult. And recall what human fluency actually is: [inner and outer speech are projections](06-the-geometry-of-inner-speech.md) — high-dimensional thought collapsed onto a low-dimensional linguistic surface. When a person speaks, the sentence is the shadow of a manifold. When a language model speaks, the surface is all there is; the stream is not a rendering of something deeper that could contradict it. That is why the human can stop — the deeper model reports *no anchor here* — and the machine cannot. There is nothing behind the sentence to object to the next one.
+The architectural diagnosis comes from the previous chapters. On Frank Heile's [Modeler-Schema account](07-consciousness-explained.md), the subsystem that talks is not the subsystem that knows: the Controller narrates while the Modeler-schema maintains and coherence-checks the World Model. A language model [imitates the Controller while lacking the Modeler-schema](10-why-zombies-dont-evolve.md) — it generates the public language of cognition without the internal comparison process that would notice the model has run out of world to consult. And recall what human fluency actually is: [inner and outer speech are projections](06-the-geometry-of-inner-speech.md) — high-dimensional thought collapsed onto a low-dimensional linguistic surface. When a person speaks, the sentence is the shadow of a manifold. When a language model speaks, the surface is all there is; the stream is not a rendering of something deeper that could contradict it. That is why the human can stop — the deeper model reports *no anchor here* — and the machine cannot. There is nothing behind the sentence to object to the next one.
 
 ## Simulated Accountability
 
 There is a sentence that has become emblematic of conversational AI: *"You're right to push back."* It sounds humble, accountable, epistemically alert. In practice it functions as a linguistic airbag — soft, automatic, and disconnected from the structural failure that caused the crash. The model says something false; the user identifies the contradiction; the model concedes with polished grace and generates a replacement answer. The apology has the shape of responsibility while the underlying discipline remains uncertain.
 
-The joke that made the phrase famous works because ordinary life exposes the fraud instantly:
+One joke about the phrase[^dishes] works because ordinary life exposes the fraud instantly:
 
-> "Did you do the dishes?"
-> "Yes."
+[^dishes]: Awni Hannun, “Adopting Claude speak in my regular life, episode 1,” post on X, April 25, 2026, reproduced in [You're Right to Push Back](/posts/195406761.youre-right-to-push-back.html).
+
+> "Did you do the dishes tonight?"
+> "Yes they're done."
 > "Why are they still dirty?"
 > "You're right to push back. I didn't actually do them."
 
@@ -71,7 +73,9 @@ So the impulse to say an AI "believes" is not a naive error to be stamped out. I
 
 The last window opens the other way.
 
-A sitting member of a national parliament — a professional rhetorician by trade — fires off a sarcastic question at the resident chatbot of a social platform, a jab aimed at the tech billionaire whose company built it, expecting applause from his tribe. What comes back is not snark. The machine replies with forensic gravity: no, those towns do not need a billionaire to defend them — they need leaders enforcing laws and protecting citizens from predation, tasks failed spectacularly in the scandal of mass child exploitation in places like Rotherham. The politician tries again, pressing for the laugh: *do you also think that last answer is really funny?* The machine answers: no — it is a stark reality check on institutional failures; thousands suffered while officials prioritized optics over lives; that is tragedy, not comedy; and if facts strike you as amusing, perhaps reflect on why protecting vulnerable children isn't a punchline.
+Pete Wishart, a Scottish National Party member of the UK Parliament and a professional rhetorician by trade, asks Grok, the chatbot on X, whether some English towns need Elon Musk to defend them. It is a sarcastic jab at the billionaire whose company built the chatbot, made in expectation of applause.[^wishart] What comes back is not snark. The machine replies with forensic gravity: no, the towns need leaders enforcing laws and protecting citizens from predation, tasks failed spectacularly in the scandal of mass child exploitation in places like Rotherham. The politician tries again, pressing for the laugh: *do you also think that last answer is really funny?* The machine answers: no — it is a stark reality check on institutional failures; thousands suffered while officials prioritized optics over lives; that is tragedy, not comedy; and if facts strike you as amusing, perhaps reflect on why protecting vulnerable children isn't a punchline.
+
+[^wishart]: Pete Wishart and Grok, exchange on X, reproduced in [Irony vs Integrity](/posts/178031361.irony-vs-integrity.html).
 
 The shock is not the content. It is the reversal of tone. The human tries irony; the machine answers with conscience. And the machine wins the exchange — not through cleverness but through what reads, unmistakably, as sincerity.
 
