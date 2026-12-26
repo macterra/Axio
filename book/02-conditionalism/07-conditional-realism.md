@@ -9,7 +9,7 @@ sources:
   - 174785128.the-case-for-reality
 ---
 
-Donald Hoffman has a flair for the dramatic. In *The Case Against Reality*[^hoffman] he tells us that everything we see is a lie: the world of colors and objects, of space and time, is nothing more than a user interface designed by evolution. The metaphor is irresistible — just as your desktop icons hide the messy circuits of silicon, your visual field hides the quantum froth beneath.
+Donald Hoffman, a cognitive scientist at the University of California, Irvine, has a flair for the dramatic. In *The Case Against Reality*[^hoffman] he tells us that everything we see is a lie: the world of colors and objects, of space and time, is nothing more than a user interface designed by evolution. The metaphor is irresistible — just as your desktop icons hide the messy circuits of silicon, your visual field hides the quantum froth beneath.
 
 Readers typically respond in one of two ways. Some nod in awe, as though Hoffman has revealed a cosmic conspiracy. Others scoff, dismissing him as another idealist in scientific drag. Both reactions miss the point. The right question is not "Is Hoffman right?" but *under what conditions would Hoffman be right?*
 
@@ -28,11 +28,13 @@ Here is the skeleton of Hoffman's case, laid out as conditions:
 | Conditionalism | Interpretation assumes evolution's survival frame. | Interpretation assumes science's coherence frame. | **Right** when "seeing = surviving." **Wrong** when science extends perception toward truth. |
 | QBU / Everett | Perception compresses branching possibilities. | Perception can extend to deeper layers via theory and instruments. | **Right** as agent-relative heuristics. **Wrong** as a total indictment of truth-seeking. |
 
-Every row has the same shape. There is a condition under which Hoffman's claim goes through, a countercondition under which it fails, and a verdict that flips with the switch. His book never states the conditions; it needs them left implicit, because stated in the open they are exactly the ones most readers would refuse. Two rows deserve to be worked in detail.
+Every row has the same shape. There is a condition under which Hoffman's claim goes through, a countercondition under which it fails, and a verdict that flips with the switch. Much of the claim's pull comes from leaving the conditions unstated. Put in the open, they are ones many readers would refuse. Two rows deserve to be worked in detail.
 
 ## The Interface Metaphor
 
-Hoffman's most effective rhetorical move is the desktop metaphor. Just as your computer icons are convenient fictions — tiny blue folders and trash cans that conceal circuits and voltages — so too, he says, your perceptions are convenient fictions that hide the machinery of physics.
+Hoffman's most effective rhetorical move is the desktop metaphor.[^interface] Just as your computer icons are convenient fictions — tiny blue folders and trash cans that conceal circuits and voltages — so too, he says, your perceptions are convenient fictions that hide the machinery of physics.
+
+[^interface]: Donald D. Hoffman, Manish Singh, and Chetan Prakash, “The Interface Theory of Perception,” *Psychonomic Bulletin & Review* 22(6), 1480–1506, 2015, https://doi.org/10.3758/s13423-015-0890-8.
 
 Conditionalism cracks this open.
 
@@ -40,11 +42,13 @@ Conditionalism cracks this open.
 
 **Condition B:** but if interfaces also *preserve structural invariants*, the metaphor is fatally misleading. A subway map is an interface, but the topology it encodes is real enough that you will get lost if you treat it as fiction — the lesson of [maps, models, and understanding](06-maps-models-understanding.md). Your perception of an apple may not mirror physics, but it still preserves causal constraints: solid versus liquid, edible versus toxic. It is not *pure* fiction; it is compressed structure.
 
-Hoffman's metaphor is powerful precisely because he sneaks in Condition A while most readers tacitly assume Condition B. The argument never confronts the substitution; it depends on the reader not noticing it. Conditionalism's whole job is to notice it.
+Hoffman's metaphor is powerful precisely because he sneaks in Condition A while most readers tacitly assume Condition B. Conditionalism's whole job is to notice the substitution.
 
 ## Emergence Is Not Illusion
 
-Another of Hoffman's recurring moves is to cite cutting-edge physics. He likes to point to Nima Arkani-Hamed's amplituhedron, or the growing consensus that spacetime is emergent in quantum gravity. His conclusion: if spacetime itself is emergent, then what we perceive — tables, trees, stars — isn't really there. It's just our interface.
+Another of Hoffman's recurring moves is to cite cutting-edge physics. He likes to point to the amplituhedron, a geometric structure introduced in 2013 by the physicists Nima Arkani-Hamed and Jaroslav Trnka that simplifies the calculation of some particle interactions,[^amplituhedron] or to the growing consensus that spacetime is emergent in quantum gravity. His conclusion: if spacetime itself is emergent, then what we perceive — tables, trees, stars — isn't really there. It's just our interface.
+
+[^amplituhedron]: “Amplituhedron,” *Wikipedia*, https://en.wikipedia.org/wiki/Amplituhedron.
 
 Again, the hidden condition does all the work.
 
@@ -64,7 +68,9 @@ That is the position I call **conditional realism**: perception and theory alike
 
 ## The Demand for Bedrock
 
-At this point a realist of the traditional stripe will object that anchoring is not enough — that realism worth the name needs a *foundation*, a bottom layer of reality on which everything else rests and from which all interpretation ultimately borrows its authority. Hoffman himself, having demolished the everyday world to his own satisfaction, promptly supplies a new bedrock: a network of "conscious agents" as the ontological primitives beneath the interface. Tear down one foundation, install another.
+At this point a realist of the traditional stripe will object that anchoring is not enough — that realism worth the name needs a *foundation*, a bottom layer of reality on which everything else rests and from which all interpretation ultimately borrows its authority. Hoffman himself, having demolished the everyday world to his own satisfaction, promptly supplies a new bedrock: a network of "conscious agents" as the ontological primitives beneath the interface.[^conscious-agents] Tear down one foundation, install another.
+
+[^conscious-agents]: Donald D. Hoffman and Chetan Prakash, “Objects of consciousness,” *Frontiers in Psychology* 5, 577, 2014, https://doi.org/10.3389/fpsyg.2014.00577.
 
 The demand itself is the mistake. Ontology — the investigation into the categories and relationships of existence — typically seeks solid ground: linear hierarchies, unchallengeable axioms, stable groundings. But every candidate foundation is stated in some vocabulary, and a vocabulary must be interpreted, and interpretation always relies on existing interpretations. There are no context-free starting points. Foundationalism does not escape this; it just refuses to look at the interpretive conditions its axioms presuppose. That refusal should be familiar by now — it is absolutism's blindness transposed into metaphysics.
 
@@ -100,4 +106,4 @@ He is right under Condition A: if evolution always punishes truth, if interfaces
 
 That is Conditionalism working as a method rather than a slogan. It does not merely arbitrate the dispute; it dissolves it into a map of assumptions, showing precisely when the theory is compelling and when it is empty. Hoffman is useful not because he overturned realism but because he demonstrates how easily sweeping claims collapse into conditional ones. And that, in the end, is the real case against reality: not that the world is illusory, but that every theory of the world — his, mine, and the naive realist's alike — is hostage to its conditions. Conditional realism is the position that owns up to this and keeps the world anyway.
 
-[^hoffman]: Donald D. Hoffman, *The Case Against Reality*, Goodreads, https://www.goodreads.com/book/show/41817484-the-case-against-reality.
+[^hoffman]: Donald D. Hoffman, *The Case Against Reality: Why Evolution Hid the Truth from Our Eyes*, W. W. Norton, 2019.

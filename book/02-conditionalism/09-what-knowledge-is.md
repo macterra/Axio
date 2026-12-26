@@ -11,7 +11,9 @@ sources:
 
 You glance at the hallway clock, read 4:17, and go on with your day believing it is 4:17. It is, in fact, 4:17. Your belief is true. It is also justified — consulting a clock that has served you faithfully for years is exactly what a responsible epistemic agent does. But the clock stopped last night, at 4:17, and you happened to walk past during the one minute in twelve hours when a dead clock tells the truth.
 
-Do you know what time it is? A simple justified-true-belief analysis appears to say yes, although a true belief acquired by this kind of luck does not look like knowledge. This is the Gettier problem. It has generated sophisticated proposals about safety, sensitivity, defeat, and epistemic luck rather than a single agreed repair. The functional account developed here is another proposal: it puts reliable uncertainty reduction at the center.
+Do you know what time it is? A simple justified-true-belief analysis appears to say yes, although a true belief acquired by this kind of luck does not look like knowledge. This is the Gettier problem, after the philosopher Edmund Gettier.[^gettier] It has generated sophisticated proposals about safety, sensitivity, defeat, and epistemic luck rather than a single agreed repair. The functional account developed here is another proposal: it puts reliable uncertainty reduction at the center.
+
+[^gettier]: Edmund L. Gettier, “Is Justified True Belief Knowledge?” *Analysis* 23(6), 121–123, 1963, https://doi.org/10.1093/analys/23.6.121.
 
 ## The Definition
 
@@ -43,7 +45,9 @@ A definition earns its keep against hard cases. Here are ten, spanning the pedes
 
 **A random guess.** You guess the coin will land heads, and it does. No pattern was exercised; no entropy was reduced in advance — your predictive distribution was exactly as flat after the guess as before. The lucky hit is not knowledge, and the definition never has to consult your feelings of confidence to say so.
 
-**The stopped clock.** The classical Gettier case, dissolved above. Justified true belief without reliability is not knowledge. The other Gettier cases fall the same way, because they are all engineered around the same trick: a truth that arrives by a channel disconnected from the belief's grounds. Disconnected channels have no reliability, and reliability is the criterion.
+**The stopped clock.** The classic Gettier-style case, which goes back to the philosopher Bertrand Russell,[^stopped-clock] dissolved above. Justified true belief without reliability is not knowledge. The other Gettier cases fall the same way, because they are all engineered around the same trick: a truth that arrives by a channel disconnected from the belief's grounds. Disconnected channels have no reliability, and reliability is the criterion.
+
+[^stopped-clock]: “Gettier problem,” *Wikipedia*, https://en.wikipedia.org/wiki/Gettier_problem. The stopped clock is in Russell's *Human Knowledge: Its Scope and Limits* (1948).
 
 **Riding a bicycle.** You cannot state the control law that keeps you upright — countersteering, torque against lean angle — but your nervous system encodes it, and it reduces your uncertainty about staying vertical from guesswork to near-certainty, every ride. Tacit skill is fully paid-up knowledge on this definition, not a poor relation of the propositional kind. Any account on which knowing *that* is real knowledge but knowing *how* is mere habit has the priorities backwards; the cyclist's cerebellum out-predicts the physicist's blackboard on the question that matters, which is what the bicycle will do next.
 

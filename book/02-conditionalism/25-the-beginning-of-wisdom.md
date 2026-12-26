@@ -9,7 +9,11 @@ sources:
   - 176244039.truth-isnt-enough
 ---
 
-Two ancient intuitions about wisdom have lasted because each sees part of the truth. Proverbs locates wisdom in fear of the Lord. Confucian thought locates it in the rectification of names. One emphasizes humility before a higher order; the other emphasizes clarity in description. Each captures something essential. The root lies deeper than either.
+Two ancient intuitions about wisdom have lasted because each sees part of the truth. Proverbs locates wisdom in fear of the Lord.[^proverbs] Confucian thought locates it in the rectification of names.[^analects] One emphasizes humility before a higher order; the other emphasizes clarity in description. Each captures something essential. The root lies deeper than either.
+
+[^proverbs]: Proverbs 9:10, King James Version, https://en.wikisource.org/wiki/Bible_%28King_James%29/Proverbs.
+
+[^analects]: *Analects* 13.3, translated by James Legge, https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects/XIII.
 
 Wisdom begins when an agent becomes answerable to constraint and explicit about frame.
 
@@ -99,9 +103,9 @@ The right formulation, then, is this: the beginning of wisdom is fidelity to con
 
 One discipline remains, and it points outward. Suppose you have done all of the above: made yourself answerable to constraint, made your frame explicit, arrived at something true. You are not finished, because truth alone does not spread.
 
-Richard Bartlett speaks for many students of influence when he calls it the rookie mistake of smart people everywhere: obsessing over truth at the expense of memetic fitness.[^bartlett] The observation is sharp and the prescription is perilous. Factual accuracy and representational adequacy concern how a claim or model answers to its target; memetic fitness concerns how well an idea replicates through social systems. A falsehood can spread faster than a truth, and a truth can die in obscurity. Communication needs both epistemic integrity and forms people can understand and remember.
+In a 2022 post on X, Richard D. Bartlett, a co-founder of the decision-making software Loomio, called it a rookie mistake for smart people everywhere to obsess over truth at the expense of memetic fitness.[^bartlett] The observation is sharp, and the lesson easily drawn from it is perilous. Factual accuracy and representational adequacy concern how a claim or model answers to its target; memetic fitness concerns how well an idea replicates through social systems. A falsehood can spread faster than a truth, and a truth can die in obscurity. Communication needs both epistemic integrity and forms people can understand and remember.
 
-Taken literally, though, the prescription can lead to propaganda. When people come to believe that accuracy and survival are incompatible, they may rationalize deception as necessary. This is a recurring logic of manipulative religious, political, and commercial movements, and it erodes the error-correction mechanisms the volume has defended.
+Taken literally, that lesson can lead to propaganda. When people come to believe that accuracy and survival are incompatible, they may rationalize deception as necessary. This is a recurring logic of manipulative religious, political, and commercial movements, and it erodes the error-correction mechanisms the volume has defended.
 
 There is a kernel worth keeping: truth alone does not guarantee persistence. Information must be transmitted, and transmission depends on packaging — emotion, narrative, rhythm, simplicity. The great communicators of science know this. The goal is not to sacrifice truth for virality but to engineer clarity that carries truth intact: make truth aesthetically contagious, make clarity emotionally satisfying, make rigor narratively elegant. Call it memetic engineering under epistemic constraint — designing ideas to reproduce without mutating into nonsense. If you ignore memetic dynamics, your truths die childless. If you worship memetic dynamics, your culture dies stupid.
 
@@ -109,4 +113,4 @@ The principle that manages the tension has the same shape as everything else in 
 
 This volume opened with a bounded agent — partially informed, fallible, pressed to act, surrounded by other agents — and asked what such an agent must do to keep its beliefs and choices coherent. The answer unfolded chapter by chapter: state your conditions, mediate the world through models you know to be models, hold beliefs as credences and update them under discipline, criticize everything and exempt nothing. All of it comes to a point here. Become answerable to what resists you; be transparent about the conditions under which you claim to know; and when inquiry yields a truth, carry it to others without letting it mutate in your hands. That is the first honest moment. Epistemic responsibility begins there — and everything the later volumes build on it, agency and value and legitimacy alike, begins by being answerable in exactly this way.
 
-[^bartlett]: Richard Bartlett (@RichDecibels), post on X about truth and memetic fitness, https://x.com/RichDecibels/status/1541341588080803840.
+[^bartlett]: Richard D. Bartlett (@RichDecibels), post on X about truth and memetic fitness, June 27, 2022, https://x.com/RichDecibels/status/1541341588080803840.

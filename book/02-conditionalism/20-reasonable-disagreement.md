@@ -15,7 +15,7 @@ A famous theorem says it should be impossible.
 
 ## The Theorem
 
-Robert Aumann proved in 1976 that Bayesian agents with a common prior cannot have different posteriors for the same event when those posteriors are common knowledge.[^aumann] The theorem is static: under its formal information-partition assumptions, the posteriors must already be equal. Dialogue protocols can produce convergence results, but that is additional machinery.
+The game theorist Robert Aumann proved in 1976 that Bayesian agents with a common prior cannot have different posteriors for the same event when those posteriors are common knowledge.[^aumann] The theorem is static: under its formal information-partition assumptions, the posteriors must already be equal. Dialogue protocols can produce convergence results, but that is additional machinery.
 
 The result hinges on two idealizations:
 
