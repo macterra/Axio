@@ -10,7 +10,9 @@ sources:
 
 For most of its history, the problem of evil belonged to theology. The free-will defense answers that genuine agents can choose harm and that eliminating every possibility of evil would eliminate the freedom that makes authorship valuable. Remove the deity and a real design tension remains: institutions can reduce opportunities for intentional harm, yet guarantees require controls strong enough to threaten the authorship they aim to protect. That is an argument about this framework's chosen conception of agency, not a structural theorem proving that every preventive institution destroys freedom.
 
-Here is the secular form of the problem. Against any political philosophy that restricts force to defense — libertarianism is the usual target, and the ethics this volume has built inherits the charge with interest — there stands a familiar objection: the framework may work as law, but it has no way to deal with evil. Harm exists. Some people reliably and deliberately cause it. A philosophy that only draws boundaries around coercion, the objection runs, is evasive about the one thing an ethics is for.
+Here is the secular form of the problem. Against any political philosophy that restricts force to defense — libertarianism is the usual target, and the ethics this volume has built inherits the charge with interest — there stands a familiar objection: the framework may work as law, but it has no way to deal with evil.[^mcardle] Harm exists. Some people reliably and deliberately cause it. A philosophy that only draws boundaries around coercion, the objection runs, is evasive about the one thing an ethics is for.
+
+[^mcardle]: Angela McArdle (@RealAngelaMc), a former chair of the Libertarian National Committee, X, January 17, 2026, https://x.com/RealAngelaMc/status/2012627922557837707.
 
 The objection is not wrong about evil. It is wrong about systems. The issue is not whether evil exists — it does, and this volume did its definitional work partly so that the word would mean something. The issue is what it would even mean for a legal or political framework to eliminate it.
 
