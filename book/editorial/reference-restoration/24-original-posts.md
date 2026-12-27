@@ -1,6 +1,6 @@
 # Reference Restoration 24: Original Posts
 
-Scope: the original posts in `posts/`. This file records the factual errors, misquotations, and missing credits from issue #254 that were also in the posts. In eight posts the correction touched the argument, and David McFadzean was asked to approve the wording. Everything else about the arguments and the style is unchanged.
+Scope: the original posts in `posts/`. This file records the factual errors, misquotations, and missing credits from issue #254 that were also in the posts. In eight posts the correction touched the argument, and David McFadzean approved the wording on December 26, 2026. Everything else about the arguments and the style is unchanged.
 
 The posts come from a Substack export. The next import will undo these corrections unless Substack is corrected too.
 
