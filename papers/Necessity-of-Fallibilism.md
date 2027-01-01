@@ -37,7 +37,7 @@ The guarantee is a chosen objective. An agent might accept a small chance of des
 
 Our model combines the mistake bounds of online learning [1] with the option to request labels after prediction [2]. We seek uniform bounds on cumulative errors and queries over an infinite horizon. A vanishing average error rate can coexist with exhaustion of every finite reserve.
 
-Reliability theory has long studied when to inspect for failures that only inspection reveals, including schedules chosen against the worst failure time [8] and schedules that guarantee a maximum detection time [9]. Those studies trade the cost of inspection against the cost of delay. We ask what a finite reserve of errors requires of any policy, including one that adapts to what it observes.
+Reliability theory has long studied when to inspect for failures that only inspection reveals, including schedules chosen against the worst failure time [8] and schedules that minimize the maximum detection time [9]. That work optimizes costs or detection times. We ask what a finite reserve of errors requires of any policy, including one that adapts to what it observes.
 
 ## 3. Which inductive rule does survival favour?
 
@@ -82,6 +82,8 @@ The Hamming diameter of $C$ is the supremum of the distances between its members
 
 *Proof.* If every history lies within $R$ errors of the schedule, any two histories differ in at most $2R$ positions. Conversely, if the diameter is finite, use any member of $C$ as the schedule. The diameter bounds its errors. ∎
 
+Devulapalli and Hanneke give the exact minimum number of errors without observation [10, Lemma B.2].
+
 Two possible constant signals already have infinite diameter. One observation and one unit of reserve suffice to handle both. Dependence on experience can therefore amount to storing a single bit at the outset.
 
 The cost of uncertainty can be higher. Given a common initial bit, suppose the signal either changes at most $K$ times or repeats at most $K$ times. With full feedback the exact reserve is
@@ -122,6 +124,8 @@ $$
 
 Both bounds are finite. ∎
 
+Devulapalli and Hanneke [10] study the same form of feedback and characterize the optimal number of mistakes for each fixed query budget by a recursive quantity on query trees. Theorem 4 gives a geometric criterion for when some finite budget suffices.
+
 The theorem concerns the existence of some finite budgets. It need not preserve the minimum reserve available under full feedback. Moreover, when the covering condition fails, no policy that guarantees persistence has a uniform finite query bound. By itself that failure does not identify a particular history on which every viable policy must query forever. The next example does.
 
 ## 6. The price of a perfect record
@@ -150,7 +154,7 @@ The agent receives the same information throughout the block as on the all-zero 
 
 For equality, choose zero and check at rounds $R$, $2R$, $3R$ and so on until a one is observed. Then choose one forever and stop checking. A transfer at the first round after a check, or at the first round of all, costs exactly $R$ errors. A transfer at any other round costs fewer. ∎
 
-With ten units of reserve, the controller must eventually check at least once in every ten consecutive cycles. More frequent checks early in the flight cannot purchase a longer unchecked interval later. If the controller has already spent part of its reserve on the all-zero flight, the same argument applies with the remaining amount, and the checks must come closer together.
+With ten units of reserve, the controller must eventually check at least once in every ten consecutive cycles. More frequent checks early in the flight cannot purchase a longer unchecked interval later. If the controller has already spent part of its reserve on the all-zero flight, the same argument applies with the remaining amount, and the longest interval it can eventually leave unchecked shrinks accordingly.
 
 **Corollary.** If each diagnostic also consumes a fixed positive quantity of a finite, nonrenewable monitoring resource, no policy with finite emergency power guarantees indefinite operation in this environment.
 
@@ -174,7 +178,7 @@ The argument therefore supports a specific form of fallibilism. Suppose an agent
 
 On a successful flight the diagnostic may never once alter the controller's behaviour. Judging its value by the number of corrections it produced would assign it zero value. Retiring it would nevertheless destroy the guarantee that justified the design.
 
-The controller can know exactly how its environment works and still need to investigate it indefinitely. Its reason for continuing is the combination of an unresolved possibility, a finite tolerance for error and a deadline for discovering a change. A perfect record leaves all three intact.
+The controller can know exactly how its environment works and still need to investigate it indefinitely. Its reason for continuing is the combination of an unresolved possibility, a finite tolerance for error and a deadline for discovering a change. Until a transfer is observed, a perfect record leaves all three intact.
 
 ## Appendix. What persistence implies about compression
 
@@ -215,7 +219,8 @@ The spacecraft illustrates a further distinction. Every possible flight has a sh
 7. Popper, K. R. (1959). *The Logic of Scientific Discovery*. [Discussion of falsifiability and testing](https://plato.stanford.edu/entries/popper/).
 8. Derman, C. (1961). [On Minimax Surveillance Schedules](https://doi.org/10.1002/nav.3800080409). *Naval Research Logistics Quarterly*, 8(4), 415–419.
 9. Cohen, E., Hassidim, A., Kaplan, H., Mansour, Y., Raz, D. and Tzur, Y. (2014). [Probe Scheduling for Efficient Detection of Silent Failures](https://doi.org/10.1016/j.peva.2014.07.005). *Performance Evaluation*, 79, 73–89. [arXiv version](https://arxiv.org/abs/1302.0792).
+10. Devulapalli, P. and Hanneke, S. (2024). [Learning from Snapshots of Discrete and Continuous Data Streams](https://proceedings.neurips.cc/paper_files/paper/2024/file/929814ae1e76ae131a473e3f30609fef-Paper-Conference.pdf). *Advances in Neural Information Processing Systems*, 37, 80082–80106.
 
 ## Research status
 
-This draft has not undergone independent review. The proofs are included for evaluation. Periodic checking with a guaranteed detection time is well known. We have not found the finite observation criterion or the sharp monitoring bound stated in this form, but priority remains unestablished.
+This draft has not undergone independent review. The proofs are included for evaluation. Earlier work relates the guaranteed detection time of a fixed schedule to its checking frequency [9] and characterizes prediction with a fixed query budget [10]. We have not found the sharp monitoring bound stated in this form, for adaptive policies with a finite reserve, but its priority remains unestablished.
