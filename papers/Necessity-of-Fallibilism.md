@@ -136,7 +136,7 @@ $$
 C=\lbrace 0^\infty\rbrace\cup\lbrace 0^n1^\infty:n\ge0\rbrace.
 $$
 
-The case $n=0$ is a transfer before the first selection. Every history is computable and eventually constant. The Appendix returns to this point, because a short description of every history does not make observation dispensable. Full feedback permits survival with one unit of reserve. Yet the histories with finite transfer dates have pairwise distances equal to the differences between their dates. A ball of radius $r$ can contain dates spanning at most $2r$ rounds. Finitely many such balls cannot cover the class.
+The case $n=0$ is a transfer before the first selection. Every history is computable and eventually constant. Appendix A returns to this point, because a short description of every history does not make observation dispensable. Full feedback permits survival with one unit of reserve. Yet the histories with finite transfer dates have pairwise distances equal to the differences between their dates. A ball of radius $r$ can contain dates spanning at most $2r$ rounds. Finitely many such balls cannot cover the class.
 
 **Theorem 5 (Sharp monitoring bound).** Let $R$ be a positive integer. On the all-zero history, every policy guaranteeing persistence must eventually query at least once in every $R$ consecutive rounds. If $Q(T)$ counts queries through round $T$ on that history, then
 
@@ -160,27 +160,9 @@ With ten units of reserve, the controller must eventually check at least once in
 
 The flight on which the reserve is never needed can require an unlimited cumulative expenditure on checking. A designer seeking indefinite operation must provide renewable monitoring, arrange for the transfer itself to produce an observable signal, permit action that works in either state, or relax the guarantee.
 
-One way to relax the guarantee is to tolerate a small probability of destruction. Let the policy randomize, with the history fixed in advance and independent of the policy's random choices.
+One way to relax the guarantee is to tolerate a small probability of destruction. This buys little if the tolerance must hold for every transfer date. Suppose a randomized policy survives each history in $C$ with probability at least $1-\delta$. On the all-zero history its long-run expected checking rate must still be at least $(1-\delta)/R$. Appendix B proves this and shows that the rate is attainable. Lin found the same rate for randomized patrols that must detect an attack of fixed duration [11]. Accepting a one percent risk on every flight therefore lowers the minimum expected rate by only one percent.
 
-**Proposition 6 (Small failure probability).** Let $R$ be a positive integer and $0\le\delta\lt 1$. If a randomized policy survives each history in $C$ with probability at least $1-\delta$, then its queries on the all-zero history satisfy
-
-$$
-\liminf_{T\to\infty}\frac{\mathbb E[Q(T)]}{T}\ge\frac{1-\delta}{R}.
-$$
-
-The bound is attainable.
-
-*Proof.* Consider a run of the policy on the all-zero history and a block of $R$ consecutive rounds beginning at round $n$. Call the run unsettled at $n$ if it has made at most $R$ errors before round $n$ but chooses one at round $n$ or later. A run with at most $R$ errors in total has a last error, and any other run eventually exceeds $R$ errors. Each run is therefore unsettled at only finitely many $n$, so the probability of being unsettled at $n$ tends to zero.
-
-Suppose the run is not unsettled and the block contains no query. Compare the run using the same random choices when a transfer occurs at the beginning of the block. Either the reserve was already exceeded before the block, or the agent chooses zero throughout the block and on the next round, which costs $R+1$ errors. It is destroyed in both cases, so this event has probability at most $\delta$. The probability that the block contains a query is therefore at least $1-\delta$ minus a quantity that tends to zero. Partitioning the rounds into disjoint blocks and adding these probabilities gives the bound.
-
-For equality, follow the periodic policy of Theorem 5 with probability $1-\delta$ and otherwise choose zero forever without checking. ∎
-
-Work on patrolling games proves a related kind of bound. It limits the probability that a randomized patrol intercepts an attack of fixed duration by how much of the network can be visited in that time [11, Lemma 1].
-
-Tolerating a one percent chance of destruction on every flight saves only one percent of the checking in the long run.
-
-Averaging over transfer dates is different. Suppose an agent assigns positive probability to the transfer never occurring, a finite loss to destruction and a fixed positive cost to each check. As confirmations accumulate, the probability that a transfer will ever occur tends to zero. Once that probability times the loss falls below the cost of a single check, further checking cannot repay its cost, and the agent stops. What keeps the controller checking is its refusal to discount late transfers.
+Averaging over transfer dates is different. Consider a Bayesian agent that minimizes its expected total cost, counting a fixed positive cost for each check and a fixed finite loss for destruction. It assigns positive prior probability to the transfer never occurring. As confirmations accumulate, the probability that a transfer will ever occur tends to zero. Once that probability times the loss falls below the cost of a single check, the agent does better to stop checking. What keeps the controller checking is its refusal to discount late transfers.
 
 ## 7. What has been justified?
 
@@ -202,7 +184,7 @@ On a successful flight the diagnostic may never once alter the controller's beha
 
 The controller can know exactly how its environment works and still need to investigate it indefinitely. Its reason for continuing is the combination of an unresolved possibility, a finite tolerance for error and a deadline for discovering a change. Until a transfer is observed, a perfect record leaves all three intact.
 
-## Appendix. What persistence implies about compression
+## Appendix A. What persistence implies about compression
 
 For a fixed computable policy $A$, the error positions determine the history by Proposition 1. Given the horizon and reserve, the index of the error pattern supplies the following bound on the prefix Kolmogorov complexity of every history that $A$ survives through round $n$.
 
@@ -230,6 +212,28 @@ A prefix-free code permits a predictor with a code word of length $L$ to receive
 
 The spacecraft illustrates a further distinction. Every possible flight has a short description given the transfer date or the fact that no transfer occurs. The controller on the all-zero flight can generate its entire correct action sequence by repeating a single bit. What it cannot obtain from the sequence of confirmations is a date after which testing becomes dispensable.
 
+## Appendix B. Tolerating a small probability of failure
+
+Return to the single-transfer class $C$ of Section 6. Let the policy randomize, with the history fixed in advance and independent of the policy's random choices.
+
+**Proposition 6 (Small failure probability).** Let $R$ be a positive integer and $0\le\delta\lt 1$. If a randomized policy survives each history in $C$ with probability at least $1-\delta$, then its queries on the all-zero history satisfy
+
+$$
+\liminf_{T\to\infty}\frac{\mathbb E[Q(T)]}{T}\ge\frac{1-\delta}{R}.
+$$
+
+The bound is attainable.
+
+*Proof.* Consider a run of the policy on the all-zero history and a block of $R$ consecutive rounds beginning at round $n$. Call the run unsettled at $n$ if it has made at most $R$ errors before round $n$ but chooses one at round $n$ or later. A run with at most $R$ errors in total eventually makes no more, and any other run eventually exceeds $R$ errors. Each run is therefore unsettled at only finitely many $n$, so the probability of being unsettled at $n$ tends to zero.
+
+Suppose the run is not unsettled and the block contains no query. Compare the run that uses the same random choices when a transfer occurs at the beginning of the block. If the reserve was already exceeded before the block, both runs have failed. Otherwise the agent receives the same information in both and chooses zero until it is destroyed or through the round after the block, whichever comes first. A query on that last round would come after the action. Each of these choices is an error, so the agent is destroyed by the round after the block. The event therefore has probability at most $\delta$.
+
+It follows that the block contains a query with probability at least $1-\delta$ minus a quantity that tends to zero. Partitioning the rounds into disjoint blocks and adding these probabilities gives the bound.
+
+For equality, follow the periodic policy of Theorem 5 with probability $1-\delta$ and otherwise choose zero forever without checking. ∎
+
+Lin [11, Theorems 2 and 3] obtained this rate for patrols in continuous time. With perfect detection and a long-run patrol rate $\lambda$, the best guaranteed probability of detecting an attack of duration $t$ is $\min(1,\lambda t)$. Setting $t=R$ and requiring probability $1-\delta$ gives the same threshold. Proposition 6 derives that requirement from adaptive prediction with a finite reserve of errors.
+
 ## References
 
 1. Littlestone, N. (1988). [Learning Quickly When Irrelevant Attributes Abound: A New Linear-threshold Algorithm](https://www.cs.columbia.edu/~cs4252/pdf/winnow.pdf). *Machine Learning*, 2(4), 285–318.
@@ -242,8 +246,8 @@ The spacecraft illustrates a further distinction. Every possible flight has a sh
 8. Derman, C. (1961). [On Minimax Surveillance Schedules](https://doi.org/10.1002/nav.3800080409). *Naval Research Logistics Quarterly*, 8(4), 415–419.
 9. Cohen, E., Hassidim, A., Kaplan, H., Mansour, Y., Raz, D. and Tzur, Y. (2014). [Probe Scheduling for Efficient Detection of Silent Failures](https://doi.org/10.1016/j.peva.2014.07.005). *Performance Evaluation*, 79, 73–89. [arXiv version](https://arxiv.org/abs/1302.0792).
 10. Devulapalli, P. and Hanneke, S. (2024). [Learning from Snapshots of Discrete and Continuous Data Streams](https://proceedings.neurips.cc/paper_files/paper/2024/file/929814ae1e76ae131a473e3f30609fef-Paper-Conference.pdf). *Advances in Neural Information Processing Systems*, 37, 80082–80106.
-11. Alpern, S., Bui, T., Lidbetter, T. and Papadaki, K. (2022). [Continuous Patrolling Games](https://doi.org/10.1287/opre.2022.2346). *Operations Research*, 70(6), 3076–3089. [arXiv version](https://arxiv.org/abs/2008.07369).
+11. Lin, K. Y. (2022). [Technical Note—Optimal Patrol of a Perimeter](https://doi.org/10.1287/opre.2021.2117). *Operations Research*, 70(5), 2860–2866. [arXiv version](https://arxiv.org/abs/1905.03600).
 
 ## Research status
 
-This draft has not undergone independent review. The proofs are included for evaluation. Earlier work relates the guaranteed detection time of a fixed schedule to its checking frequency [9] and characterizes prediction with a fixed query budget [10]. We have not found the sharp monitoring bound or its randomized version stated in this form, for adaptive policies with a finite reserve, but their priority remains unestablished.
+This draft has not undergone independent review. The proofs are included for evaluation. Earlier work relates the guaranteed detection time of a fixed schedule to its checking frequency [9], characterizes prediction with a fixed query budget [10] and gives the rate in Proposition 6 for randomized patrols [11]. We have not found the sharp monitoring bound or its randomized version derived for adaptive policies with a finite reserve, but their priority remains unestablished.
