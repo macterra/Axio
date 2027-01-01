@@ -47,7 +47,7 @@
 <p><em>Induction, Error Correction and the Conditions of Persistent
 Agency</em></p>
 <p>David McFadzean<br> <em>Axionic Agency Lab</em><br> Research draft
-0.2<br> 2027.01.01</p>
+0.3<br> 2027.01.01</p>
 <h2 id="abstract">Abstract</h2>
 <p>An agent can predict correctly forever and still have a reason to
 keep checking. We establish this result in a binary decision problem
@@ -92,10 +92,10 @@ epistemology.</p>
 <p>At round <span class="math inline">\(t\)</span> a deterministic agent
 chooses a binary action before learning the binary outcome. Matching
 costs nothing. A mismatch consumes one unit of an initial nonrenewable
-reserve <span class="math inline">\(R\)</span>. The agent survives <span
-class="math inline">\(R\)</span> errors and fails on the next. After
-acting it may query the outcome. Its decision to query must precede any
-information about that outcome.</p>
+reserve <span class="math inline">\(R\)</span>, a nonnegative integer.
+The agent survives <span class="math inline">\(R\)</span> errors and
+fails on the next. After acting it may query the outcome. Its decision
+to query must precede any information about that outcome.</p>
 <p>The agent knows the time, its previous actions and the answers to its
 queries. It receives no separate error signal and cannot read its
 remaining reserve. In a binary problem either signal could reveal the
@@ -109,9 +109,10 @@ ask when such a policy exists, allowing arbitrary causal functions and
 unlimited computation. An implementation also needs to compute its
 decisions in time.</p>
 <p>The guarantee is a chosen objective. An agent might accept a small
-chance of destruction to reduce monitoring costs. The existence of an
-agent supplies neither its risk tolerance nor the class of histories
-against which it seeks protection.</p>
+chance of destruction to reduce monitoring costs. Section 6 examines
+what such a concession buys. The existence of an agent supplies neither
+its risk tolerance nor the class of histories against which it seeks
+protection.</p>
 <p>Our model combines the mistake bounds of online learning [1] with the
 option to request labels after prediction [2]. We seek uniform bounds on
 cumulative errors and queries over an infinite horizon. A vanishing
@@ -174,6 +175,11 @@ total of at most <span class="math inline">\(K\)</span>. Continue by
 following <span class="math inline">\(f\)</span> forever. The history is
 admissible, and the rival has made at least <span
 class="math inline">\(K+1\)</span> errors on it. ∎</p>
+<p>The same conclusion holds under selective observation. A policy that
+queries only some outcomes acts as a full-feedback policy that ignores
+the rest. If it guarantees persistence with reserve <span
+class="math inline">\(K\)</span>, it too must agree with <span
+class="math inline">\(f\)</span> on every admissible prefix.</p>
 <p>Given an initial bit, a bound on changes forces prediction by
 repetition. A bound on repetitions forces prediction by alternation. The
 construction works equally well for a rule that changes its prescription
@@ -264,20 +270,33 @@ Whenever they disagree, follow any remaining centre and query the
 outcome. Charge one discrepancy to each remaining centre that was wrong
 on that query. Eliminate a centre when its charges reach <span
 class="math inline">\(r+1\)</span>.</p>
-<p>For the actual history at least one covering centre can never be
-eliminated. Each query charges at least one remaining centre, so the
-total number of queries is at most</p>
+<p>Fix a centre that covers the actual history. It disagrees with that
+history at most <span class="math inline">\(r\)</span> times, so it is
+never eliminated and receives at most <span
+class="math inline">\(r\)</span> charges. Each of the other centres
+receives at most <span class="math inline">\(r+1\)</span>. Every query
+charges at least one remaining centre, so the total number of queries is
+at most</p>
 <p><span class="math display">\[
-m(r+1).
+(m-1)(r+1)+r=m(r+1)-1.
 \]</span></p>
-<p>On unqueried rounds the policy agrees with the permanently surviving
-covering centre. These rounds contribute at most <span
-class="math inline">\(r\)</span> errors. Even if every queried round
-costs an error, the total is at most</p>
-<p><span class="math display">\[
-m(r+1)+r.
-\]</span></p>
-<p>Both bounds are finite. ∎</p>
+<p>The same bound holds for errors. An error on a queried round is
+charged to the centre being followed. On an unqueried round the policy
+agrees with the covering centre, so an error there is one of that
+centre’s own disagreements with the history. Those disagreements number
+at most <span class="math inline">\(r\)</span> over all rounds, and the
+other centres together receive at most <span
+class="math inline">\((m-1)(r+1)\)</span> charges. ∎</p>
+<p>For two constant signals, <span class="math inline">\(m=2\)</span>
+and <span class="math inline">\(r=0\)</span>. The bound then gives the
+one query and one error found in Section 4.</p>
+<p>The criterion can also be stated without centres. A ball of radius
+<span class="math inline">\(r\)</span> has diameter at most <span
+class="math inline">\(2r\)</span>, and a set of finite diameter lies in
+a ball of finite radius around any of its members. Finite observation
+therefore suffices exactly when <span class="math inline">\(C\)</span>
+is a union of finitely many sets of finite Hamming diameter. Proposition
+3 is the case of a single set.</p>
 <p>Devulapalli and Hanneke [10] study the same form of feedback and
 characterize the optimal number of mistakes for each fixed query budget
 by a recursive quantity on query trees. Theorem 4 gives a geometric
@@ -297,12 +316,13 @@ C=\lbrace 0^\infty\rbrace\cup\lbrace 0^n1^\infty:n\ge0\rbrace.
 \]</span></p>
 <p>The case <span class="math inline">\(n=0\)</span> is a transfer
 before the first selection. Every history is computable and eventually
-constant. Full feedback permits survival with one unit of reserve. Yet
-the histories with finite transfer dates have pairwise distances equal
-to the differences between their dates. A ball of radius <span
-class="math inline">\(r\)</span> can contain dates spanning at most
-<span class="math inline">\(2r\)</span> rounds. Finitely many such balls
-cannot cover the class.</p>
+constant. Appendix A returns to this point, because a short description
+of every history does not make observation dispensable. Full feedback
+permits survival with one unit of reserve. Yet the histories with finite
+transfer dates have pairwise distances equal to the differences between
+their dates. A ball of radius <span class="math inline">\(r\)</span> can
+contain dates spanning at most <span class="math inline">\(2r\)</span>
+rounds. Finitely many such balls cannot cover the class.</p>
 <p><strong>Theorem 5 (Sharp monitoring bound).</strong> Let <span
 class="math inline">\(R\)</span> be a positive integer. On the all-zero
 history, every policy guaranteeing persistence must eventually query at
@@ -341,10 +361,14 @@ class="math inline">\(R\)</span> errors. A transfer at any other round
 costs fewer. ∎</p>
 <p>With ten units of reserve, the controller must eventually check at
 least once in every ten consecutive cycles. More frequent checks early
-in the flight cannot purchase a longer unchecked interval later. If the
-controller has already spent part of its reserve on the all-zero flight,
-the same argument applies with the remaining amount, and the longest
-interval it can eventually leave unchecked shrinks accordingly.</p>
+in the flight cannot purchase a longer unchecked interval later. Nor can
+the controller spend its whole reserve on the all-zero flight. It would
+then have to choose zero on the next cycle, and a transfer at that
+moment would destroy it. If it has spent <span
+class="math inline">\(e\)</span> units there, the same argument applies
+with the remaining <span class="math inline">\(R-e\)</span>, and it must
+eventually check at least once in every <span
+class="math inline">\(R-e\)</span> consecutive cycles.</p>
 <p><strong>Corollary.</strong> If each diagnostic also consumes a fixed
 positive quantity of a finite, nonrenewable monitoring resource, no
 policy with finite emergency power guarantees indefinite operation in
@@ -354,6 +378,26 @@ unlimited cumulative expenditure on checking. A designer seeking
 indefinite operation must provide renewable monitoring, arrange for the
 transfer itself to produce an observable signal, permit action that
 works in either state, or relax the guarantee.</p>
+<p>One way to relax the guarantee is to tolerate a small probability of
+destruction. This buys little if the tolerance must hold for every
+transfer date. Suppose a randomized policy survives each history in
+<span class="math inline">\(C\)</span> with probability at least <span
+class="math inline">\(1-\delta\)</span>. On the all-zero history its
+long-run expected checking rate must still be at least <span
+class="math inline">\((1-\delta)/R\)</span>. Appendix B proves this and
+shows that the rate is attainable. Lin found the same rate for
+randomized patrols that must detect an attack of fixed duration [11].
+Accepting a one percent risk on every flight therefore lowers the
+minimum expected rate by only one percent.</p>
+<p>Averaging over transfer dates is different. Consider a Bayesian agent
+that minimizes its expected total cost, counting a fixed positive cost
+for each check and a fixed finite loss for destruction. It assigns
+positive prior probability to the transfer never occurring. As
+confirmations accumulate, the probability that a transfer will ever
+occur tends to zero. Once that probability times the loss falls below
+the cost of a single check, the agent does better to stop checking. What
+keeps the controller checking is its refusal to discount late
+transfers.</p>
 <h2 id="what-has-been-justified">7. What has been justified?</h2>
 <p>Hume asked what warrants inference from observed cases to unobserved
 ones [5]. Pragmatic approaches associated with Reichenbach and developed
@@ -401,8 +445,8 @@ need to investigate it indefinitely. Its reason for continuing is the
 combination of an unresolved possibility, a finite tolerance for error
 and a deadline for discovering a change. Until a transfer is observed, a
 perfect record leaves all three intact.</p>
-<h2 id="appendix.-what-persistence-implies-about-compression">Appendix.
-What persistence implies about compression</h2>
+<h2 id="appendix-a.-what-persistence-implies-about-compression">Appendix
+A. What persistence implies about compression</h2>
 <p>For a fixed computable policy <span class="math inline">\(A\)</span>,
 the error positions determine the history by Proposition 1. Given the
 horizon and reserve, the index of the error pattern supplies the
@@ -453,6 +497,62 @@ no transfer occurs. The controller on the all-zero flight can generate
 its entire correct action sequence by repeating a single bit. What it
 cannot obtain from the sequence of confirmations is a date after which
 testing becomes dispensable.</p>
+<h2 id="appendix-b.-tolerating-a-small-probability-of-failure">Appendix
+B. Tolerating a small probability of failure</h2>
+<p>Return to the single-transfer class <span
+class="math inline">\(C\)</span> of Section 6. Let the policy randomize,
+with the history fixed in advance and independent of the policy’s random
+choices.</p>
+<p><strong>Proposition 6 (Small failure probability).</strong> Let <span
+class="math inline">\(R\)</span> be a positive integer and <span
+class="math inline">\(0\le\delta\lt 1\)</span>. If a randomized policy
+survives each history in <span class="math inline">\(C\)</span> with
+probability at least <span class="math inline">\(1-\delta\)</span>, then
+its queries on the all-zero history satisfy</p>
+<p><span class="math display">\[
+\liminf_{T\to\infty}\frac{\mathbb E[Q(T)]}{T}\ge\frac{1-\delta}{R}.
+\]</span></p>
+<p>The bound is attainable.</p>
+<p><em>Proof.</em> Consider a run of the policy on the all-zero history
+and a block of <span class="math inline">\(R\)</span> consecutive rounds
+beginning at round <span class="math inline">\(n\)</span>. Call the run
+unsettled at <span class="math inline">\(n\)</span> if it has made at
+most <span class="math inline">\(R\)</span> errors before round <span
+class="math inline">\(n\)</span> but chooses one at round <span
+class="math inline">\(n\)</span> or later. A run with at most <span
+class="math inline">\(R\)</span> errors in total eventually makes no
+more, and any other run eventually exceeds <span
+class="math inline">\(R\)</span> errors. Each run is therefore unsettled
+at only finitely many <span class="math inline">\(n\)</span>, so the
+probability of being unsettled at <span class="math inline">\(n\)</span>
+tends to zero.</p>
+<p>Suppose the run is not unsettled and the block contains no query.
+Compare the run that uses the same random choices when a transfer occurs
+at the beginning of the block. If the reserve was already exceeded
+before the block, both runs have failed. Otherwise the agent receives
+the same information in both and chooses zero until it is destroyed or
+through the round after the block, whichever comes first. A query on
+that last round would come after the action. Each of these choices is an
+error, so the agent is destroyed by the round after the block. The event
+therefore has probability at most <span
+class="math inline">\(\delta\)</span>.</p>
+<p>It follows that the block contains a query with probability at least
+<span class="math inline">\(1-\delta\)</span> minus a quantity that
+tends to zero. Partitioning the rounds into disjoint blocks and adding
+these probabilities gives the bound.</p>
+<p>For equality, follow the periodic policy of Theorem 5 with
+probability <span class="math inline">\(1-\delta\)</span> and otherwise
+choose zero forever without checking. ∎</p>
+<p>Lin [11, Theorems 2 and 3] obtained this rate for patrols in
+continuous time. With perfect detection and a long-run patrol rate <span
+class="math inline">\(\lambda\)</span>, the best guaranteed probability
+of detecting an attack of duration <span
+class="math inline">\(t\)</span> is <span
+class="math inline">\(\min(1,\lambda t)\)</span>. Setting <span
+class="math inline">\(t=R\)</span> and requiring probability <span
+class="math inline">\(1-\delta\)</span> gives the same threshold.
+Proposition 6 derives that requirement from adaptive prediction with a
+finite reserve of errors.</p>
 <h2 id="references">References</h2>
 <ol type="1">
 <li>Littlestone, N. (1988). <a
@@ -494,14 +594,20 @@ href="https://arxiv.org/abs/1302.0792">arXiv version</a>.</li>
 href="https://proceedings.neurips.cc/paper_files/paper/2024/file/929814ae1e76ae131a473e3f30609fef-Paper-Conference.pdf">Learning
 from Snapshots of Discrete and Continuous Data Streams</a>. <em>Advances
 in Neural Information Processing Systems</em>, 37, 80082–80106.</li>
+<li>Lin, K. Y. (2022). <a
+href="https://doi.org/10.1287/opre.2021.2117">Technical Note—Optimal
+Patrol of a Perimeter</a>. <em>Operations Research</em>, 70(5),
+2860–2866. <a href="https://arxiv.org/abs/1905.03600">arXiv
+version</a>.</li>
 </ol>
 <h2 id="research-status">Research status</h2>
 <p>This draft has not undergone independent review. The proofs are
 included for evaluation. Earlier work relates the guaranteed detection
-time of a fixed schedule to its checking frequency [9] and characterizes
-prediction with a fixed query budget [10]. We have not found the sharp
-monitoring bound stated in this form, for adaptive policies with a
-finite reserve, but its priority remains unestablished.</p>
+time of a fixed schedule to its checking frequency [9], characterizes
+prediction with a fixed query budget [10] and gives the rate in
+Proposition 6 for randomized patrols [11]. We have not found the sharp
+monitoring bound or its randomized version derived for adaptive policies
+with a finite reserve, but their priority remains unestablished.</p>
 
     </article>
     <footer>
