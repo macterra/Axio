@@ -484,7 +484,7 @@ def generate_papers_index(papers_metadata):
     named_series_files = {f for _, _, files in named_series for f in files}
 
     # Reading order for Foundational Papers: charter documents, structural
-    # alignment, self-location, number theory. Papers not listed here are
+    # alignment, self-location, induction, number theory. Papers not listed here are
     # appended alphabetically.
     foundational_order = [
         'Axionic-Constitution.html',
@@ -495,6 +495,7 @@ def generate_papers_index(papers_metadata):
         'MCSL.html',
         'BMSL.html',
         'EEBR.html',
+        'Necessity-of-Fallibilism.html',
         'Vulcan-Constant.html',
         'Sikora-Champernowne.html',
     ]

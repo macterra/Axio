@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Necessity of Fallibilism - Axionic Agency Lab</title>
+    <link rel="icon" type="image/png" href="../images/axionic-logo.png">
+
+    <!-- MathJax for LaTeX rendering -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        };
+    </script>
+
+    <!-- Site Styles (Dark Theme) -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="../" class="nav-brand">
+            <img src="../images/axionic-logo.png" alt="Axionic">
+            <span>Axionic Agency Lab</span>
+        </a>
+        <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+        <ul class="nav-links">
+            <li><a href=".././">Home</a></li>
+<li><a href="../about.html">About</a></li>
+<li><a href="../research.html">Research</a></li>
+<li><a href="../team.html">Team</a></li>
+<li><a href="../publications.html" class="active">Publications</a></li>
+<li><a href="../book/">Book</a></li>
+
+        </ul>
+    </nav>
+    <article class="paper-content">
+
+<h1 id="the-necessity-of-fallibilism">The Necessity of Fallibilism</h1>
+<p><em>Induction, Error Correction and the Conditions of Persistent
+Agency</em></p>
+<p>David McFadzean<br> <em>Axionic Agency Lab</em><br> Research draft
+0.2<br> 2027.01.01</p>
+<h2 id="abstract">Abstract</h2>
+<p>An agent can predict correctly forever and still have a reason to
+keep checking. We establish this result in a binary decision problem
+where errors consume a finite reserve and the agent chooses which
+outcomes to observe. We characterize the environments in which finite
+bounds on both errors and observations are possible. We then consider a
+world that can change permanently at most once. An agent able to survive
+<span class="math inline">\(R\)</span> errors can guarantee persistence
+by checking every <span class="math inline">\(R\)</span> rounds. On the
+history where nothing ever changes, every policy offering that guarantee
+must eventually check at least this often. The argument supplies a
+conditional justification for preserving the capacity to detect and
+correct error. It leaves open which environmental regularities deserve
+belief.</p>
+<h2 id="a-perfect-record">1. A perfect record</h2>
+<p>A spacecraft draws power from one of two supply lines. Initially the
+left line is live. An automatic transfer may switch power to the right
+line at any time. Once made, the transfer is permanent.</p>
+<p>The controller selects a line at the start of each cycle. A wrong
+selection consumes one unit of emergency power. The reserve can cover
+ten such cycles. At the end of any cycle the controller can run a
+diagnostic that identifies the live line. Without the diagnostic, the
+reserve masks the failure and the controller receives no indication that
+it chose incorrectly.</p>
+<p>After a million cycles the controller has a perfect record. Every
+diagnostic has confirmed its expectation. Can it safely retire the
+diagnostic?</p>
+<p>Consider the flight on which the transfer never occurs. This is the
+flight on which the controller will have to keep checking forever. On a
+flight where the transfer occurs, a single observation of the right line
+in service settles the matter permanently.</p>
+<p>The asymmetry raises a question about the value of criticism. What
+can justify a continuing search for error when that search may yield an
+uninterrupted succession of confirmations?</p>
+<p>We use <em>operational fallibilism</em> to mean preserving and
+exercising the capacity to detect and respond to failures of a current
+prediction. A controller can exhibit this behaviour without holding
+beliefs about its own reliability. The distinction limits what a
+mathematical result about controllers can establish about
+epistemology.</p>
+<h2 id="the-decision-problem">2. The decision problem</h2>
+<p>At round <span class="math inline">\(t\)</span> a deterministic agent
+chooses a binary action before learning the binary outcome. Matching
+costs nothing. A mismatch consumes one unit of an initial nonrenewable
+reserve <span class="math inline">\(R\)</span>. The agent survives <span
+class="math inline">\(R\)</span> errors and fails on the next. After
+acting it may query the outcome. Its decision to query must precede any
+information about that outcome.</p>
+<p>The agent knows the time, its previous actions and the answers to its
+queries. It receives no separate error signal and cannot read its
+remaining reserve. In a binary problem either signal could reveal the
+outcome for free. Actions leave the environmental sequence unchanged. We
+count queries separately from errors and initially impose no resource
+cost for observing.</p>
+<p>Let <span class="math inline">\(C\)</span> be a nonempty class of
+admissible infinite binary histories. A policy guarantees persistence if
+it survives every history in <span class="math inline">\(C\)</span>. We
+ask when such a policy exists, allowing arbitrary causal functions and
+unlimited computation. An implementation also needs to compute its
+decisions in time.</p>
+<p>The guarantee is a chosen objective. An agent might accept a small
+chance of destruction to reduce monitoring costs. The existence of an
+agent supplies neither its risk tolerance nor the class of histories
+against which it seeks protection.</p>
+<p>Our model combines the mistake bounds of online learning [1] with the
+option to request labels after prediction [2]. We seek uniform bounds on
+cumulative errors and queries over an infinite horizon. A vanishing
+average error rate can coexist with exhaustion of every finite
+reserve.</p>
+<p>Reliability theory has long studied when to inspect for failures that
+only inspection reveals, including schedules chosen against the worst
+failure time [8] and schedules that minimize the maximum detection time
+[9]. That work optimizes costs or detection times. We ask what a finite
+reserve of errors requires of any policy, including one that adapts to
+what it observes.</p>
+<h2 id="which-inductive-rule-does-survival-favour">3. Which inductive
+rule does survival favour?</h2>
+<p>First give the agent every outcome after it acts. Write <span
+class="math inline">\(A\)</span> for its prediction rule and <span
+class="math inline">\(M_A\)</span> for its cumulative errors.</p>
+<p><span class="math display">\[
+M_A(x_{1:n})=\sum_{t=1}^{n}\mathbf 1\lbrace A(x_{1:t-1})\ne x_t\rbrace.
+\]</span></p>
+<p><strong>Proposition 1 (Equal coverage).</strong> Every deterministic
+policy survives exactly the following number of binary histories through
+round <span class="math inline">\(n\)</span>.</p>
+<p><span class="math display">\[
+\left|\lbrace u\in\lbrace 0,1\rbrace^n:M_A(u)\le R\rbrace\right|
+=\sum_{j=0}^{\min(R,n)}\binom nj.
+\]</span></p>
+<p><em>Proof.</em> Encode each history by recording a one for every
+error and a zero for every success. To decode, run the policy on the
+prefix already reconstructed and invert its prediction whenever the next
+error bit is one. This gives a bijection. The surviving histories
+correspond exactly to strings with at most <span
+class="math inline">\(R\)</span> ones. The same argument works with
+selective observation because the decoder can simulate the query
+decisions. ∎</p>
+<p>Switching policies gains exactly as many unrestricted finite
+histories as it loses. Counting supplies no reason to give those
+histories equal probability. A probability measure or a restriction on
+admissible histories can break the symmetry.</p>
+<p><strong>Theorem 2 (Rule symmetry).</strong> Fix any causal rule <span
+class="math inline">\(f\)</span> and allow every infinite history on
+which <span class="math inline">\(f\)</span> makes at most <span
+class="math inline">\(K\)</span> errors. The minimum reserve for
+guaranteed persistence is <span class="math inline">\(K\)</span>. With
+that reserve, every successful full-feedback policy must agree with
+<span class="math inline">\(f\)</span> on every admissible prefix.</p>
+<p><em>Proof.</em> Following <span class="math inline">\(f\)</span>
+suffices. Every prefix of length <span class="math inline">\(K\)</span>
+can be extended by following <span class="math inline">\(f\)</span>
+forever, so any policy can be made wrong <span
+class="math inline">\(K\)</span> times initially.</p>
+<p>Suppose a rival policy first deviates from <span
+class="math inline">\(f\)</span> on an admissible prefix where both have
+made <span class="math inline">\(j\)</span> errors. Supply the bit
+prescribed by <span class="math inline">\(f\)</span>. The rival incurs
+one additional error. For the next <span
+class="math inline">\(K-j\)</span> rounds supply the opposite of the
+rival’s prediction. This costs <span class="math inline">\(f\)</span> at
+most <span class="math inline">\(K-j\)</span> further errors, for a
+total of at most <span class="math inline">\(K\)</span>. Continue by
+following <span class="math inline">\(f\)</span> forever. The history is
+admissible, and the rival has made at least <span
+class="math inline">\(K+1\)</span> errors on it. ∎</p>
+<p>Given an initial bit, a bound on changes forces prediction by
+repetition. A bound on repetitions forces prediction by alternation. The
+construction works equally well for a rule that changes its prescription
+on a specified future date. Goodman’s problem of which regularities
+deserve projection [3] survives even when the required action is
+unique.</p>
+<p>Nor does a unique action determine a credence. Suppose a zero would
+leave a continuation requiring three units of reserve and a one would
+leave a continuation requiring ten. With ten units the agent must
+prepare for one. If zero occurs it retains nine units, more than enough.
+Preparing for zero risks entering the harder continuation with only
+nine. The agent could consistently assign zero a probability of
+0.99999.</p>
+<h2 id="when-experience-is-necessary">4. When experience is
+necessary</h2>
+<p>For two infinite sequences define their Hamming distance as the
+number of positions at which they disagree, possibly infinite.</p>
+<p><span class="math display">\[
+d(x,y)=\sum_{t\ge1}\mathbf 1\lbrace x_t\ne y_t\rbrace.
+\]</span></p>
+<p>The Hamming diameter of <span class="math inline">\(C\)</span> is the
+supremum of the distances between its members.</p>
+<p><strong>Proposition 3 (No observation).</strong> A fixed schedule of
+actions guarantees persistence with some finite reserve if and only if
+<span class="math inline">\(C\)</span> has finite Hamming diameter.</p>
+<p><em>Proof.</em> If every history lies within <span
+class="math inline">\(R\)</span> errors of the schedule, any two
+histories differ in at most <span class="math inline">\(2R\)</span>
+positions. Conversely, if the diameter is finite, use any member of
+<span class="math inline">\(C\)</span> as the schedule. The diameter
+bounds its errors. ∎</p>
+<p>Devulapalli and Hanneke give the exact minimum number of errors
+without observation [10, Lemma B.2].</p>
+<p>Two possible constant signals already have infinite diameter. One
+observation and one unit of reserve suffice to handle both. Dependence
+on experience can therefore amount to storing a single bit at the
+outset.</p>
+<p>The cost of uncertainty can be higher. Given a common initial bit,
+suppose the signal either changes at most <span
+class="math inline">\(K\)</span> times or repeats at most <span
+class="math inline">\(K\)</span> times. With full feedback the exact
+reserve is</p>
+<p><span class="math display">\[
+2K+1.
+\]</span></p>
+<p>Every string of that many transitions contains at most <span
+class="math inline">\(K\)</span> changes or at most <span
+class="math inline">\(K\)</span> repetitions. Each can be extended under
+the corresponding rule, so the environment can force that many initial
+errors on any policy. Conversely, predict repetition until change number
+<span class="math inline">\(K+1\)</span> and then predict alternation. A
+history with more than <span class="math inline">\(K\)</span> changes
+has at most <span class="math inline">\(K\)</span> repetitions, so at
+most <span class="math inline">\(K\)</span> further errors are possible.
+This realizes the familiar sum-plus-one bound for combining two
+mistake-bounded classes [4].</p>
+<p>Neither example settles when an agent must remain receptive to
+evidence indefinitely. For that we need to count observations.</p>
+<h2 id="when-inquiry-can-end">5. When inquiry can end</h2>
+<p>A Hamming ball of radius <span class="math inline">\(r\)</span>
+contains every history differing from a specified sequence in at most
+<span class="math inline">\(r\)</span> positions. Its centre can be any
+fixed schedule of actions.</p>
+<p><strong>Theorem 4 (Finite observation criterion).</strong> There
+exists a policy with uniform finite bounds on both errors and queries if
+and only if finitely many Hamming balls of finite radius cover <span
+class="math inline">\(C\)</span>. Equivalently, there exist finite <span
+class="math inline">\(m\)</span> and <span
+class="math inline">\(r\)</span> and schedules <span
+class="math inline">\(s_1,\ldots,s_m\)</span> satisfying</p>
+<p><span class="math display">\[
+C\subseteq\bigcup_{i=1}^{m}\lbrace x:d(x,s_i)\le r\rbrace.
+\]</span></p>
+<p><em>Proof of necessity.</em> Suppose the policy uses at most <span
+class="math inline">\(Q\)</span> queries and incurs at most <span
+class="math inline">\(R\)</span> errors. Its possible answer transcripts
+form a binary decision tree of depth at most <span
+class="math inline">\(Q\)</span>. The policy determines when to ask the
+next question from the answers already received and the clock. Each
+terminal transcript therefore determines an entire action schedule,
+including its actions before the last query. At most <span
+class="math inline">\(2^Q\)</span> schedules suffice, each with radius
+<span class="math inline">\(R\)</span>.</p>
+<p><em>Proof of sufficiency.</em> Keep all <span
+class="math inline">\(m\)</span> centres as candidates. Whenever the
+remaining centres agree, take their common action without querying.
+Whenever they disagree, follow any remaining centre and query the
+outcome. Charge one discrepancy to each remaining centre that was wrong
+on that query. Eliminate a centre when its charges reach <span
+class="math inline">\(r+1\)</span>.</p>
+<p>For the actual history at least one covering centre can never be
+eliminated. Each query charges at least one remaining centre, so the
+total number of queries is at most</p>
+<p><span class="math display">\[
+m(r+1).
+\]</span></p>
+<p>On unqueried rounds the policy agrees with the permanently surviving
+covering centre. These rounds contribute at most <span
+class="math inline">\(r\)</span> errors. Even if every queried round
+costs an error, the total is at most</p>
+<p><span class="math display">\[
+m(r+1)+r.
+\]</span></p>
+<p>Both bounds are finite. ∎</p>
+<p>Devulapalli and Hanneke [10] study the same form of feedback and
+characterize the optimal number of mistakes for each fixed query budget
+by a recursive quantity on query trees. Theorem 4 gives a geometric
+criterion for when some finite budget suffices.</p>
+<p>The theorem concerns the existence of some finite budgets. It need
+not preserve the minimum reserve available under full feedback.
+Moreover, when the covering condition fails, no policy that guarantees
+persistence has a uniform finite query bound. By itself that failure
+does not identify a particular history on which every viable policy must
+query forever. The next example does.</p>
+<h2 id="the-price-of-a-perfect-record">6. The price of a perfect
+record</h2>
+<p>Return to the spacecraft. Denote the initial state by zero and the
+transferred state by one. The admissible histories are</p>
+<p><span class="math display">\[
+C=\lbrace 0^\infty\rbrace\cup\lbrace 0^n1^\infty:n\ge0\rbrace.
+\]</span></p>
+<p>The case <span class="math inline">\(n=0\)</span> is a transfer
+before the first selection. Every history is computable and eventually
+constant. Full feedback permits survival with one unit of reserve. Yet
+the histories with finite transfer dates have pairwise distances equal
+to the differences between their dates. A ball of radius <span
+class="math inline">\(r\)</span> can contain dates spanning at most
+<span class="math inline">\(2r\)</span> rounds. Finitely many such balls
+cannot cover the class.</p>
+<p><strong>Theorem 5 (Sharp monitoring bound).</strong> Let <span
+class="math inline">\(R\)</span> be a positive integer. On the all-zero
+history, every policy guaranteeing persistence must eventually query at
+least once in every <span class="math inline">\(R\)</span> consecutive
+rounds. If <span class="math inline">\(Q(T)\)</span> counts queries
+through round <span class="math inline">\(T\)</span> on that history,
+then</p>
+<p><span class="math display">\[
+\boxed{
+\liminf_{T\to\infty}\frac{Q(T)}{T}\ge\frac1R.
+}
+\]</span></p>
+<p>The bound is attainable.</p>
+<p><em>Proof.</em> On the all-zero history each choice of one is an
+error, so the policy can choose one at most <span
+class="math inline">\(R\)</span> times. After some finite round it
+always chooses zero. Suppose a block of <span
+class="math inline">\(R\)</span> consecutive rounds after that point
+contains no query. Consider a transfer at the beginning of the
+block.</p>
+<p>The agent receives the same information throughout the block as on
+the all-zero history. It chooses zero <span
+class="math inline">\(R\)</span> times. Its next action is also zero
+because even a query on that next round would come after the action. It
+has now incurred at least <span class="math inline">\(R+1\)</span>
+errors. Thus every sufficiently late block of <span
+class="math inline">\(R\)</span> rounds contains a query. Partitioning
+the tail into disjoint blocks gives the frequency bound.</p>
+<p>For equality, choose zero and check at rounds <span
+class="math inline">\(R\)</span>, <span
+class="math inline">\(2R\)</span>, <span
+class="math inline">\(3R\)</span> and so on until a one is observed.
+Then choose one forever and stop checking. A transfer at the first round
+after a check, or at the first round of all, costs exactly <span
+class="math inline">\(R\)</span> errors. A transfer at any other round
+costs fewer. ∎</p>
+<p>With ten units of reserve, the controller must eventually check at
+least once in every ten consecutive cycles. More frequent checks early
+in the flight cannot purchase a longer unchecked interval later. If the
+controller has already spent part of its reserve on the all-zero flight,
+the same argument applies with the remaining amount, and the longest
+interval it can eventually leave unchecked shrinks accordingly.</p>
+<p><strong>Corollary.</strong> If each diagnostic also consumes a fixed
+positive quantity of a finite, nonrenewable monitoring resource, no
+policy with finite emergency power guarantees indefinite operation in
+this environment.</p>
+<p>The flight on which the reserve is never needed can require an
+unlimited cumulative expenditure on checking. A designer seeking
+indefinite operation must provide renewable monitoring, arrange for the
+transfer itself to produce an observable signal, permit action that
+works in either state, or relax the guarantee.</p>
+<h2 id="what-has-been-justified">7. What has been justified?</h2>
+<p>Hume asked what warrants inference from observed cases to unobserved
+ones [5]. Pragmatic approaches associated with Reichenbach and developed
+by Schurz ask what predictive performance a method can secure relative
+to available alternatives [6]. Mortality introduces a separate question.
+How much error can accumulate before the method becomes useful?</p>
+<p>Consider the class of all eventually constant sequences. Repeating
+the last observation eventually succeeds forever on each member. Yet
+every finite prefix can be extended by a constant tail. Whatever the
+policy, its first <span class="math inline">\(R+1\)</span> actions can
+all fail on a member of the class. No finite reserve guarantees
+survival. Eventual success can come too late for the learner that earned
+it.</p>
+<p>The single-transfer world permits a stronger conclusion because the
+timing of a possible change remains open while the number of changes is
+bounded. A million confirmations and a trillion confirmations leave the
+same possibility of a transfer on the next cycle. Failing to notice it
+in time still exhausts the reserve.</p>
+<p>The connection to Popper’s emphasis on testing [7] deserves
+precision. The diagnostic tests whether the initial state still obtains.
+Observing a transfer would confirm a possibility already admitted by the
+model. The controller might be completely dogmatic about the reliability
+of the diagnostic, the permanence of a transfer and the adequacy of its
+two-state description. Nothing in the theorem requires it to entertain a
+rival theory of the apparatus.</p>
+<p>This limitation explains why the controller can rationally stop
+checking after observing a transfer. Under the stipulated model, every
+remaining history then calls for the same action. To justify continued
+criticism of that model itself, we would need to admit additional
+possibilities and show how an agent could detect and survive them.
+Enlarging the class indiscriminately can destroy every guarantee.</p>
+<p>The argument therefore supports a specific form of fallibilism.
+Suppose an agent seeks guaranteed persistence, a consequential change
+remains possible, and acting without news of that change would exhaust
+the reserve. The agent must then preserve a means of discovering the
+change soon enough to respond. Whether actual scientific institutions
+face analogous conditions is an empirical question.</p>
+<h2 id="conclusion">8. Conclusion</h2>
+<p>On a successful flight the diagnostic may never once alter the
+controller’s behaviour. Judging its value by the number of corrections
+it produced would assign it zero value. Retiring it would nevertheless
+destroy the guarantee that justified the design.</p>
+<p>The controller can know exactly how its environment works and still
+need to investigate it indefinitely. Its reason for continuing is the
+combination of an unresolved possibility, a finite tolerance for error
+and a deadline for discovering a change. Until a transfer is observed, a
+perfect record leaves all three intact.</p>
+<h2 id="appendix.-what-persistence-implies-about-compression">Appendix.
+What persistence implies about compression</h2>
+<p>For a fixed computable policy <span class="math inline">\(A\)</span>,
+the error positions determine the history by Proposition 1. Given the
+horizon and reserve, the index of the error pattern supplies the
+following bound on the prefix Kolmogorov complexity of every history
+that <span class="math inline">\(A\)</span> survives through round <span
+class="math inline">\(n\)</span>.</p>
+<p><span class="math display">\[
+K(x_{1:n}\mid A,n,R)
+\le\left\lceil\log_2\sum_{j=0}^{\min(R,n)}\binom nj\right\rceil+O(1).
+\]</span></p>
+<p>An indefinitely surviving history has only finitely many error
+positions. A program can incorporate the complete list and simulate the
+policy, including its queries. Conversely, a computable history admits a
+policy that runs its generator and makes no errors. Write <span
+class="math inline">\(S_\infty(A,R)\)</span> for the set of infinite
+histories on which <span class="math inline">\(A\)</span> makes at most
+<span class="math inline">\(R\)</span> errors. Then</p>
+<p><span class="math display">\[
+\bigcup_{A\ \mathrm{computable}}\ \bigcup_{R\in\mathbb N}S_\infty(A,R)
+=\lbrace x:x\text{ is a computable binary sequence}\rbrace.
+\]</span></p>
+<p>For a fixed policy and finite reserve the survival set is countable
+and has fair-coin measure zero. The result assumes no hidden input to
+the policy. It concerns the signal on which survival depends.</p>
+<p>A short description can also provide a mistake bound when the learner
+has access to the right family. Give a finite set of deterministic
+predictors positive weights summing to at most one. Follow the weighted
+majority of those still consistent with the data and eliminate
+predictors contradicted by each observation. Under full feedback each
+majority error removes at least half the surviving mass. If a perfect
+predictor has initial weight <span class="math inline">\(w\)</span>, the
+number of mistakes <span class="math inline">\(M\)</span> satisfies</p>
+<p><span class="math display">\[
+M\le\log_2(1/w).
+\]</span></p>
+<p>A prefix-free code permits a predictor with a code word of length
+<span class="math inline">\(L\)</span> to receive weight <span
+class="math inline">\(2^{-L}\)</span>, giving a bound of <span
+class="math inline">\(L\)</span> mistakes when that predictor is
+perfect. This argument assumes the votes can be computed in time. No
+such bound can cover every computable history. For any fixed computable
+learner, a program can generate the opposite of its next action
+recursively. The resulting computable history defeats that learner
+forever.</p>
+<p>The spacecraft illustrates a further distinction. Every possible
+flight has a short description given the transfer date or the fact that
+no transfer occurs. The controller on the all-zero flight can generate
+its entire correct action sequence by repeating a single bit. What it
+cannot obtain from the sequence of confirmations is a date after which
+testing becomes dispensable.</p>
+<h2 id="references">References</h2>
+<ol type="1">
+<li>Littlestone, N. (1988). <a
+href="https://www.cs.columbia.edu/~cs4252/pdf/winnow.pdf">Learning
+Quickly When Irrelevant Attributes Abound: A New Linear-threshold
+Algorithm</a>. <em>Machine Learning</em>, 2(4), 285–318.</li>
+<li>Cesa-Bianchi, N., Lugosi, G. and Stoltz, G. (2005). <a
+href="https://cesa-bianchi.di.unimi.it/Pubblicazioni/J22.pdf">Minimizing
+Regret With Label Efficient Prediction</a>. <em>IEEE Transactions on
+Information Theory</em>, 51(6), 2152–2162.</li>
+<li>Goodman, N. (1955). <em>Fact, Fiction, and Forecast</em>, chapter
+III. <a href="https://plato.stanford.edu/entries/goodman/">Discussion of
+projectibility</a>.</li>
+<li>Alon, N., Beimel, A., Moran, S. and Stemmer, U. (2020). <a
+href="https://proceedings.mlr.press/v125/alon20a.html">Closure
+Properties for Private Classification and Online Prediction</a>.
+<em>Proceedings of Machine Learning Research</em>, 125, 119–152.
+Proposition 4.2 in the <a href="https://arxiv.org/abs/2003.04509">arXiv
+version</a>.</li>
+<li>Hume, D. (1748). <em>An Enquiry concerning Human Understanding</em>,
+<a href="https://davidhume.org/texts/e/4">Section IV</a>.</li>
+<li>Schurz, G. (2008). <a href="https://doi.org/10.1086/592550">The
+Meta-inductivist’s Winning Strategy in the Prediction Game: A New
+Approach to Hume’s Problem</a>. <em>Philosophy of Science</em>, 75(3),
+278–305.</li>
+<li>Popper, K. R. (1959). <em>The Logic of Scientific Discovery</em>. <a
+href="https://plato.stanford.edu/entries/popper/">Discussion of
+falsifiability and testing</a>.</li>
+<li>Derman, C. (1961). <a
+href="https://doi.org/10.1002/nav.3800080409">On Minimax Surveillance
+Schedules</a>. <em>Naval Research Logistics Quarterly</em>, 8(4),
+415–419.</li>
+<li>Cohen, E., Hassidim, A., Kaplan, H., Mansour, Y., Raz, D. and Tzur,
+Y. (2014). <a href="https://doi.org/10.1016/j.peva.2014.07.005">Probe
+Scheduling for Efficient Detection of Silent Failures</a>.
+<em>Performance Evaluation</em>, 79, 73–89. <a
+href="https://arxiv.org/abs/1302.0792">arXiv version</a>.</li>
+<li>Devulapalli, P. and Hanneke, S. (2024). <a
+href="https://proceedings.neurips.cc/paper_files/paper/2024/file/929814ae1e76ae131a473e3f30609fef-Paper-Conference.pdf">Learning
+from Snapshots of Discrete and Continuous Data Streams</a>. <em>Advances
+in Neural Information Processing Systems</em>, 37, 80082–80106.</li>
+</ol>
+<h2 id="research-status">Research status</h2>
+<p>This draft has not undergone independent review. The proofs are
+included for evaluation. Earlier work relates the guaranteed detection
+time of a fixed schedule to its checking frequency [9] and characterizes
+prediction with a fixed query budget [10]. We have not found the sharp
+monitoring bound stated in this form, for adaptive policies with a
+finite reserve, but its priority remains unestablished.</p>
+
+    </article>
+    <footer>
+        <p>&copy; Axionic Agency Lab</p>
+    </footer>
+</body>
+</html>
