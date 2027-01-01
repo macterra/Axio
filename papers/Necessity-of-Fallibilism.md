@@ -37,6 +37,8 @@ The guarantee is a chosen objective. An agent might accept a small chance of des
 
 Our model combines the mistake bounds of online learning [1] with the option to request labels after prediction [2]. We seek uniform bounds on cumulative errors and queries over an infinite horizon. A vanishing average error rate can coexist with exhaustion of every finite reserve.
 
+Reliability theory has long studied when to inspect for failures that only inspection reveals, including schedules chosen against the worst failure time [8] and schedules that guarantee a maximum detection time [9]. Those studies trade the cost of inspection against the cost of delay. We ask what a finite reserve of errors requires of any policy, including one that adapts to what it observes.
+
 ## 3. Which inductive rule does survival favour?
 
 First give the agent every outcome after it acts. Write $A$ for its prediction rule and $M_A$ for its cumulative errors.
@@ -211,7 +213,9 @@ The spacecraft illustrates a further distinction. Every possible flight has a sh
 5. Hume, D. (1748). *An Enquiry concerning Human Understanding*, [Section IV](https://davidhume.org/texts/e/4).
 6. Schurz, G. (2008). [The Meta-inductivist's Winning Strategy in the Prediction Game: A New Approach to Hume's Problem](https://doi.org/10.1086/592550). *Philosophy of Science*, 75(3), 278–305.
 7. Popper, K. R. (1959). *The Logic of Scientific Discovery*. [Discussion of falsifiability and testing](https://plato.stanford.edu/entries/popper/).
+8. Derman, C. (1961). [On Minimax Surveillance Schedules](https://doi.org/10.1002/nav.3800080409). *Naval Research Logistics Quarterly*, 8(4), 415–419.
+9. Cohen, E., Hassidim, A., Kaplan, H., Mansour, Y., Raz, D. and Tzur, Y. (2014). [Probe Scheduling for Efficient Detection of Silent Failures](https://doi.org/10.1016/j.peva.2014.07.005). *Performance Evaluation*, 79, 73–89. [arXiv version](https://arxiv.org/abs/1302.0792).
 
 ## Research status
 
-This draft has not undergone independent review. The proofs are included for evaluation. Priority for the finite observation criterion and the sharp monitoring bound remains unestablished.
+This draft has not undergone independent review. The proofs are included for evaluation. Periodic checking with a guaranteed detection time is well known. We have not found the finite observation criterion or the sharp monitoring bound stated in this form, but priority remains unestablished.

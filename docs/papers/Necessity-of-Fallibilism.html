@@ -117,6 +117,12 @@ option to request labels after prediction [2]. We seek uniform bounds on
 cumulative errors and queries over an infinite horizon. A vanishing
 average error rate can coexist with exhaustion of every finite
 reserve.</p>
+<p>Reliability theory has long studied when to inspect for failures that
+only inspection reveals, including schedules chosen against the worst
+failure time [8] and schedules that guarantee a maximum detection time
+[9]. Those studies trade the cost of inspection against the cost of
+delay. We ask what a finite reserve of errors requires of any policy,
+including one that adapts to what it observes.</p>
 <h2 id="which-inductive-rule-does-survival-favour">3. Which inductive
 rule does survival favour?</h2>
 <p>First give the agent every outcome after it acts. Write <span
@@ -469,11 +475,22 @@ Approach to Hume’s Problem</a>. <em>Philosophy of Science</em>, 75(3),
 <li>Popper, K. R. (1959). <em>The Logic of Scientific Discovery</em>. <a
 href="https://plato.stanford.edu/entries/popper/">Discussion of
 falsifiability and testing</a>.</li>
+<li>Derman, C. (1961). <a
+href="https://doi.org/10.1002/nav.3800080409">On Minimax Surveillance
+Schedules</a>. <em>Naval Research Logistics Quarterly</em>, 8(4),
+415–419.</li>
+<li>Cohen, E., Hassidim, A., Kaplan, H., Mansour, Y., Raz, D. and Tzur,
+Y. (2014). <a href="https://doi.org/10.1016/j.peva.2014.07.005">Probe
+Scheduling for Efficient Detection of Silent Failures</a>.
+<em>Performance Evaluation</em>, 79, 73–89. <a
+href="https://arxiv.org/abs/1302.0792">arXiv version</a>.</li>
 </ol>
 <h2 id="research-status">Research status</h2>
 <p>This draft has not undergone independent review. The proofs are
-included for evaluation. Priority for the finite observation criterion
-and the sharp monitoring bound remains unestablished.</p>
+included for evaluation. Periodic checking with a guaranteed detection
+time is well known. We have not found the finite observation criterion
+or the sharp monitoring bound stated in this form, but priority remains
+unestablished.</p>
 
     </article>
     <footer>
